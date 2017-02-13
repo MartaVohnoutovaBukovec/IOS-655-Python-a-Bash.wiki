@@ -468,11 +468,42 @@ any process are all represented somewhere in the file system as a file. It will 
 throughout this course that everything on Linux is a file.
 
 * **file**
+Tells file type, never mind the end of file.
 ```diff 
+-marta@marta-ubuntu:~$ file m.txt marta.py unnamed.jpg 
+m.txt:       ASCII text
+marta.py:    Python script, ASCII text executable
+unnamed.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 530x941, frames 3
 
+-marta@marta-ubuntu:~$ file /usr/share/file/magic
+/usr/share/file/magic: directory
+
+-marta@marta-ubuntu:~$ file /dev/sda
+/dev/sda: block special (8/0)
+-marta@marta-ubuntu:~$ file -s /dev/sda
+/dev/sda: no read permission
+-marta@marta-ubuntu:~$ sudo su
+[sudo] password for marta: 
+-root@marta-ubuntu:/home/marta# file -s /dev/sda
+/dev/sda: DOS/MBR boot sector
+
+-root@marta-ubuntu:/home/marta# file -s /proc/cpuinfo
+/proc/cpuinfo: ASCII text, with very long lines
+-root@marta-ubuntu:/home/marta# exit
+exit
+marta@marta-ubuntu:~$ 
 ```
+
 * **touch** 
+File creation
 ```diff 
+-marta@marta-ubuntu:~$ touch madonna
+-marta@marta-ubuntu:~$ file madonna 
+madonna: empty
+-touch -t 130207111630 Madonna
+-marta@marta-ubuntu:~$ ls -l | grep "Mad\|mad"
+-rw-rw-r--  1 marta marta        0 úno 13 21:11 madonna
+-rw-rw-r--  1 marta marta        0 čec 11  1302 Madonna
 
 ```
 * **rm**
