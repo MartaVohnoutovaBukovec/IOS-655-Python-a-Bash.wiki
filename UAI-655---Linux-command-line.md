@@ -57,6 +57,31 @@ wlan0     Link encap:Ethernet  HWaddr 00:21:5d:6e:25:ba
           TX packets:1029 errors:0 dropped:0 overruns:0 carrier:0
           collisions:0 txqueuelen:1000 
           RX bytes:1382312 (1.3 MB)  TX bytes:176111 (176.1 KB)
+``` 
+By shutting down the network interface and enabling it again, we force Debian to renew an
+ip address from the bridged network. **It is commands for edministrators.**
+
+```diff 
++# do not run ifdown while connected over ssh!
+-ifup -a
+-ifdown -a
+-ifup eth0
+-access denied
+```
+Access to administrators rights
+```diff 
+-marta@marta-ubuntu:~$ ifup -a
+ifup: failed to open lockfile /run/network/ifstate.lo: Permission denied
+-marta@marta-ubuntu:~$ sudo -i
+[sudo] password for marta: 
+-root@marta-ubuntu:~# exit
+logout
+-marta@marta-ubuntu:~$ sudo su
+root@marta-ubuntu:/home/marta# exit
+exit
+```
+
+
 
 
 
