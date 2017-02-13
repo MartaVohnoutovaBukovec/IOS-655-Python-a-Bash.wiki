@@ -1,4 +1,4 @@
-# Welcome to the IOS-655-Python-a-Bash wiki!
+# Welcome to the IOS-655-Python-and-Bash wiki!
 
 This is a course IOS 655 Python and Bash course for bioinformatics - beginners.
 The pages you can read or download study material is here [IOS 655](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/wiki/IOS-655-Python-and-Bash-course-for-bioinformatics---beginners).
@@ -44,6 +44,8 @@ Because the name of the course is "Bash" and it is in the linux environment:
 * introduction of basic linux line commands 
 * and Python :-) - [basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg)
 ![Basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg) 
+
+
 
 
 
