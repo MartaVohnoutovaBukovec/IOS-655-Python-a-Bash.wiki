@@ -34,7 +34,7 @@ Next semester we will continue with **biopython**
 * Cambridge.University.Python.Apr.2015.ISBN.0521895839.pdf
 * Tutorial Biopython.pdf
 
-Examples and training files will be in [IOS 655](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/wiki/IOS-655-Python-and-Bash-course-for-bioinformatics---beginners).
+Examples and training files will be in [IOS 655](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/tree/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples).
 
 **Organization of the course**
 
