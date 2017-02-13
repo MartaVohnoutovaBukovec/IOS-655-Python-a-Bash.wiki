@@ -502,14 +502,30 @@ File creation
 madonna: empty
 -touch -t 130207111630 Madonna
 -marta@marta-ubuntu:~$ ls -l | grep "Mad\|mad"
--rw-rw-r--  1 marta marta        0 úno 13 21:11 madonna
--rw-rw-r--  1 marta marta        0 čec 11  1302 Madonna
+rw-rw-r--  1 marta marta        0 úno 13 21:11 madonna
+rw-rw-r--  1 marta marta        0 čec 11  1302 Madonna
 
 ```
 * **rm**
-```diff 
+When you no longer need a file, use rm to remove it. Unlike some graphical user interfaces,
+the command line in general does not have a waste bin or trash can to recover files. When
+you use rm to remove a file, the file is gone. Therefore, be careful when removing files!
+**confirmation flag -i**
+or use alias
 
+```diff 
+-marta@marta-ubuntu:~$ alias rm="rm -i"
+-marta@marta-ubuntu:~$ rm Mad* mad*
+rm: remove regular empty file 'Madonna'? y
+rm: remove regular empty file 'madonna'? y
 ```
+By default, `rm -r` will not remove non-empty directories. However rm accepts several
+options that will allow you to remove any directory. The `rm -rf` statement is famous because
+it will erase anything (providing that you have the permissions to do so). When you are
+logged on as root, **be very careful with** `rm -rf` (the **f** means force and the **r** means recursive)
+since being root implies that permissions don't apply to you. You can literally erase your
+entire file system by accident.
+
 * **cp**
 ```diff 
 
