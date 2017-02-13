@@ -444,21 +444,29 @@ directory.
 16. Create in one command the directories ~/dir1/dir2/dir3 (dir3 is a subdirectory from dir2,
 and dir2 is a subdirectory from dir1 ).
 17. Remove the directory testdir.
-18. If time permits (or if you are waiting for other students to finish this practice), use and
-understand pushd and popd. Use the man page of bash to find information about these
-commands.
-
 
 ## working with files 
 * **all files are case sensitive**
 ```diff 
+-marta@marta-ubuntu:/$ pwd
+/
+-marta@marta-ubuntu:/$ cd ~
+-marta@marta-ubuntu:~$ pwd
+/home/marta
+-marta@marta-ubuntu:~$ mkdir Madonna madona
+-marta@marta-ubuntu:~$ ls | grep 'Ma\|ma'
+madona
+Madonna
+marta.py
 
 ```
 
 * **everything is a file** 
-```diff 
+A directory is a special kind of file, but it is still a (case sensitive!) file. Each terminal
+window (for example `/dev/pts/4`), any hard disk or partition (for example `/dev/sdb1`) and
+any process are all represented somewhere in the file system as a file. It will become clear
+throughout this course that everything on Linux is a file.
 
-```
 * **file**
 ```diff 
 
