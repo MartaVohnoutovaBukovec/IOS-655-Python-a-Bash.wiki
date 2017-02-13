@@ -23,7 +23,8 @@ The course will be held every Friday (almost - 24.2 and 3.3. I cannot come) 10.3
 * Linux Ubuntu 16.04 64bit
 * Python 3.5.2 
 * Internet access
-* user student1..20 password IOS655
+* user student1..20 
+* password UAI655
 
 **Recommended literature**
 
