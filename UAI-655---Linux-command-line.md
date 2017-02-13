@@ -207,57 +207,57 @@ DESCRIPTION
 * **man $configfile** 
 * **man $daemon** 
 * **man -k (apropos)** 
-* **whatis **
-* **whereis **
+* **whatis**
+* **whereis**
 * **man sections** 
 * **man $section $file** 
 * **man man** 
-* **mandb **
+* **mandb**
 
 ## working with directories 
 * **pwd** 
-* **cd **
+* **cd**
 * **absolute and relative paths** 
-* **path completion **
-* **ls **
+* **path completion**
+* **ls**
 * **mkdir **
-* **rmdir **
-* **practice: working with directories **
+* **rmdir**
+* **practice: working with directories**
 * **solution: working with directories**
 
 ## working with files 
-* **all files are case sensitive **
+* **all files are case sensitive**
 * **everything is a file** 
-* **file **
+* **file**
 * **touch** 
-* **rm **
+* **rm**
 * **cp**
-* **mv **
-* **rename **
+* **mv**
+* **rename**
 * **practice: working with files**
-* **solution: working with files **
+* **solution: working with files**
 
 ## working with file contents 
-* **head **
-* **tail **
-* **cat **
+* **head**
+* **tail**
+* **cat**
 * **tac **
-* **more and less **
-* **strings **
+* **more and less**
+* **strings**
 * **practice: file contents** 
 * **solution: file contents** 
 
 ## the Linux file tree 
-* **filesystem hierarchy standard **
-* **man hier **
+* **filesystem hierarchy standard**
+* **man hier**
 * **the root directory /**
-* **binary directories **
-* **configuration directories **
-* **data directories **
+* **binary directories**
+* **configuration directories**
+* **data directories**
 * **in memory directories**
-* **/usr Unix System Resources **
+* **/usr Unix System Resources**
 * **/var variable data** 
-* **practice: file system tree **
+* **practice: file system tree**
 * **solution: file system tree** 
 
 
