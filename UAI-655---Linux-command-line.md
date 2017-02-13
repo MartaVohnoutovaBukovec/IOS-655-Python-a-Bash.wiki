@@ -170,62 +170,95 @@ exit
 **Table of Contents**
 
 ## man pages 
-* man $command 
-* man $configfile 
-* man $daemon 
-* man -k (apropos) 
-* whatis 
-* whereis 
-* man sections 
-* man $section $file 
-* man man 
-* mandb 
+```diff 
+-marta@marta-ubuntu:~$ man man
+MAN(1)                        Manual pager utils                        MAN(1)
+
+NAME
+       man - an interface to the on-line reference manuals
+
+SYNOPSIS
+       man  [-C  file]  [-d]  [-D]  [--warnings[=warnings]]  [-R encoding] [-L
+       locale] [-m system[,...]] [-M path] [-S list]  [-e  extension]  [-i|-I]
+       [--regex|--wildcard]   [--names-only]  [-a]  [-u]  [--no-subpages]  [-P
+       pager] [-r prompt] [-7] [-E encoding] [--no-hyphenation] [--no-justifi‐
+       cation]  [-p  string]  [-t]  [-T[device]]  [-H[browser]] [-X[dpi]] [-Z]
+       [[section] page ...] ...
+       man -k [apropos options] regexp ...
+       man -K [-w|-W] [-S list] [-i|-I] [--regex] [section] term ...
+       man -f [whatis options] page ...
+       man -l [-C file] [-d] [-D] [--warnings[=warnings]]  [-R  encoding]  [-L
+       locale]  [-P  pager]  [-r  prompt]  [-7] [-E encoding] [-p string] [-t]
+       [-T[device]] [-H[browser]] [-X[dpi]] [-Z] file ...
+       man -w|-W [-C file] [-d] [-D] page ...
+       man -c [-C file] [-d] [-D] page ...
+       man [-?V]
+
+DESCRIPTION
+       man is the system's manual pager.  Each page argument given to  man  is
+       normally  the  name of a program, utility or function.  The manual page
+       associated with each of these arguments is then found and displayed.  A
+       section,  if  provided
+
+```
+
+* **man $command** 
+
+* **man $configfile** 
+* **man $daemon** 
+* **man -k (apropos)** 
+* **whatis **
+* **whereis **
+* **man sections** 
+* **man $section $file** 
+* **man man** 
+* **mandb **
 
 ## working with directories 
-* pwd 
-* cd 
-* absolute and relative paths 
-* path completion 
-* ls 
-* mkdir 
-* rmdir 
-* practice: working with directories 
-* solution: working with directories
+* **pwd** 
+* **cd **
+* **absolute and relative paths** 
+* **path completion **
+* **ls **
+* **mkdir **
+* **rmdir **
+* **practice: working with directories **
+* **solution: working with directories**
 
 ## working with files 
-* all files are case sensitive 
-* everything is a file 
-* file 
-* touch 
-* rm 
-* cp
-* mv 
-* rename 
-* practice: working with files
-* solution: working with files 
+* **all files are case sensitive **
+* **everything is a file** 
+* **file **
+* **touch** 
+* **rm **
+* **cp**
+* **mv **
+* **rename **
+* **practice: working with files**
+* **solution: working with files **
 
 ## working with file contents 
-* head 
-* tail 
-* cat 
-* tac 
-* more and less 
-* strings 
-* practice: file contents 
-* solution: file contents 
+* **head **
+* **tail **
+* **cat **
+* **tac **
+* **more and less **
+* **strings **
+* **practice: file contents** 
+* **solution: file contents** 
 
 ## the Linux file tree 
-* filesystem hierarchy standard 
-* man hier 
-* the root directory /
-* binary directories 
-* configuration directories 
-* data directories 
-* in memory directories
-* /usr Unix System Resources 
-* /var variable data 
-* practice: file system tree 
-* solution: file system tree 
+* **filesystem hierarchy standard **
+* **man hier **
+* **the root directory /**
+* **binary directories **
+* **configuration directories **
+* **data directories **
+* **in memory directories**
+* **/usr Unix System Resources **
+* **/var variable data** 
+* **practice: file system tree **
+* **solution: file system tree** 
 
 
 
