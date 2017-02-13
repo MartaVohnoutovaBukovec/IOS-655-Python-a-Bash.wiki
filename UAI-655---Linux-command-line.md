@@ -167,7 +167,65 @@ root@marta-ubuntu:/home/marta# exit
 exit
 ```
 # Line commands
+**Table of Contents**
 
+## man pages 
+* man $command 
+* man $configfile 
+* man $daemon 
+* man -k (apropos) 
+* whatis 
+* whereis 
+* man sections 
+* man $section $file 
+* man man 
+* mandb 
+
+## working with directories 
+* pwd 
+* cd 
+* absolute and relative paths 
+* path completion 
+* ls 
+* mkdir 
+* rmdir 
+* practice: working with directories 
+* solution: working with directories
+
+## working with files 
+* all files are case sensitive 
+* everything is a file 
+* file 
+* touch 
+* rm 
+* cp
+* mv 
+* rename 
+* practice: working with files
+* solution: working with files 
+
+## working with file contents 
+* head 
+* tail 
+* cat 
+* tac 
+* more and less 
+* strings 
+* practice: file contents 
+* solution: file contents 
+
+## the Linux file tree 
+* filesystem hierarchy standard 
+* man hier 
+* the root directory /
+* binary directories 
+* configuration directories 
+* data directories 
+* in memory directories
+* /usr Unix System Resources 
+* /var variable data 
+* practice: file system tree 
+* solution: file system tree 
 
 
 
