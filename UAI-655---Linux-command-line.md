@@ -363,6 +363,14 @@ DESCRIPTION
 ```
 * **absolute and relative paths** 
 ```diff 
+-marta@marta-ubuntu:~$ pwd
+/home/marta
+-marta@marta-ubuntu:~$ cd /etc/vim
+-marta@marta-ubuntu:/etc/vim$ cd ..
+-marta@marta-ubuntu:/etc$ cd vim
+-marta@marta-ubuntu:/etc/vim$ cd ../../home/marta
+-marta@marta-ubuntu:~$ pwd
+/home/marta
 
 ```
 * **path completion**
