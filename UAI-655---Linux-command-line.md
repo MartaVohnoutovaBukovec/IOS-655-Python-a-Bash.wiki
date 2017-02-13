@@ -170,6 +170,40 @@ exit
 **Table of Contents**
 
 ## man pages 
+
+* **man $command** 
+```diff 
+
+```
+* **man $configfile** 
+```diff 
+
+```
+* **man $daemon** 
+```diff 
+
+```
+* **man -k (apropos)** 
+```diff 
+
+```
+* **whatis**
+```diff 
+
+```
+* **whereis**
+```diff 
+
+```
+* **man sections** 
+```diff 
+
+```
+* **man $section $file** 
+```diff 
+
+```
+* **man man** 
 ```diff 
 -marta@marta-ubuntu:~$ man man
 MAN(1)                        Manual pager utils                        MAN(1)
@@ -202,64 +236,167 @@ DESCRIPTION
 
 ```
 
-* **man $command** 
-
-* **man $configfile** 
-* **man $daemon** 
-* **man -k (apropos)** 
-* **whatis**
-* **whereis**
-* **man sections** 
-* **man $section $file** 
-* **man man** 
 * **mandb**
 
 ## working with directories 
 * **pwd** 
+```diff 
+
+```
 * **cd**
+```diff 
+
+```
 * **absolute and relative paths** 
+```diff 
+
+```
 * **path completion**
+```diff 
+
+```
 * **ls**
+```diff 
+
+```
 * **mkdir **
+```diff 
+
+```
 * **rmdir**
+```diff 
+
+```
 * **practice: working with directories**
+```diff 
+
+```
 * **solution: working with directories**
+```diff 
+
+```
 
 ## working with files 
 * **all files are case sensitive**
+```diff 
+
+```
 * **everything is a file** 
+```diff 
+
+```
 * **file**
+```diff 
+
+```
 * **touch** 
+```diff 
+
+```
 * **rm**
+```diff 
+
+```
 * **cp**
+```diff 
+
+```
 * **mv**
+```diff 
+
+```
 * **rename**
+```diff 
+
+```
 * **practice: working with files**
+```diff 
+
+```
 * **solution: working with files**
+```diff 
+
+```
 
 ## working with file contents 
 * **head**
+```diff 
+
+```
 * **tail**
+```diff 
+
+```
 * **cat**
+```diff 
+
+```
 * **tac **
+```diff 
+
+```
 * **more and less**
+```diff 
+
+```
 * **strings**
+```diff 
+
+```
 * **practice: file contents** 
+```diff 
+
+```
 * **solution: file contents** 
+```diff 
+
+```
 
 ## the Linux file tree 
 * **filesystem hierarchy standard**
-* **man hier**
-* **the root directory /**
-* **binary directories**
-* **configuration directories**
-* **data directories**
-* **in memory directories**
-* **/usr Unix System Resources**
-* **/var variable data** 
-* **practice: file system tree**
-* **solution: file system tree** 
+```diff 
 
+```
+* **man hier**
+```diff 
+
+```
+* **the root directory /**
+```diff 
+
+```
+* **binary directories**
+```diff 
+
+```
+* **configuration directories**
+```diff 
+
+```
+* **data directories**
+```diff 
+
+```
+* **in memory directories**
+```diff 
+
+```
+* **/usr Unix System Resources**
+```diff 
+
+```
+* **/var variable data** 
+```diff 
+
+```
+* **practice: file system tree**
+```diff 
+
+```
+* **solution: file system tree** 
+```diff 
+
+```
 
 
 
