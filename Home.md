@@ -42,8 +42,8 @@ We have only several listener, so lectures and training are combine, ask any tim
 Because the name of the course is "Bash" and it is in the linux environment:
 
 * introduction of basic linux line commands 
-* and Python :-)
-
+* and Python :-) - [basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg)
+![Basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg) 
 
 
 
