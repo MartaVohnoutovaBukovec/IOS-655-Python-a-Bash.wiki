@@ -50,43 +50,56 @@ drwxr-xr-x  2 marta     4096 pro 15 20:59 Desktop
 drwxr-xr-x  2 marta     4096 pro 15 20:59 Documents
 drwxr-xr-x  3 marta     4096 úno 13 13:51 Downloads
 -rw-r--r--  1 marta     8980 pro 15 20:48 examples.desktop
-drwx------  4 marta     4096 led 31 17:07 .gconf
--rw-rw-r--  1 marta    17860 led 29 15:25 Geocaching Akční filmy u Chlumčan.odt
-drwx------  3 marta     4096 pro 15 21:28 .gnome
-drwx------  3 marta     4096 led 31 17:06 .gnupg
-drwx------  2 marta     4096 led  6 08:36 .gvfs
-drwxr-----  2 marta     4096 pro 15 21:22 .hplip
--rw-------  1 marta     2744 led 31 17:06 .ICEauthority
-drwxrwxr-x  2 marta     4096 led  6 15:21 .idlerc
-drwxrwxr-x 10 marta     4096 úno 13 13:51 IOS 655 Python a Bash
--rw-rw-r--  1 marta    18226 pro 14 10:51 jcupeople.aes
-drwx------  3 marta     4096 led  8 13:35 .kde
-drwx------  5 marta     4096 led  6 14:24 .local
--rw-rw-r--  1 marta       78 led 29 15:25 .~lock.Geocaching Akční filmy u Chlumčan.odt#
--rw-rw-r--  1 marta       25 led  6 15:21 marta.py
-drwx------  4 marta     4096 pro 15 21:24 .mozilla
-drwxr-xr-x  2 marta     4096 pro 15 20:59 Music
-drwxr-xr-x  3 marta     4096 led  6 13:45 Pictures
-drwx------  3 marta     4096 pro 15 21:28 .pki
--rw-r--r--  1 marta      675 pro 15 20:48 .profile
-drwxr-xr-x  2 marta     4096 pro 15 20:59 Public
-drwxrwxr-x  2 marta     4096 led  6 15:21 __pycache__
--rw-------  1 marta       52 led  8 14:33 .python_history
-drwxr-xr-x  2 marta     4096 led  8 12:59 .rpmdb
-drwx------  6 marta     4096 led 30 05:31 .Skype
--rw-rw-r--  1 marta 20118938 zář 19 10:03 skype-install.deb
--rw-rw-r--  1 marta 20112698 zář 19 10:03 skype-ubuntu-precise_4.3.0.37-1_i386.deb
-drwx------  2 marta     4096 pro 15 21:36 .ssh
--rw-r--r--  1 marta        0 led  6 09:24 .sudo_as_admin_successful
-drwxr-xr-x  2 marta     4096 pro 15 20:59 Templates
-drwx------  3 marta     4096 led 31 10:01 .thumbnails
--rw-r--r--  1 marta        5 led  6 08:36 upstart-udev-bridge.8092.pid
-drwxrwxr-x  2 marta     4096 led  6 16:37 usb
-drwxr-xr-x  2 marta     4096 pro 15 20:59 Videos
--rw-rw-r--  1 marta      208 led  6 09:37 .wget-hsts
--rw-------  1 marta       57 led 31 17:06 .Xauthority
--rw-------  1 marta       82 led 31 17:06 .xsession-errors
--rw-------  1 marta     1257 led 31 15:11 .xsession-errors.old
+
+-marta@marta-ubuntu:~$ pwd
+/home/marta
+
+-marta@marta-ubuntu:~$ ps 
+  PID TTY          TIME CMD
+ 8482 pts/1    00:00:00 bash
+ 9408 pts/1    00:00:00 ps
+
+-marta@marta-ubuntu:~$ ps -lga
+F   UID   PID  PPID PRI  NI    VSZ   RSS WCHAN  STAT TTY        TIME COMMAND
+4     0  1065  1052  20   0 537924 82920 -      Ssl+ tty7       8:47 /usr/lib/xo
+4     0  1094     1  20   0  16052  1888 -      Ss+  tty1       0:00 /sbin/agett
+0  1000  8482  8474  20   0  22848  5424 wait   Ss   pts/1      0:00 bash
+4  1000  9409  8482  20   0  37476  3340 -      R+   pts/1      0:00 ps -lga
+
+-man ps
+EXAMPLES
+       To see every process on the system using standard syntax:
+          ps -e
+          ps -ef
+          ps -eF
+          ps -ely
+
+       To see every process on the system using BSD syntax:
+          ps ax
+          ps axu
+
+       To print a process tree:
+          ps -ejH
+          ps axjf
+
+       To get info about threads:
+          ps -eLf
+          ps axms
+
+       To get security info:
+          ps -eo euser,ruser,suser,fuser,f,comm,label
+          ps axZ
+          ps -eM
+
+       To see every process running as root (real & effective ID) in user
+       format:
+          ps -U root -u root u
+-marta@marta-ubuntu:~$ echo $SHELL
+/bin/bash
+
+-marta@marta-ubuntu:~$ echo $BASH_VERSION
+4.3.46(1)-release
+
 ```
 Network informations
 
