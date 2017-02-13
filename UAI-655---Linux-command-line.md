@@ -339,15 +339,26 @@ DESCRIPTION
 
 ```
 
-* **mandb**
-
 ## working with directories 
 * **pwd** 
 ```diff 
-
+-marta@marta-ubuntu:~$ pwd
+/home/marta
 ```
 * **cd**
 ```diff 
+-marta@marta-ubuntu:~$ pwd
+/home/marta
+-marta@marta-ubuntu:~$ cd /etc
+-marta@marta-ubuntu:/etc$ pwd
+/etc
+-marta@marta-ubuntu:/etc$ cd $HOME
+-marta@marta-ubuntu:~$ pwd
+/home/marta
+-marta@marta-ubuntu:~$ cd /usr
+-marta@marta-ubuntu:/usr$ cd ~
+-marta@marta-ubuntu:~$ pwd
+/home/marta
 
 ```
 * **absolute and relative paths** 
