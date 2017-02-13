@@ -45,6 +45,27 @@ Because the name of the course is "Bash" and it is in the linux environment:
 * and Python :-) - [basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg)
 ![Basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg) 
 
+**Course content**
+* Linux command lines
+* Python installation
+* Chapter 1. Rapid Introduction to Procedural Programming
+* Chapter 2. Data Types 
+* Chapter 3. Collection Data Types 
+* Chapter 4. Control Structures and Functions 
+* Chapter 5. Modules 
+* Chapter 6. Object-Oriented Programming 
+* Chapter 7. File Handling 
+* Chapter 8. Advanced Programming Techniques 
+* Chapter 9. Debugging, Testing, and Profiling 
+* Chapter 10. Processes and Threading 
+* Chapter 11. Networking 
+* Chapter 12. Database Programming 
+* Chapter 13. Regular Expressions 
+* Chapter 14. Introduction to Parsing 
+* Chapter 15. Introduction to GUI Programming 
+
+
+
 
 
 
