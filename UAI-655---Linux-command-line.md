@@ -371,18 +371,46 @@ DESCRIPTION
 -marta@marta-ubuntu:/etc/vim$ cd ../../home/marta
 -marta@marta-ubuntu:~$ pwd
 /home/marta
-
 ```
-* **path completion**
-```diff 
+To complete the name of directory of file, simply press Tab....
 
-```
 * **ls**
+Look at backspaces for spaces in directory names.
 ```diff 
+-marta@marta-ubuntu:~$ cd IOS\ 655\ Python\ a\ Bash/
+-marta@marta-ubuntu:~/IOS 655 Python a Bash$ ls
+admin_manual.pdf
+bash15.pdf
+Biopython
+book.programming_in_python_3.summerfield.pdf
+
+-marta@marta-ubuntu:~/IOS 655 Python a Bash$ ls -l
+total 103320
+-rw-rw-r-- 1 marta marta  6975471 led 31 08:19 admin_manual.pdf
+-rw-rw-r-- 1 marta marta   671790 říj 14 09:52 bash15.pdf
+drwxrwxr-x 2 marta marta     4096 úno 13 12:25 Biopython
+
+-marta@marta-ubuntu:~/IOS 655 Python a Bash$ ls -lh
+total 101M
+-rw-rw-r-- 1 marta marta 6,7M led 31 08:19 admin_manual.pdf
+-rw-rw-r-- 1 marta marta 657K říj 14 09:52 bash15.pdf
+drwxrwxr-x 2 marta marta 4,0K úno 13 12:25 Biopython
 
 ```
 * **mkdir **
 ```diff 
+-marta@marta-ubuntu:~$ mkdir test_directory
+-marta@marta-ubuntu:~$ ls -lh |grep test_directory
+drwxrwxr-x  2 marta marta 4,0K úno 13 19:33 test_directory
+-marta@marta-ubuntu:~$ ls -lh test_directory/
+total 0
+-marta@marta-ubuntu:~$ mkdir test_directory/subdirectory
+-marta@marta-ubuntu:~$ ls test_directory/
+subdirectory
+
+-marta@marta-ubuntu:~$ mkdir -p test_directory/second_subdirectory/subsubdirectory
+-marta@marta-ubuntu:~$ ls test_directory/second_subdirectory/
+subsubdirectory
 
 ```
 * **rmdir**
