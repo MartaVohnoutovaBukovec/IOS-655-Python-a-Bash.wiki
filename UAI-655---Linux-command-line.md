@@ -173,34 +173,137 @@ exit
 
 * **man $command** 
 ```diff 
+-marta@marta-ubuntu:~$ man uname
+UNAME(1)                         User Commands                        UNAME(1)
 
-```
-* **man $configfile** 
-```diff 
+NAME
+       uname - print system information
 
-```
-* **man $daemon** 
-```diff 
+SYNOPSIS
+       uname [OPTION]...
+
+DESCRIPTION
+       Print certain system information.  With no OPTION, same as -s.
+
+       -a, --all
+              print  all  information,  in the following order, except omit -p
+              and -i if unknown:
 
 ```
 * **man -k (apropos)** 
 ```diff 
+-marta@marta-ubuntu:~$ man -k help
+or
+-marta@marta-ubuntu:~$ man apropos help
+AptPkg::hash (3pm)   - a helper class for implementing tied hashes
+cifs.idmap (8)       - Userspace helper for mapping ids for Common Internet F...
+cifs.upcall (8)      - Userspace upcall helper for Common Internet File Syste...
+cups-deviced (8)     - cupsd helper programs
+cups-driverd (8)     - cupsd helper programs
+cups-exec (8)        - cupsd helper programs
+cupsd-helper (8)     - cupsd helper programs
+deb-systemd-helper (1p) - subset of systemctl for machines not running systemd
+debconf-escape (1)   - helper when working with debconf's escape capability
+debugedit (8)        - Debuginfo editing helper
+dpkg-maintscript-helper (1) - works around known dpkg limitations in maintain...
+Dpkg::IPC (3)        - helper functions for IPC
+getcifsacl (1)       - Userspace helper to display an ACL in a security descr...
+gnome-help (1)       - browse system documentation
+helpztags (1)        - generate the help tags file for directory
+mkhomedir_helper (8) - Helper binary that creates home directories
+pkttyagent (1)       - Textual authentication helper
+rstartd (1)          - a sample implementation of a Remote Start rsh helper
+run-with-aspell (1)  - script to help use GNU Aspell as an ispell replacement
+setcifsacl (1)       - Userspace helper to alter an ACL in a security descrip...
+ssh-keysign (8)      - ssh helper program for host-based authentication
+ssh-pkcs11-helper (8) - ssh-agent helper program for PKCS#11 support
+unix_chkpwd (8)      - Helper binary that verifies the password of the curren...
+unix_update (8)      - Helper binary that updates the password of a given user
+xbrlapi (1)          - X11 BrlAPI helper for Linux/Unix
+
+-marta@marta-ubuntu:~$ man -k shell
+add-shell (8)        - add shells to the list of valid login shells
+bash (1)             - GNU Bourne-Again SHell
+capsh (1)            - capability shell wrapper
+chroot (8)           - run command or interactive shell with special root dir...
+chsh (1)             - change login shell
+dash (1)             - command interpreter (shell)
+dbus-launch (1)      - Utility to start a message bus from a shell script
+dialog (1)           - display dialog boxes from shell scripts
+endusershell (3)     - get permitted user shells
+envsubst (1)         - substitutes environment variables in shell format strings
+flock (1)            - manage locks from shell scripts
+getusershell (3)     - get permitted user shells
+instmodsh (1)        - A shell to examine installed modules
+pam_shells (8)       - PAM module to check for valid login shell
+plainbox-qml-shell (1) - standalone qml-native shell
+remove-shell (8)     - remove shells from the list of valid login shells
+setusershell (3)     - get permitted user shells
+sh (1)               - command interpreter (shell)
+sh.distrib (1)       - command interpreter (shell)
+shells (5)           - pathnames of valid login shells
+smbtar (1)           - shell script for backing up SMB/CIFS shares directly t...
+system (3)           - execute a shell command
+systemd-debug-generator (8) - Generator for enabling a runtime debug shell an...
+tclsh (1)            - Simple shell containing Tcl interpreter
+tclsh8.6 (1)         - Simple shell containing Tcl interpreter
+unity (1)            - wrapper for starting the unity shell and handling fall...
+unity-panel-service (1) - program for drawing the panel with the unity shell.
+whiptail (1)         - display dialog boxes from shell scripts
+wish (1)             - Simple windowing shell
+wish8.6 (1)          - Simple windowing shell
+wordexp (3)          - perform word expansion like a posix-shell
+wordfree (3)         - perform word expansion like a posix-shell
+
+**try - start another shell** 
+- marta@marta-ubuntu:~$ wish
+% exit
 
 ```
 * **whatis**
 ```diff 
+-marta@marta-ubuntu:~$ whatis uname
+uname (2)            - get name and information about current kernel
+uname (1)            - print system information
 
 ```
 * **whereis**
 ```diff 
+-marta@marta-ubuntu:~$ whereis python
+python: /usr/bin/python2.7-config /usr/bin/python2.7 /usr/bin/python3.5m-config /usr/bin/python3.5 /usr/bin/python3.5-config /usr/bin/python /usr/bin/python3.5m /usr/lib/python2.7 /usr/lib/python3.5 /etc/python3.4 /etc/python2.7 /etc/python3.5 /etc/python /usr/local/lib/python2.7 /usr/local/lib/python3.5 /usr/include/python2.7 /usr/include/python3.5 /usr/include/python3.5m /usr/share/python /usr/share/man/man1/python.1.gz
 
 ```
 * **man sections** 
 ```diff 
++from man man
+SECTION  directive  in
+       /etc/manpath.config),  and  to  show only the first page found, even if
+       page exists in several sections.
+
+       The table below shows the section numbers of the manual followed by the
+       types of pages they contain.
+
+       1   Executable programs or shell commands
+       2   System calls (functions provided by the kernel)
+       3   Library calls (functions within program libraries)
+       4   Special files (usually found in /dev)
+       5   File formats and conventions eg /etc/passwd
+       6   Games
+       7   Miscellaneous  (including  macro  packages  and  conventions), e.g.
+           man(7), groff(7)
+       8   System administration commands (usually only for root)
+       9   Kernel routines [Non standard]
 
 ```
 * **man $section $file** 
 ```diff 
+Therefor, when referring to the man page of the passwd command, you will see it written
+as passwd(1); when referring to the passwd file, you will see it written as passwd(5). The
+screenshot explains how to open the man page in the correct section.
+**Look and see the difference**
+-marta@marta-ubuntu:~$ man passwd
+
+-marta@marta-ubuntu:~$ man 5 passwd
 
 ```
 * **man man** 
@@ -397,6 +500,9 @@ DESCRIPTION
 ```diff 
 
 ```
+
+# Prerequisities
+
 
 
 
