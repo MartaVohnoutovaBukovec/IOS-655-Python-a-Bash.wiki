@@ -91,29 +91,31 @@ True
 ->>> print(c is 2*3)
 True
 >>> 
-->>>`print(num)`
-->>>`print(area)`
-->>>`print(city)`
-->>>`print(country)`
-->>>`print(z)`
-->>>`print(z.real)`
-->>>`print(z.imag)`
-->>>`print(var_global)`
+->>> print(num)
+->>> print(area)
+->>> print(city)
+->>> print(country)
+->>> print(z)
+->>> print(z.real)
+->>> print(z.imag)
+->>> print(var_global)
 
 **It is interpreter, it could be without print**
 
 **Try types o variables**
--`>>> type(c)`
-`<class 'int'>`
--`>>> type(z)`
-`<class 'complex'>`
+- >>> type(c)`
+<class 'int'>
+- >>> type(z) 
+`<class 'complex'>
+
+- >>> c=6
+- >>> print(c==2+3)
+False
 ```
 
 
 
 
-`>>> c=6`
-`>>> print(c==2+3)`
-False
+
 
 
