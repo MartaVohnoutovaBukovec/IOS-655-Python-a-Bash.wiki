@@ -71,21 +71,26 @@ exit() or CTRL-D
 
 ### Declare variables
 **Try it**
-# declare variables - comment
-`num = 2`
-`area = 58.7`
-`city = 'Berlin'`
-`country = "Germany"`
-`z = 10 + 5j  # complex number`
+```diff
+->>> num=2
+->>> area=58.7
+->>> city="Berlin"
+->>> z=10 + 5j
 
-# declare variable without initializing value
-`counter = None`
-`index = None`
+**declare variable without initializing value**
+->>> counter, index = None, None
 
+**global variable**
+->>> global var_global
+->>> var_global = 10
 
-`global var_global`
-`var_global = 10`
-
+**print**
+->>> c=6
+->>> print(c==2*3)
+True
+->>> print(c is 2*3)
+True
+>>> 
 `print(num)`
 `print(area)`
 `print(city)`
@@ -95,10 +100,20 @@ exit() or CTRL-D
 `print(z.imag)`
 `print(var_global)`
 
+**It is interpreter, it could be without print**
+
+**Try types o variables**
+`>>> type(c)`
+`<class 'int'>`
+`>>> type(z)`
+`<class 'complex'>`
+```
+
+
+
+
 `>>> c=6`
 `>>> print(c==2+3)`
 False
 
-Try types o variables
-`>>> type(c)`
-`<class 'int'>`
+
