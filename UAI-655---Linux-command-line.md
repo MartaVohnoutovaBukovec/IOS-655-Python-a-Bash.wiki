@@ -599,30 +599,25 @@ amarta.txt  b33.png  c43.txt  d53.txt  mm.png  m.png  w.txt  ww.txt
 
 1. List the files in the /bin directory
 1. Display the type of file of /bin/cat, /etc/passwd and /usr/bin/passwd.
-1. a. Download wolf.jpg and LinuxFun.pdf from 
-[http://linux-training.be](http://linux-training.be) 
-( wget [http://linux-training.be/files/studentfiles/wolf.jpg](http://linux-training.be/files/studentfiles/wolf.jpg) and 
-wget [http://linux-training.be/files/books/LinuxFun.pdf](http://linux-training.be/files/books/LinuxFun.pdf) ) wget [http://linux-training.be/files/studentfiles/wolf.jpg](http://linux-training.be/files/studentfiles/wolf.jpg) 
-wget [http://linux-training.be/files/studentfiles/wolf.png](http://linux-training.be/files/studentfiles/wolf.png) 
-wget [http://linux-training.be/files/books/LinuxFun.pdf](http://linux-training.be/files/books/LinuxFun.pdf)
-1. 3b. Display the type of file of wolf.jpg and LinuxFun.pdf
-1. 3c. Rename wolf.jpg to wolf.pdf (use mv).
-1. 3d. Display the type of file of wolf.pdf and LinuxFun.pdf.
-1. 4. Create a directory ~/touched and enter it.
-1. 5. Create the files today.txt and yesterday.txt in touched.
-1. 6. Change the date on yesterday.txt to match yesterday's date.
-1. 7. Copy yesterday.txt to copy.yesterday.txt
-1. 8. Rename copy.yesterday.txt to kim
-1. 9. Create a directory called ~/testbackup and copy all files from ~/touched into it.
-1. 10. Use one command to remove the directory ~/testbackup and all files into it.
-1. 11. Create a directory ~/etcbackup and copy all *.conf files from /etc into it. Did you include
-1. all subdirectories of /etc ?
-1. 12. Use rename to rename all *.conf files to *.backup . 
+1. a. Download wolf.jpg and LinuxFun.pdf from [http://linux-training.be](http://linux-training.be) 
+-`*wget [http://linux-training.be/files/studentfiles/wolf.jpg](http://linux-training.be/files/studentfiles/wolf.jpg)  `
+-`*wget [http://linux-training.be/files/books/LinuxFun.pdf](http://linux-training.be/files/books/LinuxFun.pdf) ` -`*wget [http://linux-training.be/files/studentfiles/wolf.jpg](http://linux-training.be/files/studentfiles/wolf.jpg) `
+-`*wget [http://linux-training.be/files/studentfiles/wolf.png](http://linux-training.be/files/studentfiles/wolf.png) `
+-`*wget [http://linux-training.be/files/books/LinuxFun.pdf](http://linux-training.be/files/books/LinuxFun.pdf)`
+1. b. Display the type of file of wolf.jpg and LinuxFun.pdf
+1. c. Rename wolf.jpg to wolf.pdf (use mv).
+1. d. Display the type of file of wolf.pdf and LinuxFun.pdf.
+1. Create a directory ~/touched and enter it.
+1. Create the files today.txt and yesterday.txt in touched.
+1. Change the date on yesterday.txt to match yesterday's date.
+1. Copy yesterday.txt to copy.yesterday.txt
+1. Rename copy.yesterday.txt to kim
+1. Create a directory called ~/testbackup and copy all files from ~/touched into it.
+1. Use one command to remove the directory ~/testbackup and all files into it.
+1. Create a directory ~/etcbackup and copy all *.conf files from /etc into it. Did you include all subdirectories of /etc ?
+1. Use rename to rename all *.conf files to *.backup . 
 
-* **solution: working with files**
-```diff 
 
-```
 **Krusader**
 For easier handling with files and directories, install **Krusader**
 ![Krusader for easy handling with files and directories](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/krusader.png)
@@ -638,97 +633,74 @@ Reading state information... Done
 **Run Krusader**
 ![Run Krusader](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/run_krusader.png)
 * **mv**
-## working with file contents 
-* **head**
+## Shell variables 
+
 ```diff 
+-marta@marta-ubuntu:~$ echo This is the $SHELL shell
+This is the /bin/bash shell
+
+-marta@marta-ubuntu:~$ echo This is $SHELL on computer $HOSTNAME
+This is /bin/bash on computer marta-ubuntu
+
+-marta@marta-ubuntu:~$ echo My homedir is $HOME
+My homedir is /home/marta
+
+-marta@marta-ubuntu:~$ echo Hello $USER
+Hello marta
+-marta@marta-ubuntu:~$ echo Hello $user
+Hello
+
+-marta@marta-ubuntu:~$ MyVariable="Sandokan"
+-marta@marta-ubuntu:~$ echo $MyVariable 
+Sandokan
+-marta@marta-ubuntu:~$ unset MyVariable
+-marta@marta-ubuntu:~$ echo $MyVariable 
+....
+
+-marta@marta-ubuntu:~$ prompt PS1='> '
+The program 'prompt' is currently not installed. You can install it by typing:
+sudo apt install libmodglue1v5
+-marta@marta-ubuntu:~$ sudo apt install libmodglue1v5
+[sudo] password for marta: 
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+
+-marta@marta-ubuntu:~$ PS1='> '
+-> PS1='\u@\h$ '
+-marta@marta-ubuntu$ 
+
+-marta@marta-ubuntu$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+
+-marta@marta-ubuntu$ PATH=$PATH:/usr/bin/python3.5
+-marta@marta-ubuntu$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/bin/python3.5
+```
+Can use `Tab`, no spaces.
+* **chmod**
+`chmod options permissions filename`
+
+4 stands for "read",
+2 stands for "write",
+1 stands for "execute", and
+0 stands for "no permission."
+So 7 is the combination of permissions 4+2+1 (read, write, and execute), 5 is 4+0+1 (read, no write, and execute), and 4 is 4+0+0 (read, no write, and no execute).
+u=user
+g=group
+o=others
+
+```diff 
+-marta@marta-ubuntu$ ls -l Mad* mad*
+rwxr-xr-- 1 marta marta 0 úno 14 08:46 madonna
+rwxr-xr-- 1 marta marta 0 úno 14 08:46 Madonna
+-marta@marta-ubuntu$ marta@marta-ubuntu$ chmod u=rwx,g=x,o=rwx madonna 
+-marta@marta-ubuntu$: command not found
+-marta@marta-ubuntu$ chmod u=rwx,g=x,o=rwx madonna
+-marta@marta-ubuntu$ chmod 775 Madonna
+-marta@marta-ubuntu$ ls -l Mad* mad*
+rwx--xrwx 1 marta marta 0 úno 14 08:46 madonna
+rwxrwxr-x 1 marta marta 0 úno 14 08:46 Madonna
 
 ```
-* **tail**
-```diff 
-
-```
-* **cat**
-```diff 
-
-```
-* **tac **
-```diff 
-
-```
-* **more and less**
-```diff 
-
-```
-* **strings**
-```diff 
-
-```
-* **practice: file contents** 
-```diff 
-
-```
-* **solution: file contents** 
-```diff 
-
-```
-
-## the Linux file tree 
-* **filesystem hierarchy standard**
-```diff 
-
-```
-* **man hier**
-```diff 
-
-```
-* **the root directory /**
-```diff 
-
-```
-* **binary directories**
-```diff 
-
-```
-* **configuration directories**
-```diff 
-
-```
-* **data directories**
-```diff 
-
-```
-* **in memory directories**
-```diff 
-
-```
-* **/usr Unix System Resources**
-```diff 
-
-```
-* **/var variable data** 
-```diff 
-
-```
-* **practice: file system tree**
-```diff 
-
-```
-* **solution: file system tree** 
-```diff 
-
-```
-
-# Prerequisities
-
-
-
-
-
-
-
-
-
-
-
-
-
+# The rest is in LinuxFun.pdf
