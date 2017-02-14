@@ -46,9 +46,9 @@ Because the directory with programs is too long `/home/marta/IOS\ 655\ Python\ a
 
 ->>> import sys
 ->>> sys.path.append("/home/marta/examples/")
-
-+[hello.py](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py)
 ```
+[hello.py](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py)
+
 
 
 
