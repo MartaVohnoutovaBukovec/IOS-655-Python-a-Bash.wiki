@@ -567,13 +567,59 @@ cp: overwrite './Pictures1/Madonna'? y
 ```
 
 * **rename**
+Use mv to rename or move to another directory.
+**Rename files or directories** -  directory is with **d**
+Confirmation `mv -i`
 ```diff 
+-marta@marta-ubuntu:~$ ls -l
+total 39452
+drwxr-xr-x  2 marta marta     4096 pro 15 20:59 Desktop
+drwxr-xr-x  2 marta marta     4096 pro 15 20:59 Documents
+drwxr-xr-x  3 marta marta     4096 úno 13 15:39 Downloads
+-rw-r--r--  1 marta marta     8980 pro 15 20:48 examples.desktop
+-rw-rw-r--  1 marta marta    17860 led 29 15:25 Geocaching Akční filmy u Chlumčan
+-marta@marta-ubuntu:~$ mv Pictures1 Pictures2
+
+```
+* **rename on Debian/Ubuntu**
+```diff 
+marta@marta-ubuntu:~$ rename 's/\.txt/\.png/' m*.txt
+marta@marta-ubuntu:~$ ls m*
+madonna  marta.py  mm.png  m.png
+marta@marta-ubuntu:~$ ls w*
+w.txt  ww.txt
+
+-marta@marta-ubuntu:~$ touch a33.txt b33.png c43.txt d53.txt
+-marta@marta-ubuntu:~$ rename 's/33/marta/' *.txt
+-marta@marta-ubuntu:~$ ls *.txt *.png
+amarta.txt  b33.png  c43.txt  d53.txt  mm.png  m.png  w.txt  ww.txt
 
 ```
 * **practice: working with files**
-```diff 
+practice: working with files
+1. List the files in the /bin directory
+2. Display the type of file of /bin/cat, /etc/passwd and /usr/bin/passwd.
+3a. Download wolf.jpg and LinuxFun.pdf from http://linux-training.be (wget http://
+linux-training.be/files/studentfiles/wolf.jpg and wget http://linux-training.be/files/books/
+LinuxFun.pdf)
+wget http://linux-training.be/files/studentfiles/wolf.jpg
+wget http://linux-training.be/files/studentfiles/wolf.png
+wget http://linux-training.be/files/books/LinuxFun.pdf
+3b. Display the type of file of wolf.jpg and LinuxFun.pdf
+3c. Rename wolf.jpg to wolf.pdf (use mv).
+3d. Display the type of file of wolf.pdf and LinuxFun.pdf.
+4. Create a directory ~/touched and enter it.
+5. Create the files today.txt and yesterday.txt in touched.
+6. Change the date on yesterday.txt to match yesterday's date.
+7. Copy yesterday.txt to copy.yesterday.txt
+8. Rename copy.yesterday.txt to kim
+9. Create a directory called ~/testbackup and copy all files from ~/touched into it.
+10. Use one command to remove the directory ~/testbackup and all files into it.
+11. Create a directory ~/etcbackup and copy all *.conf files from /etc into it. Did you include
+all subdirectories of /etc ?
+12. Use rename to rename all *.conf files to *.backup . (if you have more than one distro
+available, try it on all!)
 
-```
 * **solution: working with files**
 ```diff 
 
