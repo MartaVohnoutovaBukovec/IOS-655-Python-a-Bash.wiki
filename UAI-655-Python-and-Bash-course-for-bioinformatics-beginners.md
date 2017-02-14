@@ -47,7 +47,7 @@ Because the name of the course is "Bash" and it is in the linux environment:
 ![Basic cheatsheet](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Python%20Cheatsheet%20-%20Cyberpunk%20University.jpg) 
 
 **Course content**
-* Linux command lines
+* [Linux command lines](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/wiki/UAI-655---Linux-command-line)
 * Python installation
 * Chapter 1. Rapid Introduction to Procedural Programming
 * Chapter 2. Data Types 
