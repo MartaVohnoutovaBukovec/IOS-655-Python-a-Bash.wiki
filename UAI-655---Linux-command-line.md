@@ -599,12 +599,12 @@ amarta.txt  b33.png  c43.txt  d53.txt  mm.png  m.png  w.txt  ww.txt
 
 1. List the files in the /bin directory
 1. Display the type of file of /bin/cat, /etc/passwd and /usr/bin/passwd.
-1. 3a. Download wolf.jpg and LinuxFun.pdf from http://linux-training.be (wget http://
-1. linux-training.be/files/studentfiles/wolf.jpg and wget http://linux-training.be/files/books/
-1. LinuxFun.pdf)
-1. wget http://linux-training.be/files/studentfiles/wolf.jpg
-1. wget http://linux-training.be/files/studentfiles/wolf.png
-1. wget http://linux-training.be/files/books/LinuxFun.pdf
+1. a. Download wolf.jpg and LinuxFun.pdf from 
+[http://linux-training.be](http://linux-training.be) 
+( wget [http://linux-training.be/files/studentfiles/wolf.jpg](http://linux-training.be/files/studentfiles/wolf.jpg) and 
+wget [http://linux-training.be/files/books/LinuxFun.pdf](http://linux-training.be/files/books/LinuxFun.pdf) ) wget [http://linux-training.be/files/studentfiles/wolf.jpg](http://linux-training.be/files/studentfiles/wolf.jpg) 
+wget [http://linux-training.be/files/studentfiles/wolf.png](http://linux-training.be/files/studentfiles/wolf.png) 
+wget [http://linux-training.be/files/books/LinuxFun.pdf](http://linux-training.be/files/books/LinuxFun.pdf)
 1. 3b. Display the type of file of wolf.jpg and LinuxFun.pdf
 1. 3c. Rename wolf.jpg to wolf.pdf (use mv).
 1. 3d. Display the type of file of wolf.pdf and LinuxFun.pdf.
