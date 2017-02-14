@@ -34,4 +34,9 @@ We will use python 3.3 or later.
 -marta@marta-ubuntu:~$ python3 -V
 Python 3.5.2
 ```
+**This** Chapter 1 presents eight key pieces of Python that are sufficient for writing
+complete programs. It also describes some of the Python programming
+environments that are available and presents two tiny example programs, both
+built using the eight key pieces of Python covered earlier in the chapter.
+
 
