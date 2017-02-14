@@ -39,4 +39,16 @@ complete programs. It also describes some of the Python programming
 environments that are available and presents two tiny example programs, both
 built using the eight key pieces of Python covered earlier in the chapter.
 
+## Run Python programs
+Because the directory with programs is too long `/home/marta/IOS\ 655\ Python\ a\ Bash/diveintopython3-master/examples` we will make symbolic link `/home/marta/examples`. Then we will put exaples to the `$PATH`. Because it is the Python we will make it in Python.
+```diff
+-marta@marta-ubuntu:~$ ln -s /home/marta/IOS\ 655\ Python\ a\ Bash/diveintopython3-master/examples/ /home/marta/examples/ 
+
+->>> import sys
+->>> sys.path.append("/home/marta/examples/")
+
++[hello.py](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py)
+```
+
+
 
