@@ -1,2 +1,37 @@
 # Chapter 1. Rapid Introduction to Procedural Programming
 
+Python is probably the easiest-to-learn and nicest-to-use programming lan-
+guage in widespread use. Python code is clear to read and write, and it is con-
+cise without being cryptic.
+
+Python is a cross-platform language: In general, the same Python program can
+be run on Windows and Unix-like systems such as Linux, BSD, and Mac OS X,
+simply by copying the file or files that make up the program to the target
+machine, with no “building” or compiling necessary.
+
+[The teaching book is here](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/book.programming_in_python_3.summerfield.pdf)
+
+One of Python’s great strengths is that it comes with a very complete standard
+library—this allows us to do such things as download a file from the Internet,
+unpack a compressed archive file, or create a web server, all with just one or a
+few lines of code. And in addition to the standard library, thousands of third-
+party libraries are available, some providing more powerful and sophisticat-
+ed facilities than the standard library—for example, the Twisted networking
+library and the NumPy numeric library—while others provide functionality
+that is too specialized to be included in the standard library—for example, the
+SimPy simulation package. Most of the third-party libraries are available from
+the Python Package Index, pypi.python.org/pypi .
+
+Python can be used to program in procedural, object-oriented, and to a lesser
+extent, in functional style, although at heart Python is an object-oriented
+language.
+
+The examples, exercise solutions, and the book’s
+errata are available online at [www.qtrac.eu/py3book.html](www.qtrac.eu/py3book.html) .
+
+We will use python 3.3 or later. 
+```diff
+-marta@marta-ubuntu:~$ python3 -V
+Python 3.5.2
+```
+
