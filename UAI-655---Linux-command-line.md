@@ -529,23 +529,52 @@ entire file system by accident.
 * **cp**
 To copy a file, use `cp` with a source and a target argument.
 ```diff 
-
+-marta@marta-ubuntu:~$ touch madonna
+-marta@marta-ubuntu:~$ cp madonna Madonna
 ```
 If the target is a directory, then the source files are copied to that **target directory**.
 ```diff 
-
+-marta@marta-ubuntu:~$ cd IOS\ 655\ Python\ a\ Bash/
+-marta@marta-ubuntu:~/IOS 655 Python a Bash$ cp ../madonna .
+-marta@marta-ubuntu:~/IOS 655 Python a Bash$ ls madonna 
+madonna
 ```
 To copy complete directories, use `cp -r` (the -r option forces recursive copying of all files
 in all subdirectories).
 ```diff 
+-marta@marta-ubuntu:~$ cp -r Pictures/ Pictures1
+-marta@marta-ubuntu:~$ ls Pictures
+Wallpapers
+-marta@marta-ubuntu:~$ ls P*
+Pictures:
+Wallpapers
 
+Pictures1:
+Wallpapers
 ```
 You can also use cp to copy multiple files into a directory. In this case, **the last argument**
 **(a.k.a. the target) must be a directory**.
 ```diff 
-
+-marta@marta-ubuntu:~$ cp madonna Madonna Pictures1/
+-marta@marta-ubuntu:~$ cp madonna Madonna ./Pictures1/
 ```
 To prevent `cp -i` from overwriting existing files, use the -i for interactive option.
+```diff 
+-marta@marta-ubuntu:~$ alias cp='cp -i'
+-marta@marta-ubuntu:~$ cp madonna Madonna ./Pictures1/
+cp: overwrite './Pictures1/madonna'? y
+cp: overwrite './Pictures1/Madonna'? y
+```
+
+* **rename**
+```diff 
+
+```
+* **practice: working with files**
+```diff 
+
+```
+* **solution: working with files**
 ```diff 
 
 ```
@@ -564,22 +593,6 @@ Reading state information... Done
 **Run Krusader**
 ![Run Krusader](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/run_krusader.png)
 * **mv**
-```diff 
-
-```
-* **rename**
-```diff 
-
-```
-* **practice: working with files**
-```diff 
-
-```
-* **solution: working with files**
-```diff 
-
-```
-
 ## working with file contents 
 * **head**
 ```diff 
