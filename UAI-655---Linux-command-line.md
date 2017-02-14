@@ -527,9 +527,42 @@ since being root implies that permissions don't apply to you. You can literally 
 entire file system by accident.
 
 * **cp**
+To copy a file, use `cp` with a source and a target argument.
 ```diff 
 
 ```
+If the target is a directory, then the source files are copied to that **target directory**.
+```diff 
+
+```
+To copy complete directories, use `cp -r` (the -r option forces recursive copying of all files
+in all subdirectories).
+```diff 
+
+```
+You can also use cp to copy multiple files into a directory. In this case, **the last argument**
+**(a.k.a. the target) must be a directory**.
+```diff 
+
+```
+To prevent `cp -i` from overwriting existing files, use the -i for interactive option.
+```diff 
+
+```
+**Krusader**
+For easier handling with files and directories, install **Krusader**
+![Krusader for easy handling with files and directories](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/krusader.png)
+
+```diff 
+-marta@marta-ubuntu:~$ sudo apt-get install krusader
+[sudo] password for marta: 
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+
+```
+**Run Krusader**
+![Run Krusader](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/run_krusader.png)
 * **mv**
 ```diff 
 
