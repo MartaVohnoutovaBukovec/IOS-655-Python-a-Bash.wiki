@@ -469,7 +469,7 @@ TypeError: 'int' object is not iterable
 ## Input/Output
 
 **Ex22**
-
+```diff
 `while True:`
 	`num = int(input("Enter a positive number to proceed or 0 to exit: "))`
 	`if num < 0:`
@@ -501,8 +501,51 @@ TypeError: 'int' object is not iterable
                 `break`
 `if count:`
         `print("count =", count, "total =", total, "mean =", total / count)`
+```
 
 ## Creating and Calling Functions
+
+```diff
+`def functionName(arguments):`
+    `suite`
+
+`def get_int(msg):`
+   `while True:`
+      `try:`
+           `i = int(input(msg))`
+           `return i`
+      `except ValueError as err:`
+           `print(err)`
+
+`age = get_int("enter your age: ")`
+```
+The arguments are optional and multiple arguments must be comma-separated. Every Python function has a return value; this defaults to None unless we return from the function using the syntax return value , in which case value is returned. The return value can be just one value or a tuple of values. The return value can be ignored by the caller, in which case it is simply thrown away. Note that def is a statement that works in a similar way to the assignment operator. When def is executed a function object is created and an object reference with the specified name is created and set to refer to the function object. Since functions are objects, they can be stored in collection data types and passed as arguments to other functions, as we will see in later chapters.
+
+# Examples
+
+**bigdigits.py**
+
+`Zero = ["  ***  ",`
+        `" *   * ",`
+        `"*     *",`
+        `"*     *",`
+        `"*     *",`
+        `" *   * ",`
+        `"  ***  "]`
+`One = [" * ", "** ", " * ", " * ", " * ", " * ", "***"]`
+`Two = [" *** ", "*   *", "*  * ", "  *  ", " *   ", "*    ", "*****"]`
+`Three = [" *** ", "*   *", "    *", "  ** ", "    *", "*   *", " *** "]`
+`Four = ["   *  ", "  **  ", " * *  ", "*  *  ", "******", "   *  ",`
+        `"   *  "]`
+`Five = ["*****", "*    ", "*    ", " *** ", "    *", "*   *", " *** "]`
+`Six = [" *** ", "*    ", "*    ", "**** ", "*   *", "*   *", " *** "]`
+`Seven = ["*****", "    *", "   * ", "  *  ", " *   ", "*    ", "*    "]`
+`Eight = [" *** ", "*   *", "*   *", " *** ", "*   *", "*   *", " *** "]`
+`Nine = [" ****", "*   *", "*   *", " ****", "    *", "    *", "    *"]`
+
+`Digits = [Zero, One, Two, Three, Four, Five, Six, Seven, Eight, Nine]`
+
+
 
 **Homework**
 Try this
