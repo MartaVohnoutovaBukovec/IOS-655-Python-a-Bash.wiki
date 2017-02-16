@@ -18,7 +18,8 @@ The course will be held every Friday (almost - 24.2 and 3.3. I cannot come) 10.3
 - We must agree on spare lectures.
 ```
 
-**The environment** 
+**The environment**
+
 **Sit and login all the time to the same computer**
 * virtual environment - right upper corner
 * click UAI Ubuntu / blue icon
