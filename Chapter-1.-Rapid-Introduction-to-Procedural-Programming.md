@@ -7,7 +7,7 @@ cise without being cryptic.
 Python is a cross-platform language: In general, the same Python program can
 be run on Windows and Unix-like systems such as Linux, BSD, and Mac OS X,
 simply by copying the file or files that make up the program to the target
-machine, with no “building” or compiling necessary.
+machine, with no “building” or compiling necessary. See more [https://docs.python.org/3/](https://docs.python.org/3/)
 
 [The teaching book is here](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/book.programming_in_python_3.summerfield.pdf)
 
@@ -46,8 +46,25 @@ Because the directory with programs is too long `/home/marta/IOS\ 655\ Python\ a
 
 ->>> import sys
 ->>> sys.path.append("/home/marta/examples/")
+or in bash
+-export PATH=$PATH:/home/marta/examples
+-export PYTHONPATH=$PYTHONPATH:/home/marta/examples
+ run directly
+-marta@marta-ubuntu:~$ ./examples/hello.py 
+Hello World!
+
+run from python3
+-marta@marta-ubuntu:~$ python3 ./examples/hello.py
+Hello World!
+
+run from IDLE
+
 ```
 [hello.py](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py)
+
+**IDLE**
+Based on Tkinter, platform independent. We will use it in this course.
+
 
 
 
