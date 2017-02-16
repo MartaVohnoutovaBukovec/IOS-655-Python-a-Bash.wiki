@@ -238,7 +238,61 @@ If we give an index position that is out of range, an exception will be raisedâ€
 briefly introduce **exception-handling** in Piece #5, and fully cover exceptions in
 Chapter 4.
 
-**Logical operators**
+## Logical operators
+**Identity operators**
+The is operator is a binary operator that returns True if its left-hand object reference is referring to the
+same object as its right-hand object reference. So it is **fast**
+```diff
+->>> a=[12,.10,7]
+->>> b=[12,.10,7]
+->>> a == b #Comparison operator
+True
+->>> a is b
+False
+->>> a = b
+->>> a is b
+True
+```
+**Comparison operators**
+Compares values.
+```diff
+->>> a,b=2,6
+->>> a == b
+False
+->>> a < b
+True
+->>> a <= b, a != b, a >= b, a > b
+(True, True, False, False)
+->>> a <= b and a != b or a >= b or a > b
+True
+
+->>> 0<=a<=10
+True
+
+->>> a,b=5,"5"
+->>> a == b
+False
+->>> a < b
+Traceback (most recent call last):
+  File "<pyshell#39>", line 1, in <module>
+    a < b
+TypeError: unorderable types: int() < str()
+->>> a < int(b)
+False
+
+->>> l
+[45, 'forty nine', 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']
+->>> 45 in l
+True
+
+**string**
+->>> m="Marta"
+->>> "a" in m
+True
+->>> "f" in l[1]
+True
+
+```
 
 
 **Homework**
