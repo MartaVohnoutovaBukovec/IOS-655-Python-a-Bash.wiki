@@ -19,12 +19,14 @@ The course will be held every Friday (almost - 24.2 and 3.3. I cannot come) 10.3
 ```
 
 **The environment** 
-
+**Sit and login all the time to the same computer**
+* virtual environment - right upper corner
+* click UAI Ubuntu / blue icon
 * Linux Ubuntu 16.04 64bit
 * Python 3.5.2 
 * Internet access
-* user student1..20 
-* password UAI655
+* user user 
+* password Aa123456
 
 **Recommended literature**
 
