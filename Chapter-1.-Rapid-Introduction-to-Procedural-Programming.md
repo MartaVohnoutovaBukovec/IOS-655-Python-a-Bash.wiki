@@ -74,7 +74,7 @@ Based on Tkinter, platform independent. We will use it in this course.
 
 **Data types**
 
-2. Built-in Functions
+**Built-in Functions**
 The Python interpreter has a number of functions and types built into it that are always available. They are listed here in alphabetical order.
 
 [Built-in Functions](https://docs.python.org/3/library/functions.html)		
@@ -158,6 +158,49 @@ a b c d e f g h i j k l m n o p q r s t u v w x y z
 ->>> int("femalewolf",36)
 1564641962993283
 ```
+**Object references**
+
+Once we have some data types, the next thing we need are variables in which
+to store them. Python doesn’t have variables as such, but instead has object
+references.
+
+*x = "blue"
+*y = "green"
+*z = x
+The syntax is simply `objectReference = value` .
+
+The names used for object references (called **identifiers**) have a few restrictions.
+In particular, they may not be the same as any of Python’s keywords, and must start with a letter or an underscore and be followed by zero or more nonwhite- space letter, underscore, or digit characters. There is no length limit, and the letters and digits are those defined by Unicode, that is, they include, but are not limited to, ASCII’s letters and digits (“a”, “b”, ..., “z”, “A”, “B”, ..., “Z”, “0”, “1”, ..., “9”). Python identifiers are case-sensitive, so for example, LIMIT , Limit , and limit are three different identifiers.
+
+**Collection data types**
+
+Python provides several collection data types that can hold items, including associative arrays and sets. But here we will introduce just two: **tuple and list** . Python tuples and lists can be used to hold any number of data items of any data types. Tuples are immutable, so once they are created we cannot change them. Lists are
+mutable, so we can easily insert items and remove items whenever we want. Tuples are created using commas ( , ), as these examples show—and note that here, and from now on, we don’t use bold to distinguish what you type:
+
+```diff
+->>> "Denmark", "Finland", "Norway", "Sweden"
+('Denmark', 'Finland', 'Norway', 'Sweden')
+->>> t="Denmark",
+->>> type(t)
+<class 'tuple'>
+
+->>> q=445,"445",-15,"Marta"
+->>> type(q)
+<class 'tuple'>
+
+->>> q[3]
+'Marta'
+->>> len(q)
+4
 
 
+```
+
+**Homework**
+Try this
+**[The string](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/string-input.txt)** 
+*"0100100100100000011000010110110100100000011010000110111101101110011011110111001001100101011001000010000001110100011011110010000001110111011001010110110001100011011011110110110101100101001000000111100101101111011101010010000001100001011011000110110000100000011010010110111000100000011101000110100001100101001000000101000001111001011101000110100001101111011011100010000001100011011011110111010101110010011100110110010100111010"
+
+Every letter has 8 digits and represents one letter in binary. Read it and send me it to my email
+`marta.vohnoutova@gmail.com` or `mvohnoutova@jcu.cz`
 
