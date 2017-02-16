@@ -279,7 +279,11 @@ Traceback (most recent call last):
 TypeError: unorderable types: int() < str()
 ->>> a < int(b)
 False
+```
 
+**Membership operators**
+
+```diff
 ->>> l
 [45, 'forty nine', 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']
 ->>> 45 in l
@@ -291,8 +295,47 @@ True
 True
 ->>> "f" in l[1]
 True
-
 ```
+
+**Logical operators**
+*and
+*or
+*not
+
+```diff
+->>> "f" not in l[1]
+False
+```
+## Control Flow Statements
+
+`if `statement and its `while` and `for` loops. We will also look at the very basics of exception-handling.
+**Terminology**
+A Boolean expression is anything that can be evaluated to produce a Boolean value ( True or False ). In Python, such an expression evaluates to False if it is the predefined constant False , the special object None , an empty sequence or collection (e.g., an empty string, list, or tuple), or a numeric data item of value 0; anything else is considered to be True . When we create our own custom data types, we can decide for ourselves what they should return in a Boolean context.
+In Python-speak a block of code, that is, a sequence of one or more statements, is called a suite. Because some of Python’s syntax requires that a **suite** be present, Python provides the keyword `pass` which is a statement that does nothing and that can be used where a suite is required (or where we want to indicate that we have considered a particular case) but where no processing is necessary.
+
+See the difference
+
+# break continue pass 
+
+`print("break")`
+`for i in range(0,10):`
+    `if i == 6:`
+        `break`
+    `print(i)`
+
+`print("continue")`
+`for i in range(0,10):`
+    `if i == 6:`
+        `print("here")`
+        `continue`
+    `print(i)`
+
+`print("pass")`
+`for i in range(0,10):`
+    `if i == 6:`
+        `print("here")`
+        `pass`
+    `print(i)`
 
 
 **Homework**
