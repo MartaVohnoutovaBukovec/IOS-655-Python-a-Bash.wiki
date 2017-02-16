@@ -524,7 +524,7 @@ The arguments are optional and multiple arguments must be comma-separated. Every
 # Examples
 
 **bigdigits.py**
-
+```diff
 `Zero = ["  ***  ",`
         `" *   * ",`
         `"*     *",`
@@ -544,7 +544,7 @@ The arguments are optional and multiple arguments must be comma-separated. Every
 `Nine = [" ****", "*   *", "*   *", " ****", "    *", "    *", "    *"]`
 
 `Digits = [Zero, One, Two, Three, Four, Five, Six, Seven, Eight, Nine]`
-
+```
 
 
 **Homework**
