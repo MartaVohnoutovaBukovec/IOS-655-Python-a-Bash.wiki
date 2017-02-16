@@ -238,7 +238,21 @@ If we give an index position that is out of range, an exception will be raised�
 briefly introduce **exception-handling** in Piece #5, and fully cover exceptions in
 Chapter 4.
 
-## Logical operators
+# Types of Operators
+[https://www.tutorialspoint.com/python/python_basic_operators.htm](https://www.tutorialspoint.com/python/python_basic_operators.htm)
+
+*Arithmetic Operators
+*Comparison (Relational) Operators
+*Assignment Operators
+*Logical Operators
+*Bitwise Operators
+*Membership Operators
+*Identity Operators
+
+## Logical operators - 
+
+
+
 **Identity operators**
 The is operator is a binary operator that returns True if its left-hand object reference is referring to the
 same object as its right-hand object reference. So it is **fast**
@@ -315,8 +329,8 @@ In Python-speak a block of code, that is, a sequence of one or more statements, 
 
 See the difference
 
-# break continue pass 
-
+**break continue pass**
+```diff
 `print("break")`
 `for i in range(0,10):`
     `if i == 6:`
@@ -336,7 +350,159 @@ See the difference
         `print("here")`
         `pass`
     `print(i)`
+```
+**If-elif-else**
+```diff
+`if lines < 1000:`
+   `print("small")`
+`elif lines < 10000:`
+   `print("medium")`
+`else:`
+   `print("large")`
+```
+**While ...**
+```diff
+`while True:`
+    `item = get_next_item()`
+    `if not item:`
+        `break`
+    `process_item(item)`
+```
+**for**
+````diff`
+`->>> l=[45, 'forty nine', 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']`
+`->>> for i in l:`
+	`print(i)`
 
+	
+`45`
+`forty nine`
+`aardvark`
+`-879`
+`49`
+`zebra`
+`Tyrion Lanister`
+
+`->>> for i in range(len(l)):`
+	`print(i,". item is ",l[i])`
+
+	
+`0 . item is  45`
+`1 . item is  forty nine`
+`2 . item is  aardvark`
+`3 . item is  -879`
+`4 . item is  49`
+`5 . item is  zebra`
+`6 . item is  Tyrion Lanister`
+```
+## Exception handling
+`try:`
+   `try_suite`
+`except exception1 as variable1:`
+   `exception_suite1`
+`...`
+`except exceptionN as variableN:`
+   `exception_suiteN`
+
+```diff
+->>> while True:
+...     try:
+...         x = int(input("Please enter a number: "))
+...         break
+...     except ValueError:
+...         print("Oops!  That was no valid number.  Try again...")
+
+
+or
+
+`class B(Exception):`
+    `pass`
+
+`class C(B):`
+
+    `pass`
+
+`class D(C):`
+    `pass`
+
+`for cls in [B, C, D]:`
+    `try:`
+        `raise cls()`
+    `except D:`
+        `print("D")`
+    `except C:`
+        `print("C")`
+    `except B:`
+        `print("B")`
+```
+The logic works like this. If the statements in the try block’s suite all execute without raising an exception, the except blocks are skipped. If an exception is raised inside the try block, control is immediately passed to the suite corresponding to the first matching exception — this means that any statements in the suite that follow the one that caused the exception will not be executed.
+
+[Built-in exceptions](https://docs.python.org/3/library/exceptions.html)
+or
+[List of built-in exceptions](https://www.tutorialspoint.com/python/standard_exceptions.htm)
+
+## Arithmetic Operators
+**`+ - * / % ** //`**
+Try them in IDLE
+
+```diff
+->>> seeds = ["sesame", "sunflower"]
+->>> seeds += ["pumpkin"]
+->>> seeds
+['sesame', 'sunflower', 'pumpkin']
+->>> seeds += 5
+Traceback (most recent call last):
+  File "<pyshell#62>", line 1, in <module>
+    seeds += 5
+TypeError: 'int' object is not iterable
+->>> seeds += "5"
+->>> seeds += [5]
+
+->>> seeds += "coconut"
+->>> seeds
+['sesame', 'sunflower', '5', 5, 'c', 'o', 'c', 'o', 'n', 'u', 't']
+->>> seeds += ["coconut"]
+->>> seeds
+['sesame', 'sunflower', '5', 5, 'c', 'o', 'c', 'o', 'n', 'u', 't', 'coconut']
+
+```
+## Input/Output
+
+**Ex22**
+
+`while True:`
+	`num = int(input("Enter a positive number to proceed or 0 to exit: "))`
+	`if num < 0:`
+		`print ("Please enter a positive number only.")`
+		`continue`
+	`elif num == 0:`
+		`print ("Exiting program...")`
+		`break`
+	`num_cube = (num ** 3)`
+	`print ("The cube of {0} is {1}.".format (num, num_cube))`
+`print ("Operation completed.")`
+
+**or**
+
+`print("Type integers, each followed by Enter; or ^D or ^Z to finish")`
+`total = 0`
+`count = 0`
+`while True:`
+        `try:`
+                `line = input()`
+                `if line:`
+                        `number = int(line)`
+                        `total += number`
+                        `count += 1`
+        `except ValueError as err:`
+                `print(err)`
+                `continue`
+        `except EOFError:`
+                `break`
+`if count:`
+        `print("count =", count, "total =", total, "mean =", total / count)`
+
+## Creating and Calling Functions
 
 **Homework**
 Try this
