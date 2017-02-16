@@ -91,7 +91,12 @@ chr()	frozenset()	list()	range()	vars()
 classmethod()	getattr()	locals()	repr()	zip()
 compile()	globals()	map()	reversed()	__import__()
 complex()	hasattr()	max()	round()	 
-delattr()	hash()	memoryview()	set()	 
+delattr()	hash()	memoryview()	set()	
+
+```diff
+->>> dir(__builtins__)
+['ArithmeticError', 'AssertionError', 'AttributeError', 'BaseException', 'BlockingIOError', 'BrokenPipeError', 'BufferError', 'BytesWarning', 'ChildProcessError', 'ConnectionAbortedError', 'ConnectionError', 'ConnectionRefusedError', 'ConnectionResetError', 'DeprecationWarning', 'EOFError', 'Ellipsis', 'EnvironmentError', 'Exception', 'False', 'FileExistsError', 'FileNotFoundError', 'FloatingPointError', 'FutureWarning', 'GeneratorExit', 'IOError', 'ImportError', 'ImportWarning', 'IndentationError', 'IndexError', 'InterruptedError', 'IsADirectoryError', 'KeyError', 'KeyboardInterrupt', 'LookupError', 'MemoryError', 'NameError', 'None', 'NotADirectoryError', 'NotImplemented', 'NotImplementedError', 'OSError', 'OverflowError', 'PendingDeprecationWarning', 'PermissionError', 'ProcessLookupError', 'RecursionError', 'ReferenceError', 'ResourceWarning', 'RuntimeError', 'RuntimeWarning', 'StopAsyncIteration', 'StopIteration', 'SyntaxError', 'SyntaxWarning', 'SystemError', 'SystemExit', 'TabError', 'TimeoutError', 'True', 'TypeError', 'UnboundLocalError', 'UnicodeDecodeError', 'UnicodeEncodeError', 'UnicodeError', 'UnicodeTranslateError', 'UnicodeWarning', 'UserWarning', 'ValueError', 'Warning', 'ZeroDivisionError', '_', '__build_class__', '__debug__', '__doc__', '__import__', '__loader__', '__name__', '__package__', '__spec__', 'abs', 'all', 'any', 'ascii', 'bin', 'bool', 'bytearray', 'bytes', 'callable', 'chr', 'classmethod', 'compile', 'complex', 'copyright', 'credits', 'delattr', 'dict', 'dir', 'divmod', 'enumerate', 'eval', 'exec', 'exit', 'filter', 'float', 'format', 'frozenset', 'getattr', 'globals', 'hasattr', 'hash', 'help', 'hex', 'id', 'input', 'int', 'isinstance', 'issubclass', 'iter', 'len', 'license', 'list', 'locals', 'map', 'max', 'memoryview', 'min', 'next', 'object', 'oct', 'open', 'ord', 'pow', 'print', 'property', 'quit', 'range', 'repr', 'reversed', 'round', 'set', 'setattr', 'slice', 'sorted', 'staticmethod', 'str', 'sum', 'super', 'tuple', 'type', 'vars', 'zip']
+``` 
 
 One fundamental thing that any programming language must be able to do is represent items of data. Python provides several built-in data types, but we will concern ourselves with only two of them for now. Python represents integers (positive and negative whole numbers) using the int type, and it represents strings (sequences of Unicode characters) using the str type. Here are some examples of integer and string literals:
 
@@ -177,6 +182,7 @@ In particular, they may not be the same as any of Python’s keywords, and must 
 Python provides several collection data types that can hold items, including associative arrays and sets. But here we will introduce just two: **tuple and list** . Python tuples and lists can be used to hold any number of data items of any data types. Tuples are immutable, so once they are created we cannot change them. Lists are
 mutable, so we can easily insert items and remove items whenever we want. Tuples are created using commas ( , ), as these examples show—and note that here, and from now on, we don’t use bold to distinguish what you type:
 
+**Tuple**
 ```diff
 ->>> "Denmark", "Finland", "Norway", "Sweden"
 ('Denmark', 'Finland', 'Norway', 'Sweden')
@@ -192,9 +198,48 @@ mutable, so we can easily insert items and remove items whenever we want. Tuples
 'Marta'
 ->>> len(q)
 4
+>>> t+q
+('Denmark', 445, '445', -15, 'Marta')
+>>> t.append(45)
+Traceback (most recent call last):
+  File "<pyshell#10>", line 1, in <module>
+    t.append(45)
+AttributeError: 'tuple' object has no attribute 'append'
 
+->>> len("one",)
+3
+->>> len(("one",))
+1
+```
+**List**
+```diff
+->>> l=['zebra', 49, -879, 'aardvark', 200]
+->>> type(l)
+<class 'list'>
+->>>l.append(45)
+->>> l
+['zebra', 49, -879, 'aardvark', 200, 45]
+->>> dir(list)
+->>> l.reverse()
+->>> l
+[45, 200, 'aardvark', -879, 49, 'zebra']
+
+**Procedural append**
+->>> list.append(l, "Tyrion Lanister")
+->>> l
+[45, 200, 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']
+
+->>> l[1] = "forty nine"
+->>> l
+[45, 'forty nine', 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']
 
 ```
+If we give an index position that is out of range, an exception will be raised—we
+briefly introduce **exception-handling** in Piece #5, and fully cover exceptions in
+Chapter 4.
+
+**Logical operators**
+
 
 **Homework**
 Try this
