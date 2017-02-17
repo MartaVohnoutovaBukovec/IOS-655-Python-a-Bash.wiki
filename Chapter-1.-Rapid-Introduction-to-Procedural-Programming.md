@@ -64,6 +64,18 @@ run from python3
 -marta@marta-ubuntu:~$ python3 ./examples/hello.py
 Hello World!
 
+run from pythonscript >>>
+```diff
+->>> import subprocess
+->>> subprocess.call(['python3', 'hello.py'])
+Hello World!
+0
+->>> subprocess.call(['python3', '/home/marta/examples/hello.py'])
+Hello World!
+0
+->>> 
+
+```
 run from IDLE
 
 ```
