@@ -64,8 +64,8 @@ run from python3
 -marta@marta-ubuntu:~$ python3 ./examples/hello.py
 Hello World!
 
-run from pythonscript >>>
-```diff
+run from pythonscript or run from IDLE >>>
+
 ->>> import subprocess
 ->>> subprocess.call(['python3', 'hello.py'])
 Hello World!
@@ -74,9 +74,6 @@ Hello World!
 Hello World!
 0
 ->>> 
-
-```
-run from IDLE
 
 ```
 [hello.py](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py)
