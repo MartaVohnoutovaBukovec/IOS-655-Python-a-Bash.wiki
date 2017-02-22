@@ -2,15 +2,29 @@
 
 some text
 
-Example - convert any number base to any number base
+## Example - convert any number base to any number base
 
 ```diff
+any number base to 10-base
+->>> int("cangaroo",36)
+963555890856
+
+10-base to 2 (b) (bin), 8 (o) (oct) , 16 (x) (hex) base
+->>> format(12456897,"b")
+'101111100001001111000001'
+
+or
+
+->>> oct(12456897)
+'0o57411701'
+
+Example program
 # any base to any base function example
 # Function definition is here
+
 def base_to_base(s_in,b_in,b_out):
    return str_base(int(str(s_in),b_in),"0123456789abcdefghijklmnopqrstuvwxyz"[:b_out])
    
-
 def str_base(number, base):
    (d,m) = divmod(number, len(base))
    if d > 0:
