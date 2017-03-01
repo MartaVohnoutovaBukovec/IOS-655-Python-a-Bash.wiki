@@ -18,11 +18,11 @@ We can import it as a module and have three ways.
 ->>> import mCipher
 ->>> mCipher.vigenere("I have a cat her name is Tit","Titan",1)
 'TITANTITANTITANTITANT'
-->>> mCipher.vigenere("I have a cat her name is Tit","I have a cat her name is Tit",1)
-'IHAVEACATHERNAMEISTIT'
+
 ->>> from mCipher import vigenere
 ->>> vigenere("I have a cat her name is Tit","Titan",1)
 'TITANTITANTITANTITANT'
+
 ->>> from mCipher import vigenere as v
 ->>> v("I have a cat her name is Tit","Titan",1)
 'TITANTITANTITANTITANT'
