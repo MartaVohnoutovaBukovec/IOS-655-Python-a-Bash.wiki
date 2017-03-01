@@ -66,15 +66,15 @@ We can import it as a module and have three ways.
 ```diff
 ->>> import mCipher
 ->>> mCipher.vigenere("I have a cat her name is Tit","Titan",1)
-'TITANTITANTITANTITANT'
+'BPTVRTKTTUXZGAZXQLTVM'
 
 ->>> from mCipher import vigenere
 ->>> vigenere("I have a cat her name is Tit","Titan",1)
-'TITANTITANTITANTITANT'
+''BPTVRTKTTUXZGAZXQLTVM''
 
 ->>> from mCipher import vigenere as v
-->>> v("I have a cat her name is Tit","Titan",1)
-'TITANTITANTITANTITANT'
+->>> v("BPTVRTKTTUXZGAZXQLTVM","Titan",0)
+'IHAVEACATHERNAMEISTIT'
 ```
 
 ## Excercise - convert any number base to any number base
