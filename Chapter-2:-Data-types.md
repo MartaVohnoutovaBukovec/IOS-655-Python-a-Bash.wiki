@@ -3,9 +3,11 @@
 ## Development drawing for Linux
 Try [yEd Graph Editor](http://www.yworks.com/products/yed/download) 
 
-some text
+## Excercise - Vigenere cipher
 
-## Example - convert any number base to any number base
+[Example of brief development diagram](https://www.lucidchart.com/documents/edit/6f2f08e5-305e-4120-b335-d389f79ca6e5#)
+
+## Excercise - convert any number base to any number base
 
 ```diff
 any number base to 10-base
