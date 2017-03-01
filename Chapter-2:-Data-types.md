@@ -9,6 +9,25 @@ or
 
 [Example of brief development diagram](https://www.lucidchart.com/documents/edit/6f2f08e5-305e-4120-b335-d389f79ca6e5#)
 ![Vigenere cipher brief diagram](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png)
+
+### Imports
+We have a programm **mCipher** with one definition **vigenere** and it is saved in **python library**. 
+We can import it as a module and have three ways.
+
+```diff
+->>> import mCipher
+->>> mCipher.vigenere("I have a cat her name is Tit","Titan",1)
+'TITANTITANTITANTITANT'
+->>> mCipher.vigenere("I have a cat her name is Tit","I have a cat her name is Tit",1)
+'IHAVEACATHERNAMEISTIT'
+->>> from mCipher import vigenere
+->>> vigenere("I have a cat her name is Tit","Titan",1)
+'TITANTITANTITANTITANT'
+->>> from mCipher import vigenere as v
+->>> v("I have a cat her name is Tit","Titan",1)
+'TITANTITANTITANTITANT'
+```
+
 ## Excercise - convert any number base to any number base
 
 ```diff
