@@ -2,6 +2,8 @@
 
 ## Development drawing for Linux
 Try [yEd Graph Editor](http://www.yworks.com/products/yed/download) 
+or 
+[Lucidchart free version](https://www.lucidchart.com/)
 
 ## Excercise - Vigenere cipher
 
