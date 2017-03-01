@@ -6,9 +6,58 @@ or
 [Lucidchart free version](https://www.lucidchart.com/)
 
 ## Excercise - Vigenere cipher
+**Principle**
+[Vigenere cipher principle](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/864px-Vigen%C3%A8re_square_shading.svg.png)
 
 [Example of brief development diagram](https://www.lucidchart.com/documents/edit/6f2f08e5-305e-4120-b335-d389f79ca6e5#)
 ![Vigenere cipher brief diagram](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png)
+
+## Program Vigenere cipher
+```diff
+# Module mCipher
+# Vigerere cipher function
+
+def vigenere(s,k,en):
+        
+    s,k=s.replace(" ","").upper(),k.replace(" ","").upper()     # remove all spaces and chenge to all capitals - for string and key
+    out_s = ""
+    
+    if len(s) > len(k):
+        k = (k * len(s))[0:len(s)]                              # add key to the length of string 
+    else:
+        k = k[:len(s)]
+
+    if en:       
+        for i in range(len(s)):
+            if ord(s[i]) in range(65,91):                       # outside alphabets let it be as it is
+                number_ord = ord(s[i]) + ord(k[i]) - 65
+                if number_ord > 90:                             # adjust alphabet boundary
+                    number_ord -= 26
+            else:
+                number_ord = ord(s[i])
+            
+            out_s = out_s + chr(number_ord)
+    else:
+        for i in range(len(s)):
+            if ord(s[i]) in range(65,91):                       # outside alphabets let it be as it is
+                number_ord = ord(s[i]) - ord(k[i]) + 65
+                if number_ord < 65:                             # adjust alphabet boundary
+                    number_ord += 26
+            else:
+                number_ord = ord(s[i])
+                
+            out_s = out_s + chr(number_ord)
+   
+    return  out_s
+
+#print(vigenere("kleinehaarschnittkoch","brinellrockwellvickers",1))
+#print(vigenere("LCMVRPSROTCYLYTOBMYGY","brinellrockwellvickers",0))
+
+#print(vigenere("zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz","brinellrockwellvickers",1))
+#print(vigenere("AQHMDKKQNBJVDKKUHBJDQRAQHMDKKQNB","brinellrockwellvickers",0))
+
+```
+
 
 ### Imports
 We have a programm **mCipher** with one definition **vigenere** and it is saved in **python library**. 
@@ -44,7 +93,7 @@ or
 ->>> oct(12456897)
 '0o57411701'
 
-Example program
+## Example program
 # any base to any base function example
 # Function definition is here
 
