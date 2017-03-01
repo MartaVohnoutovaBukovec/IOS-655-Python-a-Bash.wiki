@@ -7,7 +7,7 @@ or
 
 ## Excercise - Vigenere cipher
 **Principle**
-[Vigenere cipher principle](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/864px-Vigen%C3%A8re_square_shading.svg.png)
+![Vigenere table](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg)
 
 [Example of brief development diagram](https://www.lucidchart.com/documents/edit/6f2f08e5-305e-4120-b335-d389f79ca6e5#)
 ![Vigenere cipher brief diagram](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png)
