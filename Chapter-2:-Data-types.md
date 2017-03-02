@@ -61,16 +61,6 @@ all Unicode
 *boolean
 
 ```diff
-->>> a=True
-->>> type(a)
-<class 'bool'>
-->>> a is 1
-False
-->>> a == 1
-True
-->>> a is True
-True
-
 coding
 ->>> import locale
 ->>> locale.getpreferredencoding()
@@ -114,6 +104,37 @@ coding
 |i << j| Shifts i left by j bits; like i * (2 ** j) without overflow checking|
 |i >> j| Shifts i right by j bits; like i // (2 ** j) without overflow checking|
 |~i| Inverts i ’s bits|
+
+### Boolean
+_and or not_
+
+``diff
+->>> a=True
+->>> type(a)
+<class 'bool'>
+->>> a is 1
+False
+->>> a == 1
+True
+->>> a is True
+True
+```
+### Floating point
+```diff
+->>> for i in [0.00089, 8.9e-05, 8.9, -0.89,2,1+4j,True,"ab",[1,2,5]]:
+-	print(i,type(i))
+
+	
+0.00089 <class 'float'>
+8.9e-05 <class 'float'>
+8.9 <class 'float'>
+-0.89 <class 'float'>
+2 <class 'int'>
+(1+4j) <class 'complex'>
+True <class 'bool'>
+ab <class 'str'>
+[1, 2, 5] <class 'list'>
+```
 
 ## Try it practically
 ```diff
