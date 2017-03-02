@@ -57,7 +57,47 @@ all Unicode
 ```
 
 ### Integral Types
-|int|boolean|
+*int
+*boolean
+
+```diff
+->>> a=True
+->>> type(a)
+<class 'bool'>
+->>> a is 1
+False
+->>> a == 1
+True
+->>> a is True
+True
+
+coding
+->>> import locale
+->>> locale.getpreferredencoding()
+'UTF-8'
+```
+### Numeric Operators and Functions
+
+|Syntax |Description|
+|------------|-------------------------------------------------------------------------------------------|
+|x + y |Adds number x and number y|
+|x - y |Subtracts y from x|
+|x * y |Multiplies x by y|
+|x / y |Divides x by y ; always produces a float (or a complex if x or y is complex )|
+|x // y| Divides x by y ; truncates any fractional part so always produces an int result; see also the round() function|
+|x % y| Produces the modulus (remainder) of dividing x by y|
+|x ** y| Raises x to the power of y ; see also the pow() functions|
+|-x| Negates x ; changes x ’s sign if nonzero, does nothing if zero|
+|+x |Does nothing; is sometimes used to clarify code|
+|abs(x)| Returns the absolute value of x|
+|divmod(x, y) |Returns the quotient and remainder of dividing x by y as a tuple of two integers|
+|pow(x, y)| Raises x to the power of y ; the same as the ** operator|
+|pow(x, y, z)|faster alternative to (x ** y) % z|
+|round(x, n)| Returns x rounded to n integral digits if n is a negative int or returns x rounded to n decimal places if n is a positive int, the returned value has the same type as x|
+|bin(i)| Returns the binary representation of int i as a string|
+|hex(i)|Returns the hexadecimal representation of i as a string |
+|int(x)| Converts object x to an integer; raises ValueError on failure—or TypeError if x ’s data type does not support integer conversion. If x is a floating-point number it is truncated.|
+|int(s, base)| Converts str s to an integer; raises ValueError on failure. If the optional base argument is given it should be an integer between 2 and 36 inclusive. Returns the octal representation of i as a string|
 
 
 ## Excercise - Vigenere cipher
