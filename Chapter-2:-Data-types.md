@@ -108,7 +108,7 @@ coding
 ### Boolean
 _and or not_
 
-``diff
+```diff
 ->>> a=True
 ->>> type(a)
 <class 'bool'>
@@ -120,10 +120,11 @@ True
 True
 ```
 ### Floating point
+Python provides three kinds of floating-point values: the built-in _float_ and _complex_ types, and the _decimal_. If an operation is attempted using incompatible types, a _TypeError_ exception is raised.
+
 ```diff
 ->>> for i in [0.00089, 8.9e-05, 8.9, -0.89,2,1+4j,True,"ab",[1,2,5]]:
 -	print(i,type(i))
-
 	
 0.00089 <class 'float'>
 8.9e-05 <class 'float'>
@@ -152,6 +153,47 @@ Decimal('3.141592653589793115997963468544185161590576171875')
 Decimal('3.1415926535898')
 
 ```
+### Math Module’s Functions and Constants
+
+|Syntax |Description|
+|------------|-------------------------------------------------------------------------------|
+|math.acos(x)| Returns the arc cosine of x in radians|
+|math.acosh(x) | Returns the arc hyperbolic cosine of x in radians|
+|math.asin(x) |Returns the arc sine of x in radians|
+|math.asinh(x) |Returns the arc hyperbolic sine of x in radians|
+|math.atan(x) |Returns the arc tangent of x in radians|
+|math.atan2(y, x) |Returns the arc tangent of y / x in radians|
+|math.atanh(x) |Returns the arc hyperbolic tangent of x in radians|
+|math.ceil(x) |Returns ⎡ x ⎤ , i.e., the smallest integer greater than or equal to x as an int|
+|math.copysign(x,y) |Returns x with y ’s sign|
+|math.cos(x) |Returns the cosine of x in radians|
+|math.cosh(x) |Returns the hyperbolic cosine of x in radians|
+|math.degrees(r) |Converts float r from radians to degrees|
+|math.e| The constant e; approximately 2.718 281 828 459 045 1|
+|math.exp(x)| Returns e x , i.e., math.e ** x|
+|math.fabs(x) |Returns \| x \|, i.e., the absolute value of x as a float|
+|math.factorial(x) |Returns x!|
+|math.floor(x) |Returns ⎣ x ⎦ , i.e., the largest integer less than or equal to x as an int|
+|math.fmod(x, y) |Produces the modulus (remainder) of dividing x by y ; this produces better results than % for float s|
+|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float ) and e the exponent (as an int ) so, x = m × 2 ; see math.ldexp()|
+|math.fsum(i) |Returns the sum of the values in iterable i as a float|
+|math.hypot(x, y) |Returns √ x 2 + y 2 18 ➤|
+|math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
+|math.isnan(x) Returns True if float x is nan (“not a number”)|
+|math.ldexp(m, e) |Returns m × 2 ; effectively the inverse of math.frexp()|
+|math.log(x, b) |Returns log b x; b is optional and defaults to math.e|
+|math.log10(x)| Returns log 10 x|
+|math.log1p(x) |Returns log e (1 + x); accurate even when x is close to 0|
+|math.modf(x) |Returns x ’s fractional and whole parts as two floats|
+|math.pi |The constant π; approximately 3.141 592 653 589 793 1|
+|math.pow(x, y) |Returns x y as a float|
+|math.radians(d) |Converts float d from degrees to radians|
+|math.sin(x) |Returns the sine of x in radians|
+|math.sinh(x)| Returns the hyperbolic sine of x in radians|
+|math.sqrt(x) |Returns √ x|
+|math.tan(x)| Returns the tangent of x in radians|
+|math.tanh(x) |Returns the hyperbolic tangent of x in radians|
+|math.trunc(x) |Returns the whole part of x as an int ; same as int(x)|
 
 ## Excercise - Vigenere cipher
 **Principle**
