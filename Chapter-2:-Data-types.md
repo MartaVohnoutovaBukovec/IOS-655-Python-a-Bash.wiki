@@ -14,20 +14,16 @@ ters from most non-English languages. Identifiers are case-sensitive - _mCipher,
 
 ### 2nd rule
 No identifier can have the same name as one of Python’s keywords.
-{| class="wikitable"
-|-
-! Header 1
-! Header 2
-! Header 3
-|-
-| row 1, cell 1
-| row 1, cell 2
-| row 1, cell 3
-|-
-| row 2, cell 1
-| row 2, cell 2
-| row 2, cell 3
-|}
+
+
+|Python’s |keywords ||||||
+| -----|------|------|-----|---- |------|------|
+| and |continue| except |global |lambda |pass |while|
+|as |def |False| if |None |raise| with|
+|assert |del |finally |import |nonlocal |return |yield|
+|break |elif |for |in |not |True |class| else |from| is |or| try | 
+
+
 
 ## Excercise - Vigenere cipher
 **Principle**
