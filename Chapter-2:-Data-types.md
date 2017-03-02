@@ -23,6 +23,41 @@ No identifier can have the same name as one of Python’s keywords.
 |assert |del |finally |import |nonlocal |return |yield|
 |break |elif |for |in |not |True |class| else |from| is |or| try | 
 
+Avoid using _NotImplemented_ and _Ellipsis_ , and the name of any of Python’s built-in data types (such as _int_ , _float_ , _list_ , _str_ , _tuple_ )
+
+Built-in function called _dir()_ returns a list of an object’s attributes. Those that begin with a capital letter are _Python’s built-in exceptions_; others are _function_ and _data type_ names. Names that begin with one or two leading underscores __ (and that don’t end with two underscores) are treated specially in some contexts.
+```diff
+->>> dir()
+['__builtins__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'a', 'i', 'q']
+
+->>> dir('__builtins__')
+['__add__', '__class__', '__contains__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getitem__', '__getnewargs__', '__gt__', '__hash__', '__init__', '__iter__', '__le__', '__len__', '__lt__', '__mod__', '__mul__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__rmod__', '__rmul__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', 'capitalize', 'casefold', 'center', 'count', 'encode', 'endswith', 'expandtabs', 'find', 'format', 'format_map', 'index', 'isalnum', 'isalpha', 'isdecimal', 'isdigit', 'isidentifier', 'islower', 'isnumeric', 'isprintable', 'isspace', 'istitle', 'isupper', 'join', 'ljust', 'lower', 'lstrip', 'maketrans', 'partition', 'replace', 'rfind', 'rindex', 'rjust', 'rpartition', 'rsplit', 'rstrip', 'split', 'splitlines', 'startswith', 'strip', 'swapcase', 'title', 'translate', 'upper', 'zfill']
+
+->>> a="124567"
+->>> a.__contains__("7")
+True
+
+->>> a.index("45")
+2
+
+->>> "A".islower()
+False
+```
+_ is used in _for ... in_ loops, when content of variable has no meaning. But is has content.
+```diff
+->>> _ = "Madonna"
+->>> _
+'Madonna'
+
+all Unicode
+->>> import math as m
+->>> π = m.pi
+->>> π
+3.141592653589793
+```
+
+### Integral Types
+|int|boolean|
 
 
 ## Excercise - Vigenere cipher
