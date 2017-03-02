@@ -79,7 +79,7 @@ coding
 ### Numeric Operators and Functions
 
 |Syntax |Description|
-|------------|-------------------------------------------------------------------------------------------|
+|-------------------|---------------------------------------------------------------------------------------|
 |x + y |Adds number x and number y|
 |x - y |Subtracts y from x|
 |x * y |Multiplies x by y|
@@ -94,11 +94,43 @@ coding
 |pow(x, y)| Raises x to the power of y ; the same as the ** operator|
 |pow(x, y, z)|faster alternative to (x ** y) % z|
 |round(x, n)| Returns x rounded to n integral digits if n is a negative int or returns x rounded to n decimal places if n is a positive int, the returned value has the same type as x|
+
+##Integer Conversion Functions
+
+|Syntax |Description|
+|-------------------|---------------------------------------------------------------------------------------|
 |bin(i)| Returns the binary representation of int i as a string|
 |hex(i)|Returns the hexadecimal representation of i as a string |
 |int(x)| Converts object x to an integer; raises ValueError on failure—or TypeError if x ’s data type does not support integer conversion. If x is a floating-point number it is truncated.|
 |int(s, base)| Converts str s to an integer; raises ValueError on failure. If the optional base argument is given it should be an integer between 2 and 36 inclusive. Returns the octal representation of i as a string|
 
+##Integer Bitwise Operators
+
+|Syntax |Description|
+|-------------------|---------------------------------------------------------------------------------------|
+|i \| j |Bitwise OR of int i and int j ; negative numbers are assumed to be represented using 2’s complement|
+|i ^ j| Bitwise XOR (exclusive or) of i and j|
+|i & j| Bitwise AND of i and j|
+|i << j| Shifts i left by j bits; like i * (2 ** j) without overflow checking|
+|i >> j| Shifts i right by j bits; like i // (2 ** j) without overflow checking|
+|~i| Inverts i ’s bits|
+
+## Try it practically
+```diff
+->>> import math as m
+->>> from decimal import Decimal as d
+->>> m.pi
+3.141592653589793
+->>> d(m.pi)
+Decimal('3.141592653589793115997963468544185161590576171875')
+->>> type(d(m.pi))
+<class 'decimal.Decimal'>
+->>> type(m.pi)
+<class 'float'>
+>>> round(d(m.pi),13)
+Decimal('3.1415926535898')
+
+```
 
 ## Excercise - Vigenere cipher
 **Principle**
