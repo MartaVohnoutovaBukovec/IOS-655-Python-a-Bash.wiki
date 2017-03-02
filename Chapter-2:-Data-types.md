@@ -127,7 +127,7 @@ Decimal('3.141592653589793115997963468544185161590576171875')
 <class 'decimal.Decimal'>
 ->>> type(m.pi)
 <class 'float'>
->>> round(d(m.pi),13)
+->>> round(d(m.pi),13)
 Decimal('3.1415926535898')
 
 ```
