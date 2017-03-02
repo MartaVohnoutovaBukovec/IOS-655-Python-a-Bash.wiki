@@ -179,7 +179,7 @@ Decimal('3.1415926535898')
 |math.fsum(i) |Returns the sum of the values in iterable i as a float|
 |math.hypot(x, y) |Returns √ x 2 + y 2 18 ➤|
 |math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
-|math.isnan(x) Returns True if float x is nan (“not a number”)|
+|math.isnan(x) |Returns True if float x is nan (“not a number”)|
 |math.ldexp(m, e) |Returns m × 2 ; effectively the inverse of math.frexp()|
 |math.log(x, b) |Returns log b x; b is optional and defaults to math.e|
 |math.log10(x)| Returns log 10 x|
@@ -194,6 +194,71 @@ Decimal('3.1415926535898')
 |math.tan(x)| Returns the tangent of x in radians|
 |math.tanh(x) |Returns the hyperbolic tangent of x in radians|
 |math.trunc(x) |Returns the whole part of x as an int ; same as int(x)|
+
+Try
+```diff
+->>> def equal_float(a,b):
+-	return abs(a-b) <= sys.float_info.epsilon
+
+->>> equal_float(5.5,5.55)
+False
+->>> sys.float_info.epsilon
+2.220446049250313e-16
+->>> a=15.5895
+->>> a.hex()
+'0x1.f2dd2f1a9fbe7p+3'
+->>> type(a)
+<class 'float'>
+
+but
+
+->>> b=15.5895.hex()
+->>> type(b)
+<class 'str'>
+
+->>> a * float.fromhex(b)
+243.03251024999997
+
+```
+### Complex Numbers
+```diff
+->>> for i in [3.5+2j , 0.5j , 4+0j , -1-3.7j]:
+-	print(i,type(i))
+	
+(3.5+2j) <class 'complex'>
+0.5j <class 'complex'>
+(4+0j) <class 'complex'>
+(-1-3.7j) <class 'complex'>
+
+->>> i = 0.5j
+->>> i.real
+0.0
+->>> i.imag
+0.5
+>>> i.conjugate()
+-0.5j
+
+```
+### Decimal Numbers
+Higher precision. Imported module, try _dir(decimal)_
+```diff
+>>> import decimal as d
+>>> import math
+>>> d.Decimal(math.pi)
+Decimal('3.141592653589793115997963468544185161590576171875')
+
+Decimal and e.g. float cannot be mixed.
+
+>>> from decimal import Decimal as dd
+>>> dd(23) / dd("1.05")
+Decimal('21.9047619047619047619047619047619047619047619047619047619047619048')
+>>> dd(23.15 / math.pi)
+Decimal('7.3688738651547538438535411842167377471923828125')
+
+```
+## Strings
+..... to be continued..............
+
 
 ## Excercise - Vigenere cipher
 **Principle**
