@@ -5,6 +5,30 @@ Try [yEd Graph Editor](http://www.yworks.com/products/yed/download)
 or 
 [Lucidchart free version](https://www.lucidchart.com/)
 
+## Identifiers and Keywords
+### 1st rule
+The names we give to our object references are called _identifiers_ or just plain _names_. The start char-
+acter can be anything that Unicode considers to be a letter, including the ASCII
+letters (“a”, “b”, ..., “z”, “A”, “B”, ..., “Z”), the underscore (“_”), as well as the let-
+ters from most non-English languages. Identifiers are case-sensitive - _mCipher, MCIPHER, Mcipher_ are different identifiers. 
+
+### 2nd rule
+No identifier can have the same name as one of Python’s keywords.
+{| class="wikitable"
+|-
+! Header 1
+! Header 2
+! Header 3
+|-
+| row 1, cell 1
+| row 1, cell 2
+| row 1, cell 3
+|-
+| row 2, cell 1
+| row 2, cell 2
+| row 2, cell 3
+|}
+
 ## Excercise - Vigenere cipher
 **Principle**
 ![Vigenere table](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg)
