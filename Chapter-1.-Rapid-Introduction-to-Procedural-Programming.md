@@ -250,13 +250,13 @@ Chapter 4.
 # Types of Operators
 [https://www.tutorialspoint.com/python/python_basic_operators.htm](https://www.tutorialspoint.com/python/python_basic_operators.htm)
 
-*Arithmetic Operators
-*Comparison (Relational) Operators
-*Assignment Operators
-*Logical Operators
-*Bitwise Operators
-*Membership Operators
-*Identity Operators
+* Arithmetic Operators
+* Comparison (Relational) Operators
+* Assignment Operators
+* Logical Operators
+* Bitwise Operators
+* Membership Operators
+* Identity Operators
 
 ## Logical operators - 
 
