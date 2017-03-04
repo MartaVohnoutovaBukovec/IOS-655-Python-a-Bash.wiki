@@ -37,9 +37,9 @@ We will use python 3.3 or later.
 Python 3.5.2
 
 If it is not installed
--marta@marta-ubuntu:~$ sudo apt-get python3
--marta@marta-ubuntu:~$ sudo apt-get idle3
--marta@marta-ubuntu:~$ sudo apt-get python3-pip
+-marta@marta-ubuntu:~$ sudo apt-get install python3
+-marta@marta-ubuntu:~$ sudo apt-get install idle3
+-marta@marta-ubuntu:~$ sudo apt-get install python3-pip
 ```
 **This** Chapter 1 presents eight key pieces of Python that are sufficient for writing
 complete programs. It also describes some of the Python programming
