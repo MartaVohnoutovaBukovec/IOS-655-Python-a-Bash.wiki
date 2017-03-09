@@ -399,8 +399,6 @@ Try
 ->>> a[-1:1:-2]
 'rtia or'
 ```
-## Formats
-[See](https://pyformat.info/)
 
 ### Sorting
 [see](https://docs.python.org/3/howto/sorting.html#sortinghowto)
@@ -472,9 +470,17 @@ s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) 
 ->>> a.count("i")
 2
 
+->>> a.split(" ")
+['Tyrion', 'Lanister']
+
 ->>>if filename.lower().endswith((".jpg", ".jpeg")):
           print(filename, "is a JPEG image")
 ```
+### String Formatting with the str.format() Method
+**Formats**
+[See](https://pyformat.info/)
+
+
 ## Excercise - Vigenere cipher
 **Principle**
 ![Vigenere table](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg)
