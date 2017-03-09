@@ -480,6 +480,54 @@ s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) 
 **Formats**
 [See](https://pyformat.info/)
 
+```diff
+->>> s=[12,25,26,28,145]
+->>> s1=[0,158,457,12,25,26,28,145]
+->>> "It is {0[1]} and {0[3]} formating {1[2]} example".format(s,s1)
+'It is 25 and 28 formating 457 example'
+
+or
+
+->>> "It is {0[1]} and {0[3]} formating {1[2]} example".format([12,25,26,28,145],[0,158,457,12,25,26,28,145])
+'It is 25 and 28 formating 457 example'
+
+
+->>> e="elephat"
+->>> f="biggest"
+->>> g="animal"
+->>> "{e} is the {f} {g} in the World".format(**locals())
+'elephat is the biggest animal in the World'
+
+->>> "{0:-^25}".format("I have a cat")
+'------I have a cat-------'
+->>> "{0:*<25}".format("I have a cat")
+'I have a cat*************'
+->>> "{0:+>25}".format("I have a cat")
+'+++++++++++++I have a cat'
+
+->>> "{0:b} {0:o} {0:x} {0:X}".format(14613198)
+'110111101111101011001110 67575316 deface DEFACE'
+
+->>> grades['Solmaz'],grades['Mark'] = 'A','C'
+->>> grades
+{'Stephan': 'F', 'Alexander': 'A', 'Solmaz': 'A', 'Mira': 'C', 'Mark': 'C'}
+->>> sorted(students, key=grades.__getitem__)
+['Alexander', 'Mira', 'Stephan']
+->>> 
+
+->>> x="{0.real:.3f}{0.imag:+.3f}j".format(4.75917+1.2042j)
+->>> type(x)
+<class 'str'>
+
+->>> z=complex(x)
+->>> z
+(4.759+1.204j)
+->>> type(z)
+<class 'complex'>
+->>> 
+
+```
+
 
 ## Excercise - Vigenere cipher
 **Principle**
