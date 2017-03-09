@@ -357,16 +357,60 @@ One of solution is **normalization**
 Different alphabetic order for national alphabets. By default, Python using Unicode code points. Late we will see other options.
 The whole issue of sorting Unicode strings is explained in detail in the Unicode Collation Algorithm document ( unicode.org/reports/tr10 ).
 
-### Slicing and Striding Strings
+### Slicing and Striding and Sorting Strings
 |||||||||||||||
-|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
-|s[-15]|s[-14] |s[-13] |s[-12] |s[-11] |s[-10] |s[-9] |s[-8] |s[-7] |s[-6] |s[-5] |s[-4] |s[-3] |s[-2] |s[-1]|
+|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
+|s[-14] |s[-13] |s[-12] |s[-11] |s[-10] |s[-9] |s[-8] |s[-7] |s[-6] |s[-5] |s[-4] |s[-3] |s[-2] |s[-1]|
 |T|y|r|i|o|n| |L|a|n|i|s|t|e|r|
-|s[0] |s[1] |s[2] |s[3] |s[4] |s[5] |s[6] |s[7] |s[8] |s[9] |s[10] |s[11] |s[12] |s[13] |s[14] |s[15]|s[16]|
+|s[0] |s[1] |s[2] |s[3] |s[4] |s[5] |s[6] |s[7] |s[8] |s[9] |s[10] |s[11] |s[12] |s[13] |s[14] |
 
+```diff
+->>> a="Tyrion Lanister"
+->>> a[5]
+'n'
+->>> a[5:10]
+'n Lan'
+->>> a[2:14:2]
+'ro ait'
+->>> 
+>>> sorted([ord(i) for i in a])
+[32, 76, 84, 97, 101, 105, 105, 110, 110, 111, 114, 114, 115, 116, 121]
 
+>>> sorted([ord(a[i]) for i in range(0,len(a),2)])
+[32, 84, 97, 105, 111, 114, 114, 116]
+
+->>> sorted(a.upper())
+[' ', 'A', 'E', 'I', 'I', 'L', 'N', 'N', 'O', 'R', 'R', 'S', 'T', 'T', 'Y']
+->>> "".join(sorted(a.upper()))
+' AEIILNNORRSTTY'
+
+or :-)
+
+->>> "\"],[\"".join(sorted(a.upper()))
+' "],["A"],["E"],["I"],["I"],["L"],["N"],["N"],["O"],["R"],["R"],["S"],["T"],["T"],["Y'
+
+Try
+->>> a
+'Tyrion Lanister'
+->>> a[5]
+'n'
+->>> a[4:5]
+'o'
+->>> a[-1:1:-2]
+'rtia or'
+```
 ## Formats
 [See](https://pyformat.info/)
+
+### Sorting
+[see](https://docs.python.org/3/howto/sorting.html#sortinghowto)
+```diff
+->>> "".join(sorted(a,reverse=True))
+'ytsrronniieaTL '
+```
+### String Operators and Methods
+
+
 
 ## Excercise - Vigenere cipher
 **Principle**
