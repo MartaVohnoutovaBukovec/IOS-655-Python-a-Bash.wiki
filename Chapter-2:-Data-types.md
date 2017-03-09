@@ -456,7 +456,25 @@ s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) 
 |s.upper() | Returns an uppercased copy of s ; see also str.lower()|
 |s.zfill(w) | Returns a copy of s , which if shorter than w is padded with leading zeros to make it w characters long|
 
+```diff
+->>> a
+'Tyrion Lanister'
+->>> a.zfill(28)
+'0000000000000Tyrion Lanister'
+->>> a.index("i")
+3
+->>> a.find("i")
+3
+->>> a.rfind("i")
+10
+->>> [i for i in range(len(a)) if a.startswith('i', i)]
+[3, 10]
+->>> a.count("i")
+2
 
+->>>if filename.lower().endswith((".jpg", ".jpeg")):
+          print(filename, "is a JPEG image")
+```
 ## Excercise - Vigenere cipher
 **Principle**
 ![Vigenere table](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg)
