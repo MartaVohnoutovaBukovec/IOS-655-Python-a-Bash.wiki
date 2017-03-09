@@ -526,8 +526,11 @@ or
 <class 'complex'>
 ->>> 
 
+Delimeters
+->>> "{:,.4f}".format(3.59284e6-8.984327843e6j)
+'3,592,840.0000-8,984,327.8430j'
 ```
-
+......to be continued................
 
 ## Excercise - Vigenere cipher
 **Principle**
