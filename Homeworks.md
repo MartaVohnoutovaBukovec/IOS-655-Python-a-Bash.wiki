@@ -18,9 +18,9 @@
 |13.|PROMBERGER|Markus|||||||||||||||||||||
 |14.|SAINI|Amandeep|||||||||||||||||||||
 |15.|VENCÁLEK|Lukáš|||||||||||||||||||||
-|16.|Rodriguez Ruano|Abd Alkareem|||||||||||||||||||||
-|17.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
-|18.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|||||||||||||||||||||
+|17.|NOVÁKOVÁ|Eva|||||||||||||||||||||
+|18.|PISTONE|Dario|||||||||||||||||||||
 
 # Presence UAI 655 summer 2017
 
@@ -41,8 +41,8 @@
 |13.|PROMBERGER|Markus|||||||||||||||||||||
 |14.|SAINI|Amandeep|||||||||||||||||||||
 |15.|VENCÁLEK|Lukáš|||||||||||||||||||||
-|16.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
-|17.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
-|18.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|||||||||||||||||||||
+|17.|NOVÁKOVÁ|Eva|||||||||||||||||||||
+|18.|PISTONE|Dario|||||||||||||||||||||
 
 
