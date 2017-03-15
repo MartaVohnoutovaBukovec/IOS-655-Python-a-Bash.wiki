@@ -1,4 +1,4 @@
-# Chapter 1. Rapid Introduction to Procedural Programming
+* Chapter 1. Rapid Introduction to Procedural Programming
 
 Python is probably the easiest-to-learn and nicest-to-use programming lan-
 guage in widespread use. Python code is clear to read and write, and it is con-
@@ -76,31 +76,33 @@ Hello World!
 ->>> 
 
 ```
-[hello.py](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py)
+[hello.py]([[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py][hello.py]])
 
-**IDLE**
+
+** IDLE
 Based on Tkinter, platform independent. We will use it in this course.
 
-**Data types**
+** Data types
 
-**Built-in Functions**
+** Built-in Functions
 The Python interpreter has a number of functions and types built into it that are always available. They are listed here in alphabetical order.
 
-[Built-in Functions](https://docs.python.org/3/library/functions.html)		
-abs()	dict()	help()	min()	setattr()
-all()	dir()	hex()	next()	slice()
-any()	divmod()	id()	object()	sorted()
-ascii()	enumerate()	input()	oct()	staticmethod()
-bin()	eval()	int()	open()	str()
-bool()	exec()	isinstance()	ord()	sum()
-bytearray()	filter()	issubclass()	pow()	super()
-bytes()	float()	iter()	print()	tuple()
-callable()	format()	len()	property()	type()
-chr()	frozenset()	list()	range()	vars()
-classmethod()	getattr()	locals()	repr()	zip()
-compile()	globals()	map()	reversed()	__import__()
-complex()	hasattr()	max()	round()	 
-delattr()	hash()	memoryview()	set()	
+[[[https://docs.python.org/3/library/functions.html][Built-in functions]]](https://docs.python.org/3/library/functions.html)	
+	
+|abs()	|dict()	|help()	|min()	|setattr()|
+|all()	|dir()	|hex()	|next()	|slice()|
+|any()	|divmod()	|id()	|object()	|sorted()|
+|ascii()	|enumerate()	|input()	|oct()	|staticmethod()|
+|bin()	|eval()	|int()	|open()	|str()|
+|bool()	|exec()	|isinstance()	|ord()	|sum()|
+|bytearray()	|filter()	|issubclass()	|pow()	|super()|
+|bytes()	|float()	|iter()	|print()	|tuple()|
+|callable()	|format()	|len()	|property()	|type()|
+|chr()	|frozenset()	|list()	|range()	|vars()|
+|classmethod()	|getattr()	|locals()	|repr()	|zip()|
+|compile()	|globals()	|map()	|reversed()	|__import__()|
+|complex()	|hasattr()	|max()	|round()|	 
+|delattr()	|hash()	|memoryview()	|set()|	
 
 ```diff
 ->>> dir(__builtins__)
