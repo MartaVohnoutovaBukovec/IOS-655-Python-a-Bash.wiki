@@ -1,26 +1,32 @@
 # Homeworks
+1. * 1. bigdigits.py 
+1. * 2. generate_grid.py
+1. * 3. string_of_bites.py
+
+1. * 4. vigenre_cipher.py
+1. * 5. base_to_base.py
 
 
 | number  | name | first name | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
-|1.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
-|2.|DRECHSLEROVÁ|Anna|||||||||||||||||||||
-|3.|HADDADY KHELEJAN|Solmaz|||||||||||||||||||||
-|4.|Kroll|Laura-Nadine|||||||||||||||||||||
-|5.|KUBAT|Amina|||||||||||||||||||||
-|6.|KURBANOVA|Tetiana|||||||||||||||||||||
-|7.|LIPOVIĆ|Alen|||||||||||||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|||||||||||||||||||||
-|9.|MOSER|Stefan|||||||||||||||||||||
-|10.|NADRASA|Mira|||||||||||||||||||||
-|11.|PERNÍK|Daniel|||||||||||||||||||||
-|12.|PROCHÁZKA|Vít|||||||||||||||||||||
-|13.|PROMBERGER|Markus|||||||||||||||||||||
-|14.|SAINI|Amandeep|||||||||||||||||||||
-|15.|VENCÁLEK|Lukáš|||||||||||||||||||||
-|16.|Rodriguez Ruano|Sonja|||||||||||||||||||||
-|17.|NOVÁKOVÁ|Eva|||||||||||||||||||||
-|18.|PISTONE|Dario|||||||||||||||||||||
+|1.|ALJEIROUDI|Abd Alkareem|ok|?|?|?|?|?|||||||||||||||
+|2.|DRECHSLEROVÁ|Anna|ok|ok|ok|?|?||||||||||||||||
+|3.|HADDADY KHELEJAN|Solmaz|?|?|?|?|?||||||||||||||||
+|4.|Kroll|Laura-Nadine|?|?|?|?|?||||||||||||||||
+|5.|KUBAT|Amina|?|?|?|?|?||||||||||||||||
+|6.|KURBANOVA|Tetiana|?|?|?|?|?||||||||||||||||
+|7.|LIPOVIĆ|Alen|?|?|?|?|?||||||||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok||||||||||||||||
+|9.|MOSER|Stefan|ok|ok|ok|ok|ok||||||||||||||||
+|10.|NADRASA|Mira|?|?|?|?|?||||||||||||||||
+|11.|PERNÍK|Daniel|?|?|?|?|?||||||||||||||||
+|12.|PROCHÁZKA|Vít|?|?|?|?|?||||||||||||||||
+|13.|PROMBERGER|Markus|ok|ok|ok|?|?||||||||||||||||
+|14.|SAINI|Amandeep|ok|?|ok|?|?||||||||||||||||
+|15.|VENCÁLEK|Lukáš|?|?|?|?|?||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|ok|ok|ok|?|?||||||||||||||||
+|17.|NOVÁKOVÁ|Eva|?|?|?|?|?||||||||||||||||
+|18.|PISTONE|Dario|?|?|?|?|?||||||||||||||||
 
 # Presence UAI 655 summer 2017
 
