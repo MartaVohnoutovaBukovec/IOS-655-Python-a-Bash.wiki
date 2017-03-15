@@ -30,19 +30,19 @@
 |2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|||||||||||||||||
 |3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|||||||||||||||||
 |4.|Kroll|Laura-Nadine|a|x|a|a|a||||||||||||||||
-|5.|KUBAT|Amina||x|||||||||||||||||||
+|5.|KUBAT|Amina|?|x|||||||||||||||||||
 |6.|KURBANOVA|Tetiana|ok|x|ok||||||||||||||||||
-|7.|LIPOVIĆ|Alen||x|||||||||||||||||||
+|7.|LIPOVIĆ|Alen|?|x|||||||||||||||||||
 |8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|||||||||||||||||
 |9.|MOSER|Stefan|ok|x|ok|ok|||||||||||||||||
-|10.|NADRASA|Mira||x|ok||||||||||||||||||
-|11.|PERNÍK|Daniel||x|||||||||||||||||||
-|12.|PROCHÁZKA|Vít||x|||||||||||||||||||
+|10.|NADRASA|Mira|?|x|ok||||||||||||||||||
+|11.|PERNÍK|Daniel|?|x|||||||||||||||||||
+|12.|PROCHÁZKA|Vít|?|x|||||||||||||||||||
 |13.|PROMBERGER|Markus|ok|x|ok|ok|||||||||||||||||
-|14.|SAINI| Amandeep ||x|ok|a|||||||||||||||||
-|15.|VENCÁLEK|Lukáš||x|||||||||||||||||||
+|14.|SAINI| Amandeep |?|x|ok|a|||||||||||||||||
+|15.|VENCÁLEK|Lukáš|?|x|||||||||||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|x|ok||||||||||||||||||
-|17.|NOVÁKOVÁ|Eva||x|||||||||||||||||||
+|17.|NOVÁKOVÁ|Eva|?|x|||||||||||||||||||
 |18.|PISTONE|Dario|ok|x|ok|ok|||||||||||||||||
 
 
