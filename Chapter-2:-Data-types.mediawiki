@@ -561,10 +561,21 @@ Biteorder
 ->>> print('{} {}'.format('one', 'two'))
 one two
 
+->>> '{1} {0}'.format('one', 'two')
+'two one'
+
 Old formula also works
 ->>> '%s %s' % ('one', 'two')
 'one two'
 ```
+
+Value conversion
+
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
+The new-style simple formatter calls by default the `__format__()` method of an object for its representation. If you just want to render the output of str(...) or repr(...) you can use the `!s` or `!r` conversion flags.
 
 ## Excercise - Vigenere cipher
 **Principle**
