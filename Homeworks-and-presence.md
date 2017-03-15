@@ -39,7 +39,7 @@
 |11.|PERNÍK|Daniel||x|||||||||||||||||||
 |12.|PROCHÁZKA|Vít||x|||||||||||||||||||
 |13.|PROMBERGER|Markus|ok|x|ok|ok|||||||||||||||||
-|14.|SAINI|Amandeep||x|ok|a|||||||||||||||||
+|14.|SAINI| Amandeep ||x|ok|a|||||||||||||||||
 |15.|VENCÁLEK|Lukáš||x|||||||||||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|x|ok||||||||||||||||||
 |17.|NOVÁKOVÁ|Eva||x|||||||||||||||||||
