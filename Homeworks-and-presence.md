@@ -41,7 +41,7 @@
 |13.|PROMBERGER|Markus|ok|x|ok|ok|||||||||||||||||
 |14.|SAINI| Amandeep |?|x|ok|a|||||||||||||||||
 |15.|VENCÁLEK|Lukáš|?|x|?|?|||||||||||||||||
-|16.|Rodriguez Ruano|Sonja|ok|x|ok||||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|||||||||||||||||
 |17.|NOVÁKOVÁ|Eva|?|x|?|?|||||||||||||||||
 |18.|PISTONE|Dario|ok|x|ok|ok|||||||||||||||||
 
