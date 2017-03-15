@@ -22,10 +22,27 @@
 |17.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 |18.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 
+# Presence UAI 655 summer 2017
 
-@octocat :+1: This PR looks great - it's ready to merge! :shipit:
 
-- [x] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
+| number  | name | first name | 17.2. | 24.2 | 3.3. | 10.3. | 17.3. | 24.3. | 31.3. | 7.4. | 14.4. | 21.4 | 28.4. | 5.5. | 12.5. | 19.5. | 26.5. |  |  | |  |  |
+| -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
+|1.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|2.|DRECHSLEROVÁ|Anna|||||||||||||||||||||
+|3.|HADDADY KHELEJAN|Solmaz|||||||||||||||||||||
+|4.|Kroll|Laura-Nadine|||||||||||||||||||||
+|5.|KUBAT|Amina|||||||||||||||||||||
+|6.|KURBANOVA|Tetiana|||||||||||||||||||||
+|7.|LIPOVIĆ|Alen|||||||||||||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|||||||||||||||||||||
+|9.|MOSER|Stefan|||||||||||||||||||||
+|10.|NADRASA|Mira|||||||||||||||||||||
+|11.|PERNÍK|Daniel|||||||||||||||||||||
+|12.|PROCHÁZKA|Vít|||||||||||||||||||||
+|13.|PROMBERGER|Markus|||||||||||||||||||||
+|14.|SAINI|Amandeep|||||||||||||||||||||
+|15.|VENCÁLEK|Lukáš|||||||||||||||||||||
+|16.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|17.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|18.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 
