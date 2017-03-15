@@ -343,17 +343,17 @@ You can combine
 'I need some ⛾'
 ```
 *** Comparing Strings
-**Problems**
-* Various representations in Unicode and UTF-8. 
+**** Problems
+*** Various representations in Unicode and UTF-8. 
 One of solution is **normalization** 
 (this is a normalization method—three others are also available,** "NFC" , "NFD" , and "NFKD"** )
 ```diff
->>> import unicodedata
->>> unicodedata.normalize('NFD', u'\u26FE')
+->>> import unicodedata
+->>> unicodedata.normalize('NFD', u'\u26FE')
 '⛾'
 ```
 
-* Sorting
+*** Sorting
 Different alphabetic order for national alphabets. By default, Python using Unicode code points. Late we will see other options.
 The whole issue of sorting Unicode strings is explained in detail in the Unicode Collation Algorithm document ( unicode.org/reports/tr10 ).
 
@@ -373,10 +373,10 @@ The whole issue of sorting Unicode strings is explained in detail in the Unicode
 ->>> a[2:14:2]
 'ro ait'
 ->>> 
->>> sorted([ord(i) for i in a])
+->>> sorted([ord(i) for i in a])
 [32, 76, 84, 97, 101, 105, 105, 110, 110, 111, 114, 114, 115, 116, 121]
 
->>> sorted([ord(a[i]) for i in range(0,len(a),2)])
+->>> sorted([ord(a[i]) for i in range(0,len(a),2)])
 [32, 84, 97, 105, 111, 114, 114, 116]
 
 ->>> sorted(a.upper())
@@ -409,11 +409,11 @@ Try
 *** String Operators and Methods
 try 
 
-* join
-* \+
-* \*
+1.  join
+1.  \+
+1.  \*
 
-**ValueError** exception on failure
+*** ValueError - exception on failure
 
 
 |Syntax |Description|
@@ -477,7 +477,7 @@ s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) 
           print(filename, "is a JPEG image")
 ```
 *** String Formatting with the str.format() Method
-**Formats**
+**** Formats
 [See](https://pyformat.info/)
 
 ```diff
@@ -553,7 +553,7 @@ Biteorder
 1. Parametrized formats
 1. Custom objects
 
-*Basic formatting - new formula*
+*** Basic formatting - new formula
 ```diff
 ->>> a='{} {}'.format('one', 'two')
 ->>> a
@@ -569,7 +569,7 @@ Old formula also works
 'one two'
 ```
 
-*Value conversion*
+*** Value conversion
 
 ```diff
 + this text is highlighted in green
@@ -577,14 +577,14 @@ Old formula also works
 ```
 The new-style simple formatter calls by default the `__format__()` method of an object for its representation. If you just want to render the output of str(...) or repr(...) you can use the `!s` or `!r` conversion flags.
 
-## Excercise - Vigenere cipher
-**Principle**
+** Excercise - Vigenere cipher
+*** Principle
 ![Vigenere table](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg)
 
 [Example of brief development diagram](https://www.lucidchart.com/documents/edit/6f2f08e5-305e-4120-b335-d389f79ca6e5#)
 ![Vigenere cipher brief diagram](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png)
 
-## Program Vigenere cipher
+** Program Vigenere cipher
 ```diff
 # Module mCipher
 # Vigerere cipher function
@@ -631,7 +631,7 @@ def vigenere(s,k,en):
 ```
 
 
-### Imports
+*** Imports
 We have a programm **mCipher** with one definition **vigenere** and it is saved in **python library**. 
 We can import it as a module and have three ways.
 
@@ -649,7 +649,7 @@ We can import it as a module and have three ways.
 'IHAVEACATHERNAMEISTIT'
 ```
 
-## Excercise - convert any number base to any number base
+** Excercise - convert any number base to any number base
 
 ```diff
 any number base to 10-base
@@ -665,7 +665,7 @@ or
 ->>> oct(12456897)
 '0o57411701'
 
-## Example program
+** Example program
 # any base to any base function example
 # Function definition is here
 
