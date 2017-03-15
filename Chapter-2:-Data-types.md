@@ -554,13 +554,17 @@ Biteorder
 1. Custom objects
 
 **Basic formatting - new formula**
-´´´´diff
+```diff
 ->>> a='{} {}'.format('one', 'two')
 ->>> a
 'one two'
 ->>> print('{} {}'.format('one', 'two'))
 one two
-´´´
+
+Old formula also works
+->>> '%s %s' % ('one', 'two')
+'one two'
+```
 
 ## Excercise - Vigenere cipher
 **Principle**
