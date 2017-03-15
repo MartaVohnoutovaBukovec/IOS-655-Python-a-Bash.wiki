@@ -57,8 +57,8 @@ all Unicode
 ```
 
 *** Integral Types
-* int
-* boolean
+1. int
+1. boolean
 
 ```diff
 coding
@@ -242,17 +242,17 @@ but
 *** Decimal Numbers
 Higher precision. Imported module, try _dir(decimal)_
 ```diff
->>> import decimal as d
->>> import math
->>> d.Decimal(math.pi)
+->>> import decimal as d
+->>> import math
+->>> d.Decimal(math.pi)
 Decimal('3.141592653589793115997963468544185161590576171875')
 
 Decimal and e.g. float cannot be mixed.
 
->>> from decimal import Decimal as dd
->>> dd(23) / dd("1.05")
+->>> from decimal import Decimal as dd
+->>> dd(23) / dd("1.05")
 Decimal('21.9047619047619047619047619047619047619047619047619047619047619048')
->>> dd(23.15 / math.pi)
+->>> dd(23.15 / math.pi)
 Decimal('7.3688738651547538438535411842167377471923828125')
 
 ```
