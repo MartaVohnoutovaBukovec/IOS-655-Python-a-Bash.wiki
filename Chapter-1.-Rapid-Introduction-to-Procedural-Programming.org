@@ -174,7 +174,7 @@ a b c d e f g h i j k l m n o p q r s t u v w x y z
 ->>> int("femalewolf",36)
 1564641962993283
 ```
-**Object references**
+** Object references
 
 Once we have some data types, the next thing we need are variables in which
 to store them. Python doesn’t have variables as such, but instead has object
@@ -188,12 +188,12 @@ The syntax is simply `objectReference = value` .
 The names used for object references (called **identifiers**) have a few restrictions.
 In particular, they may not be the same as any of Python’s keywords, and must start with a letter or an underscore and be followed by zero or more nonwhite- space letter, underscore, or digit characters. There is no length limit, and the letters and digits are those defined by Unicode, that is, they include, but are not limited to, ASCII’s letters and digits (“a”, “b”, ..., “z”, “A”, “B”, ..., “Z”, “0”, “1”, ..., “9”). Python identifiers are case-sensitive, so for example, LIMIT , Limit , and limit are three different identifiers.
 
-**Collection data types**
+** Collection data types
 
 Python provides several collection data types that can hold items, including associative arrays and sets. But here we will introduce just two: **tuple and list** . Python tuples and lists can be used to hold any number of data items of any data types. Tuples are immutable, so once they are created we cannot change them. Lists are
 mutable, so we can easily insert items and remove items whenever we want. Tuples are created using commas ( , ), as these examples show—and note that here, and from now on, we don’t use bold to distinguish what you type:
 
-**Tuple**
+** Tuple
 ```diff
 ->>> "Denmark", "Finland", "Norway", "Sweden"
 ('Denmark', 'Finland', 'Norway', 'Sweden')
@@ -222,7 +222,7 @@ AttributeError: 'tuple' object has no attribute 'append'
 ->>> len(("one",))
 1
 ```
-**List**
+** List
 ```diff
 ->>> l=['zebra', 49, -879, 'aardvark', 200]
 ->>> type(l)
@@ -235,7 +235,7 @@ AttributeError: 'tuple' object has no attribute 'append'
 ->>> l
 [45, 200, 'aardvark', -879, 49, 'zebra']
 
-**Procedural append**
+** Procedural append
 ->>> list.append(l, "Tyrion Lanister")
 ->>> l
 [45, 200, 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']
@@ -249,22 +249,22 @@ If we give an index position that is out of range, an exception will be raised�
 briefly introduce **exception-handling** in Piece #5, and fully cover exceptions in
 Chapter 4.
 
-# Types of Operators
+* Types of Operators
 [https://www.tutorialspoint.com/python/python_basic_operators.htm](https://www.tutorialspoint.com/python/python_basic_operators.htm)
 
-* Arithmetic Operators
-* Comparison (Relational) Operators
-* Assignment Operators
-* Logical Operators
-* Bitwise Operators
-* Membership Operators
-* Identity Operators
+1.  Arithmetic Operators
+1.  Comparison (Relational) Operators
+1.  Assignment Operators
+1.  Logical Operators
+1.  Bitwise Operators
+1.  Membership Operators
+1.  Identity Operators
 
-## Logical operators - 
+** Logical operators - 
 
 
 
-**Identity operators**
+** Identity operators
 The is operator is a binary operator that returns True if its left-hand object reference is referring to the
 same object as its right-hand object reference. So it is **fast**
 ```diff
@@ -278,7 +278,7 @@ False
 ->>> a is b
 True
 ```
-**Comparison operators**
+** Comparison operators
 Compares values.
 ```diff
 ->>> a,b=2,6
@@ -306,7 +306,7 @@ TypeError: unorderable types: int() < str()
 False
 ```
 
-**Membership operators**
+** Membership operators
 
 ```diff
 ->>> l
@@ -314,7 +314,7 @@ False
 ->>> 45 in l
 True
 
-**string**
+*** string
 ->>> m="Marta"
 ->>> "a" in m
 True
@@ -322,25 +322,25 @@ True
 True
 ```
 
-**Logical operators**
-*and
-*or
-*not
+** Logical operators
+1. and
+1. or
+1. not
 
 ```diff
 ->>> "f" not in l[1]
 False
 ```
-## Control Flow Statements
+** Control Flow Statements
 
 `if `statement and its `while` and `for` loops. We will also look at the very basics of exception-handling.
-**Terminology**
+** Terminology
 A Boolean expression is anything that can be evaluated to produce a Boolean value ( True or False ). In Python, such an expression evaluates to False if it is the predefined constant False , the special object None , an empty sequence or collection (e.g., an empty string, list, or tuple), or a numeric data item of value 0; anything else is considered to be True . When we create our own custom data types, we can decide for ourselves what they should return in a Boolean context.
 In Python-speak a block of code, that is, a sequence of one or more statements, is called a suite. Because some of Python’s syntax requires that a **suite** be present, Python provides the keyword `pass` which is a statement that does nothing and that can be used where a suite is required (or where we want to indicate that we have considered a particular case) but where no processing is necessary.
 
 See the difference
 
-**break continue pass**
+*** break continue pass
 ```diff
 `print("break")`
 `for i in range(0,10):`
@@ -362,7 +362,7 @@ See the difference
         `pass`
     `print(i)`
 ```
-**If-elif-else**
+*** If-elif-else
 ```diff
 `if lines < 1000:`
    `print("small")`
@@ -371,7 +371,7 @@ See the difference
 `else:`
    `print("large")`
 ```
-**While ...**
+*** While ...
 ```diff
 `while True:`
     `item = get_next_item()`
@@ -379,7 +379,7 @@ See the difference
         `break`
     `process_item(item)`
 ```
-**for**
+*** for
 ````diff`
 `->>> l=[45, 'forty nine', 'aardvark', -879, 49, 'zebra', 'Tyrion Lanister']`
 `->>> for i in l:`
@@ -406,7 +406,7 @@ See the difference
 `5 . item is  zebra`
 `6 . item is  Tyrion Lanister`
 ```
-## Exception handling
+** Exception handling
 `try:`
    `try_suite`
 `except exception1 as variable1:`
@@ -452,7 +452,7 @@ The logic works like this. If the statements in the try block’s suite all exec
 or
 [List of built-in exceptions](https://www.tutorialspoint.com/python/standard_exceptions.htm)
 
-## Arithmetic Operators
+** Arithmetic Operators
 **`+ - * / % ** //`**
 Try them in IDLE
 
@@ -477,9 +477,9 @@ TypeError: 'int' object is not iterable
 ['sesame', 'sunflower', '5', 5, 'c', 'o', 'c', 'o', 'n', 'u', 't', 'coconut']
 
 ```
-## Input/Output
+** Input/Output
 
-**Ex22**
+*** Ex22
 ```diff
 `while True:`
 	`num = int(input("Enter a positive number to proceed or 0 to exit: "))`
@@ -493,7 +493,7 @@ TypeError: 'int' object is not iterable
 	`print ("The cube of {0} is {1}.".format (num, num_cube))`
 `print ("Operation completed.")`
 
-**or**
+*** or
 
 `print("Type integers, each followed by Enter; or ^D or ^Z to finish")`
 `total = 0`
@@ -514,7 +514,7 @@ TypeError: 'int' object is not iterable
         `print("count =", count, "total =", total, "mean =", total / count)`
 ```
 
-## Creating and Calling Functions
+** Creating and Calling Functions
 
 ```diff
 `def functionName(arguments):`
@@ -532,9 +532,10 @@ TypeError: 'int' object is not iterable
 ```
 The arguments are optional and multiple arguments must be comma-separated. Every Python function has a return value; this defaults to None unless we return from the function using the syntax return value , in which case value is returned. The return value can be just one value or a tuple of values. The return value can be ignored by the caller, in which case it is simply thrown away. Note that def is a statement that works in a similar way to the assignment operator. When def is executed a function object is created and an object reference with the specified name is created and set to refer to the function object. Since functions are objects, they can be stored in collection data types and passed as arguments to other functions, as we will see in later chapters.
 
-# Examples
+* Examples
+** Homework
 
-**bigdigits.py**
+** bigdigits.py
 Task: From input or from random function print the big digits. Help is the shape of bigdigits.
 ```diff
 `Zero = ["  ***  ",`
@@ -557,7 +558,7 @@ Task: From input or from random function print the big digits. Help is the shape
 
 `Digits = [Zero, One, Two, Three, Four, Five, Six, Seven, Eight, Nine]`
 ```
-**generate_grid.py**
+** generate_grid.py
 Example
 
 ```diff
@@ -606,7 +607,8 @@ Example
 ```
 Based on this generate grid - all random - also no. of rows and no. of collumns
 
-**Homework**
+** bits.py
+
 Try this
 **[The string](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/string-input.txt)** 
 *"0100100100100000011000010110110100100000011010000110111101101110011011110111001001100101011001000010000001110100011011110010000001110111011001010110110001100011011011110110110101100101001000000111100101101111011101010010000001100001011011000110110000100000011010010110111000100000011101000110100001100101001000000101000001111001011101000110100001101111011011100010000001100011011011110111010101110010011100110110010100111010"
