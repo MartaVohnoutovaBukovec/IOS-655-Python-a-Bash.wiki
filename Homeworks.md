@@ -18,14 +18,13 @@
 |13.|PROMBERGER|Markus|||||||||||||||||||||
 |14.|SAINI|Amandeep|||||||||||||||||||||
 |15.|VENCÁLEK|Lukáš|||||||||||||||||||||
-|16.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|16.|Rodriguez Ruano|Abd Alkareem|||||||||||||||||||||
 |17.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 |18.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 
 # Presence UAI 655 summer 2017
 
-
-| number  | name | first name | 17.2. | 24.2 | 3.3. | 10.3. | 17.3. | 24.3. | 31.3. | 7.4. | 14.4. | 21.4 | 28.4. | 5.5. | 12.5. | 19.5. | 26.5. |  |  | |  |  |
+| number  | name | first name | 17.2. | 24.2. | 3.3. | 10.3 | 17.3. | 24.3. | 31.3. | 7.4. | 14.4. | 21.4. | 28.4. | 5.5. | 12.5. | 19.5. | 26.5 | |  |  |  |  |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
 |1.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 |2.|DRECHSLEROVÁ|Anna|||||||||||||||||||||
@@ -45,4 +44,5 @@
 |16.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 |17.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 |18.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+
 
