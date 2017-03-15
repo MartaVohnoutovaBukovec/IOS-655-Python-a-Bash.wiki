@@ -537,7 +537,30 @@ Biteorder
 [77, 97, 114, 116, 97, 32, 86, 111, 104, 110, 111, 117, 116, 111, 118, 97]
 ->>> 
 ```
-......to be continued................
+### Table of Contents - formatting
+
+1. Basic formatting
+1. Value conversion
+1. Padding and aligning strings
+1. Truncating long strings
+1. Combining truncating and padding
+1. Numbers
+1. Padding numbers
+1. Signed numbers
+1. Named placeholders
+1. Getitem and Getattr
+1. Datetime
+1. Parametrized formats
+1. Custom objects
+
+**Basic formatting - new formula**
+´´´´diff
+->>> a='{} {}'.format('one', 'two')
+->>> a
+'one two'
+->>> print('{} {}'.format('one', 'two'))
+one two
+´´´
 
 ## Excercise - Vigenere cipher
 **Principle**
