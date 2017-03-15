@@ -1,18 +1,18 @@
-# Chapter 2: Data types
+* Chapter 2: Data types
 
-## Development drawing for Linux
+** Development drawing for Linux
 Try [yEd Graph Editor](http://www.yworks.com/products/yed/download) 
 or 
 [Lucidchart free version](https://www.lucidchart.com/)
 
-## Identifiers and Keywords
-### 1st rule
+** Identifiers and Keywords
+*** 1st rule
 The names we give to our object references are called _identifiers_ or just plain _names_. The start char-
 acter can be anything that Unicode considers to be a letter, including the ASCII
 letters (“a”, “b”, ..., “z”, “A”, “B”, ..., “Z”), the underscore (“_”), as well as the let-
 ters from most non-English languages. Identifiers are case-sensitive - _mCipher, MCIPHER, Mcipher_ are different identifiers. 
 
-### 2nd rule
+*** 2nd rule
 No identifier can have the same name as one of Python’s keywords.
 
 
@@ -56,9 +56,9 @@ all Unicode
 3.141592653589793
 ```
 
-### Integral Types
-*int
-*boolean
+*** Integral Types
+* int
+* boolean
 
 ```diff
 coding
@@ -66,7 +66,7 @@ coding
 ->>> locale.getpreferredencoding()
 'UTF-8'
 ```
-### Numeric Operators and Functions
+*** Numeric Operators and Functions
 
 |Syntax |Description|
 |-------------------|---------------------------------------------------------------------------------------|
@@ -85,7 +85,7 @@ coding
 |pow(x, y, z)|faster alternative to (x ** y) % z|
 |round(x, n)| Returns x rounded to n integral digits if n is a negative int or returns x rounded to n decimal places if n is a positive int, the returned value has the same type as x|
 
-##Integer Conversion Functions
+** Integer Conversion Functions
 
 |Syntax |Description|
 |-------------------|---------------------------------------------------------------------------------------|
@@ -94,7 +94,7 @@ coding
 |int(x)| Converts object x to an integer; raises ValueError on failure—or TypeError if x ’s data type does not support integer conversion. If x is a floating-point number it is truncated.|
 |int(s, base)| Converts str s to an integer; raises ValueError on failure. If the optional base argument is given it should be an integer between 2 and 36 inclusive. Returns the octal representation of i as a string|
 
-##Integer Bitwise Operators
+** Integer Bitwise Operators
 
 |Syntax |Description|
 |-------------------|---------------------------------------------------------------------------------------|
@@ -105,7 +105,7 @@ coding
 |i >> j| Shifts i right by j bits; like i // (2 ** j) without overflow checking|
 |~i| Inverts i ’s bits|
 
-### Boolean
+*** Boolean
 _and or not_
 
 ```diff
@@ -119,7 +119,7 @@ True
 ->>> a is True
 True
 ```
-### Floating point
+*** Floating point
 Python provides three kinds of floating-point values: the built-in _float_ and _complex_ types, and the _decimal_. If an operation is attempted using incompatible types, a _TypeError_ exception is raised.
 
 ```diff
@@ -137,7 +137,7 @@ ab <class 'str'>
 [1, 2, 5] <class 'list'>
 ```
 
-## Try it practically
+** Try it practically
 ```diff
 ->>> import math as m
 ->>> from decimal import Decimal as d
@@ -153,7 +153,7 @@ Decimal('3.141592653589793115997963468544185161590576171875')
 Decimal('3.1415926535898')
 
 ```
-### Math Module’s Functions and Constants
+*** Math Module’s Functions and Constants
 
 |Syntax |Description|
 |------------|-------------------------------------------------------------------------------|
@@ -220,7 +220,7 @@ but
 243.03251024999997
 
 ```
-### Complex Numbers
+*** Complex Numbers
 ```diff
 ->>> for i in [3.5+2j , 0.5j , 4+0j , -1-3.7j]:
 -	print(i,type(i))
@@ -239,7 +239,7 @@ but
 -0.5j
 
 ```
-### Decimal Numbers
+*** Decimal Numbers
 Higher precision. Imported module, try _dir(decimal)_
 ```diff
 >>> import decimal as d
@@ -256,7 +256,7 @@ Decimal('21.9047619047619047619047619047619047619047619047619047619047619048')
 Decimal('7.3688738651547538438535411842167377471923828125')
 
 ```
-## Strings
+** Strings
 String is surrounded by **"'** or **"""**
 If "text" is used, you can use ' inside and opposite. If you want to use the same quotas **\** must precede.
 
@@ -293,7 +293,7 @@ so this particular string is actually only two lines long."""
 ```
 If we need more sophisticated formatting and more escape sequences - use
 
-### Raw formatting
+*** Raw formatting
 ```diff
 ->>> phone2 = re.compile(r"^((?:[(]\d+[)])?\s*\d+(?:-\d+)?)$")
 ->>> phone2
@@ -342,7 +342,7 @@ You can combine
 >>> "I need some \u26FE"
 'I need some ⛾'
 ```
-### Comparing Strings
+*** Comparing Strings
 **Problems**
 * Various representations in Unicode and UTF-8. 
 One of solution is **normalization** 
@@ -357,7 +357,7 @@ One of solution is **normalization**
 Different alphabetic order for national alphabets. By default, Python using Unicode code points. Late we will see other options.
 The whole issue of sorting Unicode strings is explained in detail in the Unicode Collation Algorithm document ( unicode.org/reports/tr10 ).
 
-### Slicing and Striding and Sorting Strings
+*** Slicing and Striding and Sorting Strings
 |||||||||||||||
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
 |s[-14] |s[-13] |s[-12] |s[-11] |s[-10] |s[-9] |s[-8] |s[-7] |s[-6] |s[-5] |s[-4] |s[-3] |s[-2] |s[-1]|
@@ -400,13 +400,13 @@ Try
 'rtia or'
 ```
 
-### Sorting
+*** Sorting
 [see](https://docs.python.org/3/howto/sorting.html#sortinghowto)
 ```diff
 ->>> "".join(sorted(a,reverse=True))
 'ytsrronniieaTL '
 ```
-### String Operators and Methods
+*** String Operators and Methods
 try 
 
 * join
@@ -476,7 +476,7 @@ s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) 
 ->>>if filename.lower().endswith((".jpg", ".jpeg")):
           print(filename, "is a JPEG image")
 ```
-### String Formatting with the str.format() Method
+*** String Formatting with the str.format() Method
 **Formats**
 [See](https://pyformat.info/)
 
@@ -537,7 +537,7 @@ Biteorder
 [77, 97, 114, 116, 97, 32, 86, 111, 104, 110, 111, 117, 116, 111, 118, 97]
 ->>> 
 ```
-### Table of Contents - formatting
+*** Table of Contents - formatting
 
 1. Basic formatting
 1. Value conversion
@@ -553,7 +553,7 @@ Biteorder
 1. Parametrized formats
 1. Custom objects
 
-**Basic formatting - new formula**
+*Basic formatting - new formula*
 ```diff
 ->>> a='{} {}'.format('one', 'two')
 ->>> a
@@ -569,7 +569,7 @@ Old formula also works
 'one two'
 ```
 
-Value conversion
+*Value conversion*
 
 ```diff
 + this text is highlighted in green
