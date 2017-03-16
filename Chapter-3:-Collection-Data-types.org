@@ -171,6 +171,28 @@ County Starks has ruler Eddard Stark and has 5 children
 |L.reverse() |Reverses list L in-place|
 |L.sort(...) |Sorts list L in-place; this method accepts the same key and reverse optional arguments as the built-in sorted()|
 
+```diff
+->>> a.insert(1,"I have a cat")
+->>> a
+['logo-jcu (1).png', 'I have a cat', 'pycharm-professional-2016.3.2 (1).tar.gz' ...etc]
+->>> a.pop()
+'skypeforlinux-64-alpha.deb'
+->>> a.pop(1)
+'I have a cat'
+
+->>> b=[chr(i) for i in range(ord("A"),ord("Z"))]
+->>> b
+['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y']
+->>> b=[chr(i) for i in range(ord("A"),ord("Z")+1)]
+->>> b
+['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+->>> b.reverse()
+->>> b
+['Z', 'Y', 'X', 'W', 'V', 'U', 'T', 'S', 'R', 'Q', 'P', 'O', 'N', 'M', 'L', 'K', 'J', 'I', 'H', 'G', 'F', 'E', 'D', 'C', 'B', 'A']
+```
+*** List deletion
+Be aware. For mutable collections such as lists, del can be applied to individual items or slices—in both cases using the slice operator, [] . Deletion always removes only the object reference.
+
 *** List Comprehensions
 
 * Set Types
