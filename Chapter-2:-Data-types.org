@@ -476,11 +476,122 @@ s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) 
 ->>>if filename.lower().endswith((".jpg", ".jpeg")):
           print(filename, "is a JPEG image")
 ```
+example - get rid of metadata from ABBY OCR reading 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/strip_metadata_final.py][strip_metadata_final.py]]strip_metadata_final.py
+
+The methods str.count() , str.endswith() , str.find() , str.rfind() , str.index() ,
+str.rindex() , and str.startswith() all accept up to two optional arguments: a
+start position and an end position.
+
+```diff
+->>> s="I have a cat her name is Tit and on the mat she loves to sit"
+->>> s.count("m", 6) == s[6:].count("m")
+True
+->>> s.count("m", 6)
+2
+->>> s.count("m", 5, -3) == s[5:-3].count("m")
+True
+
+->>> s.split(" ")
+['I', 'have', 'a', 'cat', 'her', 'name', 'is', 'Tit', 'and', 'on', 'the', 'mat', 'she', 'loves', 'to', 'sit']
+->>> ss=s
+->>> for i in ss:
+	ss=ss.lstrip(i)
+	print(ss)
+
+	
+ have a cat her name is Tit and on the mat she loves to sit
+have a cat her name is Tit and on the mat she loves to sit
+ave a cat her name is Tit and on the mat she loves to sit
+ve a cat her name is Tit and on the mat she loves to sit
+e a cat her name is Tit and on the mat she loves to sit
+ a cat her name is Tit and on the mat she loves to sit
+a cat her name is Tit and on the mat she loves to sit
+ cat her name is Tit and on the mat she loves to sit
+cat her name is Tit and on the mat she loves to sit
+at her name is Tit and on the mat she loves to sit
+t her name is Tit and on the mat she loves to sit
+ her name is Tit and on the mat she loves to sit
+her name is Tit and on the mat she loves to sit
+er name is Tit and on the mat she loves to sit
+r name is Tit and on the mat she loves to sit
+ name is Tit and on the mat she loves to sit
+name is Tit and on the mat she loves to sit
+ame is Tit and on the mat she loves to sit
+me is Tit and on the mat she loves to sit
+e is Tit and on the mat she loves to sit
+ is Tit and on the mat she loves to sit
+is Tit and on the mat she loves to sit
+s Tit and on the mat she loves to sit
+ Tit and on the mat she loves to sit
+Tit and on the mat she loves to sit
+it and on the mat she loves to sit
+t and on the mat she loves to sit
+ and on the mat she loves to sit
+and on the mat she loves to sit
+nd on the mat she loves to sit
+d on the mat she loves to sit
+ on the mat she loves to sit
+on the mat she loves to sit
+n the mat she loves to sit
+ the mat she loves to sit
+the mat she loves to sit
+he mat she loves to sit
+e mat she loves to sit
+ mat she loves to sit
+mat she loves to sit
+at she loves to sit
+t she loves to sit
+ she loves to sit
+she loves to sit
+he loves to sit
+e loves to sit
+ loves to sit
+loves to sit
+oves to sit
+ves to sit
+es to sit
+s to sit
+ to sit
+to sit
+o sit
+ sit
+sit
+it
+t
+
+->>> 
+```
+The is*() methods such as isalpha() and isspace() return True if the string
+they are called on has at least one character, and every character in the string
+meets the criterion. For example:
+```diff
+->>> "917.5".isdigit(), "".isdigit(), "-2".isdigit(), "203".isdigit()
+(False, False, False, True)
+
+->>> "\N{circled digit two}".isdigit()
+True
+->>> int("\N{circled digit two}")
+Traceback (most recent call last):
+  File "<pyshell#62>", line 1, in <module>
+    int("\N{circled digit two}")
+ValueError: invalid literal for int() with base 10: '②'
+->>> "\N{circled digit two}"
+'②'
+```
+
 *** String Formatting with the str.format() Method
 **** Formats
 [See](https://pyformat.info/)
 
 ```diff
+->>> "The novel '{0}' was published in {1}".format("Hard Times", 1854)
+"The novel 'Hard Times' was published in 1854"
+->>> "{2} The novel '{0}' was published in {1}".format("Hard Times", 1854,"opposite direction:")
+"opposite direction: The novel 'Hard Times' was published in 1854"
+
+With variables
+
 ->>> s=[12,25,26,28,145]
 ->>> s1=[0,158,457,12,25,26,28,145]
 ->>> "It is {0[1]} and {0[3]} formating {1[2]} example".format(s,s1)
@@ -513,6 +624,11 @@ or
 {'Stephan': 'F', 'Alexander': 'A', 'Solmaz': 'A', 'Mira': 'C', 'Mark': 'C'}
 ->>> sorted(students, key=grades.__getitem__)
 ['Alexander', 'Mira', 'Stephan']
+
+->>> "{0}{1}".format("The amount due is $", 200)
+'The amount due is $200'
+->>> "The amount due is {0}{1}".format("$", 200)
+'The amount due is $200'
 ->>> 
 
 ->>> x="{0.real:.3f}{0.imag:+.3f}j".format(4.75917+1.2042j)
