@@ -14,7 +14,7 @@ np idyi e  w,ryu culorerhIdnyp et  p,ometagp ymd   tIt,pa boOtaogeenihe eoeen
 Help: The key has 5 letters, no duplicities.
 
 
-1. Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
+1. 7 Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
 
 
 ** Homeworks - statistics
