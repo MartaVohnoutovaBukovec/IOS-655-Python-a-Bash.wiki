@@ -13,6 +13,8 @@ np idyi e  w,ryu culorerhIdnyp et  p,ometagp ymd   tIt,pa boOtaogeenihe eoeen
 ```
 Help: The key has 5 letters, no duplicities.
 
+** Homeworks - statistics
+
 | number  | name | first name | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
 |1.|ALJEIROUDI|Abd Alkareem|ok|?|?|?|?||||||||||||||||
