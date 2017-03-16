@@ -156,6 +156,21 @@ County Starks has ruler Eddard Stark and has 5 children
 ->>> len(l)
 3
 ```
+*** List methods
+
+|Syntax |Description|
+|----------------------|-------------------------------------------------------------------|
+|L.append(x) |Appends item x to the end of list L|
+|L.count(x) |Returns the number of times item x occurs in list L|
+|L.extend(m) |L += m Appends all of iterable m ’s items to the end of list L ; the operator += does the same thing|
+|L.index(x,start,end) |Returns the index position of the leftmost occurrence of item x in list L (or in the start:end slice of L ); otherwise, raises a ValueError exception|
+|L.insert(i, x) |Inserts item x into list L at index position int i|
+|L.pop() |Returns and removes the rightmost item of list L|
+|L.pop(i) |Returns and removes the item at index position int i in L|
+|L.remove(x) |Removes the leftmost occurrence of item x from list L , or raises a ValueError exception if x is not found|
+|L.reverse() |Reverses list L in-place|
+|L.sort(...) |Sorts list L in-place; this method accepts the same key and reverse optional arguments as the built-in sorted()|
+
 *** List Comprehensions
 
 * Set Types
