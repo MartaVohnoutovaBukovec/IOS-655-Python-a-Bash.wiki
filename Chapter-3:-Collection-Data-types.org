@@ -95,6 +95,12 @@ Marta
 County Lanisters has ruler Tywin Lanister and has 3 children
 County Starks has ruler Eddard Stark and has 5 children
 
+->>> "County {0.house_name} has ruler {0.noble_name} {0.noble_surname} and has {0.no_of_children} children".format(GoT)
+'County Starks has ruler Eddard Stark and has 5 children'
+
+->>> "County {house_name} has ruler {noble_name} {noble_surname} and has {no_of_children} children".format(**GoT._asdict())
+'County Starks has ruler Eddard Stark and has 5 children'
+->>> 
 ```
 ** Lists
 
