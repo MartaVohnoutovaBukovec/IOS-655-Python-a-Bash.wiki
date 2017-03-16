@@ -5,6 +5,12 @@
 
 1. vigenre_cipher.py
 1. base_to_base.py
+1. trans_cipher_with_key.py
+
+With the help of brute force decrypt this message
+```diff
+np idyi e  w,ryu culorerhIdnyp et  p,ometagp ymd   tIt,pa boOtaogeenihe eoeenaOmainr m o .lndannulea iA  gyp itceoToirmrtn hrrlidhm  dtaw ndadrva ndiveftl eo,ragdyrmtnssoe irn hrrims,ueagma .ys ioOuan rhId,k yenqt oo otoW d lp,d eeag onnrnagma .sei tdp ymd   nnrcomgr,lprwae   aausufgnei ee isnhcap fe lp,pa bo svo e itceonhnt .
+```
 
 
 | number  | name | first name | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
