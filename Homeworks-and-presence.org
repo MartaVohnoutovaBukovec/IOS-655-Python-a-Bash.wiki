@@ -6,6 +6,7 @@
 1. vigenre_cipher.py
 1. base_to_base.py
 1. trans_cipher_with_key.py
+1. Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
 
 With the help of brute force decrypt this message
 ```diff
