@@ -446,7 +446,7 @@ try
 |s.replace(t, u, n) | Returns a copy of s with every (or a maximum of n if given) occurrences of str t replaced with str u|
 |s.split(t, n) |Returns a list of strings splitting at most n times on str t ; if n isn’t given, splits as many times as possible; if t isn’t given, splits on whitespace. Use str.rsplit() to split from the right—this makes a difference only if n is given and is less than the maximum number of splits possible.|
 |s.splitlines(f) | Returns the list of lines produced by splitting s on line terminators, stripping the terminators unless f is True|
-s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) starts with str x or with any of the strings in tuple x ; otherwise, returns False . See also str.endswith() .|
+|s.startswith( x, start, end) | Returns True if s (or the start:end slice of s ) starts with str x or with any of the strings in tuple x ; otherwise, returns False . See also str.endswith() .|
 |s.strip(chars) | Returns a copy of s with leading and trailing whitespace (or the characters in str chars ) removed; str.lstrip() strips only at the start, and str.rstrip() strips only at the end|
 |s.swapcase() | Returns a copy of s with uppercase characters lowercased and lowercase characters uppercased; see also str.lower() and str.upper()|
 |s.title() | Returns a copy of s where the first letter of each word is uppercased and all other letters are lowercased; see str.istitle()|
@@ -686,12 +686,57 @@ Old formula also works
 ```
 
 *** Value conversion
+data.py
+
+class Data(object):
+
+    def __repr__(self):
+        return "\N{circled digit two}"
 
 ```diff
-+ this text is highlighted in green
-- this text is highlighted in red
+->>> '{0!r} {0!a}'.format(Data())
+'② \\u2461'
+
+->>> s ="{0} {1} {2}"
+->>> s
+'{0} {1} {2}'
+->>> ss=s.format("one","two","three")
+->>> ss
+'one two three'
 ```
 The new-style simple formatter calls by default the `__format__()` method of an object for its representation. If you just want to render the output of str(...) or repr(...) you can use the `!s` or `!r` conversion flags.
+
+*** Padding and aligning strings, truncating
+```diff
+->>> '{:>10}'.format('test')
+'      test'
+->>> '{:<10}'.format('test')
+'test      '
+->>> '{:^10}'.format('test')
+'   test   '
+->>> '{:.3}'.format('test')
+'tes'
+->>> '{:<10.3}'.format('test')
+'tes       '
+->>> '{:+>10.3}'.format('test')
+'+++++++tes'
+```
+*** Numbers, padding numbers
+```diff
+- >>> '{:d}'.format(42) #integers
+'42'
+->>> '{:4d}'.format(42)
+'  42'
+->>> '{:04d}'.format(42) # only zeros or + or - ... still is a number
+'0042'
+->>> '{:f}'.format(3.141592653589793)  #floats
+'3.141593'
+->>> '{:06.2f}'.format(3.141592653589793)
+'003.14'
+->>> '{:d}'.format((- 23))
+'-23'
+->>> '{:-d}'.format((23))
+'23'
 
 ** Excercise - Vigenere cipher
 *** Principle
