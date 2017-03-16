@@ -687,13 +687,13 @@ Old formula also works
 
 *** Value conversion
 data.py
-
+```diff
 class Data(object):
 
     def __repr__(self):
         return "\N{circled digit two}"
 
-```diff
+
 ->>> '{0!r} {0!a}'.format(Data())
 '② \\u2461'
 
@@ -737,6 +737,36 @@ The new-style simple formatter calls by default the `__format__()` method of an 
 '-23'
 ->>> '{:-d}'.format((23))
 '23'
+```
+*** Named placeholders
+```diff
+->>> kings = {'king': 'Joffrey Baratheon', 'queen': 'Daenerys Targaryen'}
+->>> '{queen} and {king}'.format(**kings)
+'Daenerys Targaryen and Joffrey Baratheon'
+
+or direct asigning of variables
+->>> '{queen} and {king}'.format(king= 'Joffrey Baratheon', queen = 'Daenerys Targaryen')
+'Daenerys Targaryen and Joffrey Baratheon'
+
+another way
+
+->>> '{k[queen]} and {k[king]}'.format(k=kings)
+'Daenerys Targaryen and Joffrey Baratheon'
+
+also works
+
+->>> '{k[queen][0]} and {k[king][0]}'.format(k=kings)
+'D and J'
+
+class GoT(object):
+
+    hero="Jon Snow"
+    sister="Arya Stark"
+
+
+->>> '{p.hero} and his sister {p.sister}'.format(p=GoT())
+'Jon Snow and his sister Arya Stark'
+```
 
 ** Excercise - Vigenere cipher
 *** Principle
