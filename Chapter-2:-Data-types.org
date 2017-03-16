@@ -582,6 +582,12 @@ ValueError: invalid literal for int() with base 10: '②'
 
 *** String Formatting with the str.format() Method
 **** Formats
+The replacement field can have any of the following general syntaxes:
+1. {field_name}
+1. {field_name!conversion}
+1. {field_name:format_specification}
+1. {field_name!conversion:format_specification}
+
 [See](https://pyformat.info/)
 
 ```diff
@@ -737,6 +743,9 @@ The new-style simple formatter calls by default the `__format__()` method of an 
 '-23'
 ->>> '{:-d}'.format((23))
 '23'
+->>> from decimal import Decimal as d
+->>> "{0} {0!s} {0!r} {0!a}".format(d("93.4"))
+"93.4 93.4 Decimal('93.4') Decimal('93.4')"
 ```
 *** Named placeholders
 ```diff
@@ -767,6 +776,62 @@ class GoT(object):
 ->>> '{p.hero} and his sister {p.sister}'.format(p=GoT())
 'Jon Snow and his sister Arya Stark'
 ```
+*** Date and time formats
+```diff
+->>> import datetime
+->>> print (time.strftime("%Y:%M:%D:%H:%M:%S"))
+2017:05:03/16/17:10:05:31
+->>> d=datetime.datetime.now()
+->>> datetime.datetime.now().year
+2017
+->>> datetime.datetime.now().month
+3
+->>> datetime.datetime.now().day
+16
+->>> datetime.datetime.now().hour
+10
+>>> datetime.datetime.now().minute
+26
+>>> datetime.datetime.now().second
+32
+*** Parameters
+```diff
+>>> '{0:.{prec}} = {1:.{prec}f}'.format('Gibberish', 2.7182, prec=3)
+'Gib = 2.718'
+->>> import math
+->>> '{:{width}.{prec}f}'.format(math.pi, width=5, prec=2)
+' 3.14'
+```
+
+*** Custom object formatting
+``diff
+class cust_object(object):
+
+    def __format__(self, format):
+        if (format == 'my-own-format'):
+            return "I is a very flexible thing."
+        return 'cust_object'
+
+
+
+->>> '{:my-own-format}'.format(cust_object())
+'I is a very flexible thing.'
+```
+*** Volunteer
+*** Unicode table from 9000 to 11111
+
+|decimal |hexadecimal | character | unicode name |
+|------- |------------| ----------| -------------------------------------------------|
+|10018|2722|✢ |Four Teardrop-Spoked Asterisk|
+|10019|2723|✣ |Four Balloon-Spoked Asterisk|
+|10020|2724|✤ |Heavy Four Balloon-Spoked Asterisk|
+
+*** Volunteer
+*** Transposition cipher with a key, encryption and decryption (duplicities allowed)
+A key "python"
+A string "I have a cat her name is Tit and on the mat she loves to sit"
+
+
 
 ** Excercise - Vigenere cipher
 *** Principle
