@@ -103,7 +103,59 @@ County Starks has ruler Eddard Stark and has 5 children
 ->>> 
 ```
 ** Lists
+```diff
+->>> l=[]
+->>> type(l)
+<class 'list'>
+->>> a="I have a cat her name is Tit and on the mat she loves to sit"
+->>> list(a)
+['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't']
+->>> l.append(list(a))
+->>> l
+[['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't']]
+->>> l.append(list(a))
+->>> l
+[['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't'], ['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't']]
+->>> len(l)
+2
+->>> l[0].append("Tyrion Lanister")
+->>> l
+[['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't', 'Tyrion Lanister'], ['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't']]
+->>> len(l)
+2
+->>> len(l[0])
+61
+->>> len(l[1])
+60
+->>> l[0][60]
+'Tyrion Lanister'
 
+->>> l.append("County {0.house_name} has ruler {0.noble_name} {0.noble_surname} and has {0.no_of_children} children".format(GoT))
+->>> l
+[['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't', 'Tyrion Lanister'], ['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't'], 'County Starks has ruler Eddard Stark and has 5 children']
+->>> 
+->>> a,*b=l[0]
+->>> a
+'I'
+->>> b
+[' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't', 'Tyrion Lanister']
+
+->>> a, *b, c = "Charles Philip Arthur George Windsor".split(" ")
+->>> a
+'Charles'
+->>> b
+['Philip', 'Arthur', 'George']
+->>> c
+'Windsor'
+
+->>> l=[]
+->>> l.append(a),l.append(b),l.append(c)
+(None, None, None)
+->>> l
+['Charles', ['Philip', 'Arthur', 'George'], 'Windsor']
+->>> len(l)
+3
+```
 *** List Comprehensions
 
 * Set Types
