@@ -12,7 +12,12 @@ With the help of brute force decrypt this message
 np idyi e  w,ryu culorerhIdnyp et  p,ometagp ymd   tIt,pa boOtaogeenihe eoeenaOmainr m o .lndannulea iA  gyp itceoToirmrtn hrrlidhm  dtaw ndadrva ndiveftl eo,ragdyrmtnssoe irn hrrims,ueagma .ys ioOuan rhId,k yenqt oo otoW d lp,d eeag onnrnagma .sei tdp ymd   nnrcomgr,lprwae   aausufgnei ee isnhcap fe lp,pa bo svo e itceonhnt .
 ```
 Help: The key has 5 letters, no duplicities.
+```diff
+for inspiration from Marta
 
+
+
+```
 
 1. 7 Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
 
@@ -22,7 +27,7 @@ Help: The key has 5 letters, no duplicities.
 | number  | name | first name | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
 |1.|ALJEIROUDI|Abd Alkareem|ok|?|?|?|?||||||||||||||||
-|2.|DRECHSLEROVÁ|Anna|ok|ok|ok|?|?||||||||||||||||
+|2.|DRECHSLEROVÁ|Anna|ok|ok|ok|ok|ok||||||||||||||||
 |3.|HADDADY KHELEJAN|Solmaz|?|?|?|?|?||||||||||||||||
 |4.|Kroll|Laura-Nadine|?|?|?|?|?||||||||||||||||
 |5.|KUBAT|Amina|?|?|?|?|?||||||||||||||||
@@ -48,23 +53,23 @@ Help: The key has 5 letters, no duplicities.
 
 | number  | name | first name | 17.2. | 24.2. | 3.3. | 10.3 | 17.3. | 24.3. | 31.3. | 7.4. | 14.4. | 21.4. | 28.4. | 5.5. | 12.5. | 19.5. | 26.5 | |  |  |  |  |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
-|1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|||||||||||||||||
-|2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|||||||||||||||||
-|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|||||||||||||||||
-|4.|Kroll|Laura-Nadine|a|x|a|a|a||||||||||||||||
-|5.|KUBAT|Amina|?|x|?|?|||||||||||||||||
-|6.|KURBANOVA|Tetiana|ok|x|ok|?|||||||||||||||||
-|7.|LIPOVIĆ|Alen|?|x|?|?|||||||||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|||||||||||||||||
-|9.|MOSER|Stefan|ok|x|ok|ok|||||||||||||||||
-|10.|NADRASA|Mira|?|x|ok|a|||||||||||||||||
-|11.|PERNÍK|Daniel|?|x|?|?|||||||||||||||||
-|12.|PROCHÁZKA|Vít|?|x|?|?|||||||||||||||||
-|13.|PROMBERGER|Markus|ok|x|ok|ok|||||||||||||||||
-|14.|SAINI| Amandeep |?|x|ok|a|||||||||||||||||
-|15.|VENCÁLEK|Lukáš|?|x|?|?|||||||||||||||||
-|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|||||||||||||||||
-|17.|NOVÁKOVÁ|Eva|?|x|?|?|||||||||||||||||
-|18.|PISTONE|Dario|ok|x|ok|ok|||||||||||||||||
+|1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|ok||||||||||||||||
+|2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|ok||||||||||||||||
+|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok||||||||||||||||
+|4.|Kroll|Laura-Nadine|a|x|a|a|a|a|||||||||||||||
+|5.|KUBAT|Amina|?|x|?|?|?||||||||||||||||
+|6.|KURBANOVA|Tetiana|ok|x|ok|?|ok||||||||||||||||
+|7.|LIPOVIĆ|Alen|?|x|?|?|?||||||||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok||||||||||||||||
+|9.|MOSER|Stefan|ok|x|ok|ok|ok||||||||||||||||
+|10.|NADRASA|Mira|?|x|ok|a|ok||||||||||||||||
+|11.|PERNÍK|Daniel|?|x|?|?|?||||||||||||||||
+|12.|PROCHÁZKA|Vít|?|x|?|?|?||||||||||||||||
+|13.|PROMBERGER|Markus|ok|x|ok|ok|ok||||||||||||||||
+|14.|SAINI| Amandeep |?|x|ok|a|ok||||||||||||||||
+|15.|VENCÁLEK|Lukáš|?|x|?|?|?||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|?||||||||||||||||
+|17.|NOVÁKOVÁ|Eva|?|x|?|?|?||||||||||||||||
+|18.|PISTONE|Dario|ok|x|ok|ok|?||||||||||||||||
 
 
