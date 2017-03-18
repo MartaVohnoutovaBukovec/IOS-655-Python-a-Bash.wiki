@@ -13,7 +13,21 @@ np idyi e  w,ryu culorerhIdnyp et  p,ometagp ymd   tIt,pa boOtaogeenihe eoeen
 ```
 Help: The key has 5 letters, no duplicities.
 ```diff
-for inspiration from Marta
+for inspiration from Marta it is trans_cipher with key, encr and decr are the same
+
+def trans_cipher(string,keyword):
+
+    string = string+ (" " * (len(string) % len(keyword)))  # add spaces to full table
+    keys = list(enumerate(keyword.upper()))    
+    keys = sorted(keys, key=itemgetter(1))
+    string_en=""
+    
+    for i in range(0,len(string),len(keys)):
+        for j in keys:
+            string_en += string[i+j[0]]
+ 
+    return string_en.rstrip()                           # add spaces to full table, if any
+
 
 
 
