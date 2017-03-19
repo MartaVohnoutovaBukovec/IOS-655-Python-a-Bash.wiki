@@ -7,7 +7,7 @@
 1. base_to_base.py
 1. trans_cipher_with_key.py
 
-With the help of brute force decrypt this message
+With the help of brute force decrypt this message - who will send me the keyword - it is a bonus :-)
 ```diff
 ne Ocpn uo idamihtngdea ry wr,ie hl onIpeeddr ea,w ndkawar e,veyO anrm  
 qyaantuiad  nuiocrsvou ue lmffoo gttronloe e Wr—ie hl odIne, dderlna 
