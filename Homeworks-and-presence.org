@@ -9,7 +9,11 @@
 
 With the help of brute force decrypt this message
 ```diff
-np idyi e  w,ryu culorerhIdnyp et  p,ometagp ymd   tIt,pa boOtaogeenihe eoeenaOmainr m o .lndannulea iA  gyp itceoToirmrtn hrrlidhm  dtaw ndadrva ndiveftl eo,ragdyrmtnssoe irn hrrims,ueagma .ys ioOuan rhId,k yenqt oo otoW d lp,d eeag onnrnagma .sei tdp ymd   nnrcomgr,lprwae   aausufgnei ee isnhcap fe lp,pa bo svo e itceonhnt .
+ne Ocpn uo idamihtngdea ry wr,ie hl onIpeeddr ea,w ndkawar e,veyO anrm  
+qyaantuiad  nuiocrsvou ue lmffoo gttronloe e Wr—ie hl odIne, dderlna 
+apynig,pnsdd uny elhretecme aata  pngpi s ,Afsoo eonm  enegl rtypinap,
+rag pngpia m t haycbr meor.doTs  ioe smiitvsr Io,mtt urd,eetpp an aig y 
+tmhmbcardoe r Oo—l tnyi ahsdnon hngtimre o   . 
 ```
 Help: The key has 5 letters, no duplicities.
 ```diff
