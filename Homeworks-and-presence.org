@@ -68,7 +68,7 @@ def trans_cipher(string,keyword,en):
 |5.|KUBAT|Amina|?|?|?|?|?||||||||||||||||
 |6.|KURBANOVA|Tetiana|?|?|?|?|?||||||||||||||||
 |7.|LIPOVIĆ|Alen|?|?|?|?|?||||||||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok||||||||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok|ok|ok||||||||||||||
 |9.|MOSER|Stefan|ok|ok|ok|ok|ok||||||||||||||||
 |10.|NADRASA|Mira|?|?|?|?|?||||||||||||||||
 |11.|PERNÍK|Daniel|?|?|?|?|?||||||||||||||||
