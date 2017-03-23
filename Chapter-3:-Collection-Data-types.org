@@ -472,7 +472,7 @@ y corresponds to 2
 ** Copying Collections
 
 * Examples
-** Brute force
+** Brute force - no key needed
 'FCAFLC ORA LWJC WV MLIUU RAEUCU URAELX VAZ ZRPAO UZAVCU. CVMLWUR FPAJCPN.'
 
 * Homeworks
