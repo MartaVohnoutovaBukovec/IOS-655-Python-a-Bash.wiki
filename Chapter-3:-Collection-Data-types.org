@@ -332,6 +332,7 @@ TypeError: 'set' object does not support indexing
 
 ```
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/sets-operationws.png][Set operations]]
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/sets-operationws.png]]
 *** Set Comprehensions
 
 *** Frozen Sets
