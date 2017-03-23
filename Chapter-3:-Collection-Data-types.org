@@ -273,16 +273,65 @@ another approach
 ->>> l
 ['tiger', 'lion', 'cheeta', 'wild cat', 'house cat', 'kuguar']
 ->>> 
-
-
+```
+*** List Comprehensions
+Look at mighty Python
+```diff
+->>> codes = [s + z + c for s in "MF" for z in "SMLX" for c in "BGW"
+-if not (s == "F" and z == "X")]
+->>> codes
+['MSB', 'MSG', 'MSW', 'MMB', 'MMG', 'MMW', 'MLB', 'MLG', 'MLW', 'MXB', 'MXG', 'MXW', 'FSB', 'FSG', 'FSW', 'FMB', 'FMG', 'FMW', 'FLB', 'FLG', 'FLW']
+->>> 
 ```
 
-*** List Comprehensions
-
 * Set Types
+A set type is a collection data type that supports the membership operator /( in )/, the size function /( len() )/, and is iterable. In addition, set types at least provide a /set.isdisjoint()/ method, and support for comparisons, as well as support for the bitwise operators (which in the context of sets are used for union, intersection, etc.). Python provides two built-in set types: the mutable /*set*/ type
+and the immutable /*frozenset*/ .
 
+``diff
+->>> s=set(l)
+->>> s
+{'house cat', 't', 'e', 'tiger', 'wild cat', 'cheeta', 'kuguar', 'c', 'lion'}
+->>> type(s)
+<class 'set'>
+->>> type(l)
+<class 'list'>
+->>> l
+['tiger', 'lion', 'cheeta', 'wild cat', 'house cat', 'kuguar', 'c', 'e', 't']
+->>> del s[1]
+Traceback (most recent call last):
+  File "<pyshell#161>", line 1, in <module>
+    del s[1]
+TypeError: 'set' object doesn't support item deletion
+->>> s.remove("t")
+->>> s.remove(s[2])
+Traceback (most recent call last):
+  File "<pyshell#163>", line 1, in <module>
+    s.remove(s[2])
+TypeError: 'set' object does not support indexing
+->>> l.remove(l[2])
+->>> 
+
+```
 ** Sets
+```diff
 
+->>> S
+{0, -29, 7, ('x', 11), 913, 'sun', frozenset({8, 4, 7}), 'lion', 'veil'}
+->>> s
+{'house cat', 'e', 'tiger', 'wild cat', 'cheeta', 'kuguar', 'c', 'lion'}
+->>> S|s  # union
+{0, 'house cat', -29, 7, ('x', 11), 'e', 'tiger', 913, 'sun', 'wild cat', frozenset({8, 4, 7}), 'cheeta', 'kuguar', 'lion', 'c', 'veil'}
+->>> S&s # intersection
+{'lion'}
+->>> S-s # difference
+{0, -29, 7, ('x', 11), 913, 'sun', frozenset({8, 4, 7}), 'veil'}
+->>> S^s # symmetric difference
+{0, 'house cat', -29, 7, ('x', 11), 'e', 'tiger', 913, 'sun', 'wild cat', frozenset({8, 4, 7}), 'cheeta', 'kuguar', 'c', 'veil'}
+>>> 
+
+```
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/sets-operationws.png][Set operations]]
 *** Set Comprehensions
 
 *** Frozen Sets
