@@ -405,6 +405,20 @@ When iterated, unordered mapping types provide their items in an arbitrary order
 Only hashable objects may be used as dictionary keys, so immutable data types such as float , frozenset , int , str , and tuple can be used as dictionary keys, but mutable types such as dict , list , and set cannot. On the other hand, each key’s associated value can be an object reference referring to an object of any type, including numbers, strings, lists, sets, dictionaries, functions, and so on.
 
 ** Dictionaries
+A dict is an unordered collection of zero or more key–value pairs whose keys are object references that refer to hashable objects, and whose values are object references referring to objects of any type. Dictionaries are mutable, so we can easily add or remove items, but since they are unordered they have no notion of index position and so cannot be sliced or strided.
+
+```diff
+->>> d1=dict({"id": 1948, "name": "Washer", "size": 3})
+->>> d2=dict(id=1948, name="Washer", size=3)
+->>> d3=dict([("id", 1948), ("name", "Washer"), ("size", 3)])
+->>> d4=dict(zip(("id", "name", "size"), (1948, "Washer", 3)))
+->>> d5={"id": 1948, "name": "Washer", "size": 3}
+->>> d6=dict([(1, 1948), (2, 1969), (3, 2017)])
+->>> d7=dict([(1, 1948), (2, [1988,"Washer",0xff]), (3, 3)])
+->>> d8=dict([(1, 1948), (2, [1988,"Washer",0xff]), (3, 3)],d5)
+
+
+```
 
 *** Dictionary Comprehensions
 
