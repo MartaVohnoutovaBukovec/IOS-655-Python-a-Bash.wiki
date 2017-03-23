@@ -361,12 +361,48 @@ TypeError: 'set' object does not support indexing
 |s.union(t) or s pipeline t |Returns a new set that has all the items in set s and all the items in set t that are not in set s|
 |s.update(t) or s pipeline= t| Adds every item in set t that is not in set s , to set s|
 
+Valid also for list...
 
 *** Set Comprehensions
+```diff
+->>> plants = {"sunflowers","roses","maze"}
+->>> type(plants)
+<class 'set'>
+->>> live={"sunflowers","roses","cat","dog","eagle"}
+->>> animals = live - plants
+->>> animals
+{'cat', 'dog', 'eagle'}
+
+->>> import os, sys
+->>> files = os.listdir("/home/marta/")
+->>> type(files)
+<class 'list'>
+->>> html = {x for x in files if x.lower().endswith((".htm", ".html"))}
+->>> html
+{'Editing Chapter 2_ Data types · MartaVohnoutovaBukovec_IOS-655-Python-a-Bash Wiki.html'}
+>>> type(html)
+<class 'set'>
+```
 
 *** Frozen Sets
+A frozen set is a set that, once created, cannot be changed.
+frozen sets support 
+|frozenset.copy() |
+|frozenset.difference() ( - )|
+|frozenset.intersection() ( & )|
+|frozenset.isdisjoint()|
+|frozenset.issubset() ( <= ; also < for proper subsets)|
+|frozenset.issuperset() ( >= ; also > for proper supersets)|
+|frozenset.union() ( | )|
+|frozenset.symmetric_difference() ( ^ )|
+
+If a binary operator is used with a set and a frozen set, the data type of the result is the same as the left-hand operand’s data type. So if f is a frozen set and s is a set, f & s will produce a frozen set and s & f will produce a set.
 
 * Mapping Types
+A mapping type is one that supports the membership operator ( in ) and the size function ( len() ), and is iterable. Mappings are collections of key–value items and provide methods for accessing items and their keys and values.
+When iterated, unordered mapping types provide their items in an arbitrary order. Python 3.0 provides two unordered mapping types, the built-in dict type and the standard library’s collections.defaultdict type.
+
+Only hashable objects may be used as dictionary keys, so immutable data types such as float , frozenset , int , str , and tuple can be used as dictionary keys, but mutable types such as dict , list , and set cannot. On the other hand, each key’s associated value can be an object reference referring to an object of any type, including numbers, strings, lists, sets, dictionaries, functions, and so on.
 
 ** Dictionaries
 
