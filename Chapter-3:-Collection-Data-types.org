@@ -406,7 +406,7 @@ Only hashable objects may be used as dictionary keys, so immutable data types su
 
 ** Dictionaries
 A dict is an unordered collection of zero or more key–value pairs whose keys are object references that refer to hashable objects, and whose values are object references referring to objects of any type. Dictionaries are mutable, so we can easily add or remove items, but since they are unordered they have no notion of index position and so cannot be sliced or strided.
-
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/dictionary.png]]
 ```diff
 ->>> d1=dict({"id": 1948, "name": "Washer", "size": 3})
 ->>> d2=dict(id=1948, name="Washer", size=3)
@@ -417,8 +417,30 @@ A dict is an unordered collection of zero or more key–value pairs whose keys a
 ->>> d7=dict([(1, 1948), (2, [1988,"Washer",0xff]), (3, 3)])
 ->>> d8=dict([(1, 1948), (2, [1988,"Washer",0xff]), (3, 3)],d5)
 
+->>> for i in d3.items():
+-	print(i[0],i[1])
+
+	
+name Washer
+size 3
+id 1948
 
 ```
+*** Dictionary Methods
+|Syntax| Description|
+|---------------------|--------------------------------------------------------------------------|
+|d.clear()| Removes all items from dict d |
+|d.copy() |Returns a shallow copy of dict d d.fromkeys(s, v) Returns a dict whose keys are the items in sequence s and whose values are None or v if v is given Shallow and deep copying|
+|d.get(k) |Returns key k ’s associated value, or None if k isn’t in dict d ➤ 146|
+|d.get(k, v) |Returns key k ’s associated value, or v if k isn’t in dict d |
+|d.items() |Returns a view of all the (key, value) pairs in dict d |
+|d.keys() |Returns a view of all the keys in dict d |
+|d.pop(k) |Returns key k ’s associated value and removes the item whose key is k , or raises a KeyError exception if k isn’t in d |
+|d.pop(k, v)| Returns key k ’s associated value and removes the item whose key is k , or returns v if k isn’t in dict d |
+|d.popitem() |Returns and removes an arbitrary (key, value) pair from dict d , or raises a KeyError exception if d is empty |
+|d.setdefault(k, v) |The same as the /*dict.get()*/ method, except that if the key is not in dict d , a new item is inserted with the key k , and with a value of None or of v if v is given 
+|d.update(a) |Adds every (key, value) pair from a that isn’t in dict d to d , and for every key that is in both d and a , replaces the corresponding value in d with the one in a — a can be a dictionary, an iterable of (key, value) pairs, or keyword arguments| 
+|d.values() |Returns a view of all the values in dict d|
 
 *** Dictionary Comprehensions
 
