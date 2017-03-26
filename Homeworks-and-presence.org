@@ -78,7 +78,7 @@ def trans_cipher(string,keyword,en):
 |15.|VENCÁLEK|Lukáš|?|?|?|?|?||||||||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|ok|ok|?|?||||||||||||||||
 |17.|NOVÁKOVÁ|Eva|?|?|?|?|?||||||||||||||||
-|18.|PISTONE|Dario|?|?|?|?|?||||||||||||||||
+|18.|PISTONE|Dario|ok|?|?|?|?||||||||||||||||
 
 
 
