@@ -560,6 +560,43 @@ Once a file is opened for reading in text mode, we can read the whole file into 
 ```
 After opening the file must be also closed. The opening and close is good to use with Try - except handling.
 
+See and explain the function 
+
+```diff
+import sys
+
+sites = {}
+for filename in sys.argv[1:]:
+    for line in open(filename):
+        i = 0
+        while True:
+            site = None
+            i = line.find("http://", i)
+            if i > -1:
+                i += len("http://")
+                for j in range(i, len(line)):
+                    if not (line[j].isalnum() or line[j] in ".-"):
+                        site = line[i:j].lower()
+                        break
+                if site and "." in site:
+                    sites.setdefault(site, set()).add(filename)
+                i = j
+            else:
+                break
+
+```
+
+
+We begin by creating an empty dictionary. Then we iterate over each file listed
+on the command line and each line within each file. We must account for the
+fact that each line may refer to any number of Web sites, which is why we keep
+calling str.find() until it fails. If we find the string “http://”, we increment i
+(our starting index position) by the length of “http://”, and then we look at each
+succeeding character until we reach one that isn’t valid for a Web site’s name.
+If we find a site (and as a simply sanity check, only if it contains a period), we
+add it to the dictionary.
+
+
 *** Dictionary Comprehensions
 
 
