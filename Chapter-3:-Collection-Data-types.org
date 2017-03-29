@@ -461,6 +461,88 @@ y corresponds to 2
 |3	|str(dict)|Produces a printable string representation of a dictionary|
 |4	|type(variable)|Returns the type of the passed variable. If passed variable is dictionary, then it would return a dictionary type.|
 
+** Dictionary, lists etc. example
+```diff
+# dirwalk
+
+import os
+import fnmatch
+import string as s
+import codecs
+
+words = {}
+without = s.whitespace + s.punctuation +s.digits +  "'" + '"' + " " + "-"
+
+for root, dir, files in os.walk("/home/marta/IOS 655 Python a Bash/pokusy"):
+    for file in files:
+        if file.endswith(".py"):
+            for line in open(file,'r', encoding="ascii", errors="surrogateescape"):               
+                for word in line.lower().split():
+                    word = word.strip(without)
+                    if len(word) > 2:
+                        words[word] = words.get(word,0) + 1
+
+for word in sorted(words):
+    if words[word] > 1:
+        print("'{0}' occurs {1}times".format(word, words[word]))
+
+....
+orig': 2, 'mkpasswd': 3, 'ocitnete': 3, 'w.close': 2, 'x00b': 60, 'str(hex(k': 1, 'minemenubar(self': 1, 'bearing=azimut).longitude': 12, 'm\udcc3\udcadst\udcc4\udc9b': 9}
+->>> type(words)
+<class 'dict'>
+->>> words['mkpasswd']
+3
+->>> 
+# prices values
+# example.py
+# /home/marta/IOS 655 Python a Bash/cookbook/python-cookbook-master/src/1/calculating_with_dictionaries
+# Example of calculating with dictionaries
+
+prices = {
+   'ACME': 45.23,
+   'AAPL': 612.78,
+   'IBM': 205.55,
+   'HPQ': 37.20,
+   'FB': 10.75
+}
+
+# Find min and max price
+min_price = min(zip(prices.values(), prices.keys()))
+max_price = max(zip(prices.values(), prices.keys()))
+
+print('min price:', min_price)
+print('max price:', max_price)
+
+print('sorted prices:')
+prices_sorted = sorted(zip(prices.values(), prices.keys()))
+for price, name in prices_sorted:
+    print('    ', name, price)
+
+Output is
+
+min price: (10.75, 'FB')
+max price: (612.78, 'AAPL')
+sorted prices:
+     FB 10.75
+     HPQ 37.2
+     ACME 45.23
+     IBM 205.55
+     AAPL 612.78
+
+->>> price = dict(zip(prices.values(), prices.keys()))
+->>> price
+{10.75: 'FB', 205.55: 'IBM', 612.78: 'AAPL', 45.23: 'ACME', 37.2: 'HPQ'}
+->>> prices.values()
+dict_values([612.78, 45.23, 37.2, 10.75, 205.55])
+->>> prices.items()
+dict_items([('AAPL', 612.78), ('ACME', 45.23), ('HPQ', 37.2), ('FB', 10.75), ('IBM', 205.55)])
+->>> prices.keys()
+dict_keys(['AAPL', 'ACME', 'HPQ', 'FB', 'IBM'])
+->>> 
+
+# csv2html
+
+```
 
 *** Dictionary Comprehensions
 
