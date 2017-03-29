@@ -541,10 +541,27 @@ dict_keys(['AAPL', 'ACME', 'HPQ', 'FB', 'IBM'])
 ->>> 
 
 # csv2html
+# I made my own simple program
 
+*** Files
+Files are opened using the built-in open() function, which returns a “file object” (of type io.TextIOWrapper for text files). The open() function takes one mandatory argument—the filename, which may include a path—and up to six optional arguments, two of which we briefly cover here. The second argument is the mode—this is used to specify whether the file is to be treated as a text file or as a binary file, and whether the file is to be opened for reading, writing, appending, or a combination of these.
+
+For text files, Python uses an encoding that is platform-dependent. Where possible it is best to specify the encoding using open() ’s encoding argument, so the syntaxes we normally use for opening files are these:
+
+```diff
+->>>fin = open(filename, encoding="utf8")        # for reading text
+->>>fout = open(filename, "w", encoding="utf8")  # for writing text
 ```
+Once a file is opened for reading in text mode, we can read the whole file into a single string using the file object’s read() method, or into a list of strings using the file object’s readlines() method. A very common idiom for reading line by line is to treat the file object as an iterator:
+
+```diff
+->>>for line in open(filename, encoding="utf8"):
+-      process(line)
+```
+After opening the file must be also closed. The opening and close is good to use with Try - except handling.
 
 *** Dictionary Comprehensions
+
 
 *** Default Dictionaries
 
