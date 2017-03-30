@@ -541,7 +541,35 @@ dict_keys(['AAPL', 'ACME', 'HPQ', 'FB', 'IBM'])
 ->>> 
 
 # csv2html
-# I made my own simple program
+# I made my own simple program csv2html_marta.py
+
+# Marta csv2html simple
+
+import sys
+import csv
+
+try:
+    
+    f_out = open("/home/marta/martacsv.html","w")
+
+    f_out.write('<table border="1" style="table-layout: fixed">')
+    f_out.write('<tr bgcolor="#00FF00">')
+    f_out.write('<th width="15%">Name</th><th width="15%">Occupation</th>')
+    f_out.write('<th width="15%">Phone</th><th width="15%">Opinion</th></tr>')
+    
+    for line in open("/home/marta/martacsv.csv",'r', encoding="ascii", errors="surrogateescape"): 
+        f_out.write('<tr>')
+        s = line.split(",")
+        
+        for i in s:
+            f_out.write('<td>{} </td>'.format(i))
+        f_out.write('</tr>')
+    f_out.write('</table>')
+    
+    f_out.close()                    
+    
+except OSError as err:
+    print("OS error: {0}".format(err))
 
 *** Files
 Files are opened using the built-in open() function, which returns a “file object” (of type io.TextIOWrapper for text files). The open() function takes one mandatory argument—the filename, which may include a path—and up to six optional arguments, two of which we briefly cover here. The second argument is the mode—this is used to specify whether the file is to be treated as a text file or as a binary file, and whether the file is to be opened for reading, writing, appending, or a combination of these.
