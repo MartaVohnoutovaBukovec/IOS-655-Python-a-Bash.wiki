@@ -98,17 +98,17 @@ Remove duplicities (x and y value same)
 |4.|Kroll|Laura-Nadine|a|x|a|a|a|a|||||||||||||||
 |5.|KUBAT|Amina|?|x|?|?|?||||||||||||||||
 |6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok||||||||||||||
-|7.|LIPOVIĆ|Alen|?|x|?|?|?||||||||||||||||
+|7.|LIPOVIĆ|Alen|?|x|?|?|?|?|?||||||||||||||
 |8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok||||||||||||||
 |9.|MOSER|Stefan|ok|x|ok|ok|ok|ok|ok||||||||||||||
 |10.|NADRASA|Mira|a|x|ok|a|ok|ok|a||||||||||||||
-|11.|PERNÍK|Daniel|?|x|?|?|?||||||||||||||||
-|12.|PROCHÁZKA|Vít|?|x|?|?|?||||||||||||||||
+|11.|PERNÍK|Daniel|?|x|?|?|?|?|?||||||||||||||
+|12.|PROCHÁZKA|Vít|?|x|?|?|?|?|?||||||||||||||
 |13.|PROMBERGER|Markus|ok|x|ok|ok|ok|a|||||||||||||||
-|14.|SAINI| Amandeep |?|x|ok|a|ok||||||||||||||||
-|15.|VENCÁLEK|Lukáš|?|x|?|?|?||||||||||||||||
-|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|a|||||||||||||||
-|17.|NOVÁKOVÁ|Eva|?|x|?|?|?||||||||||||||||
-|18.|PISTONE|Dario|ok|x|ok|a|a|ok|||||||||||||||
+|14.|SAINI| Amandeep |?|x|ok|a|ok|a|a||||||||||||||
+|15.|VENCÁLEK|Lukáš|?|x|?|?|?|?|?||||||||||||||
+|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|ok|a||||||||||||||
+|17.|NOVÁKOVÁ|Eva|?|x|?|?|?|?|?||||||||||||||
+|18.|PISTONE|Dario|ok|x|ok|a|a|ok|ok||||||||||||||
 
 
