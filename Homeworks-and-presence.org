@@ -109,6 +109,6 @@ Remove duplicities (x and y value same)
 |15.|VENCÁLEK|Lukáš|?|x|?|?|?||||||||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|a|||||||||||||||
 |17.|NOVÁKOVÁ|Eva|?|x|?|?|?||||||||||||||||
-|18.|PISTONE|Dario|ok|x|ok|a|ok|ok|||||||||||||||
+|18.|PISTONE|Dario|ok|x|ok|a|a|ok|||||||||||||||
 
 
