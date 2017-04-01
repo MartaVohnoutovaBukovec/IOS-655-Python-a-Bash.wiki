@@ -94,7 +94,7 @@ Remove duplicities (x and y value same)
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
 |1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|ok|ok|ok||||||||||||||
 |2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|ok|ok|ok||||||||||||||
-|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok||||||||||||||||
+|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok|ok|a||||||||||||||
 |4.|Kroll|Laura-Nadine|a|x|a|a|a|a|||||||||||||||
 |5.|KUBAT|Amina|?|x|?|?|?||||||||||||||||
 |6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok||||||||||||||
