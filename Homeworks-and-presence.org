@@ -74,12 +74,12 @@ d3= [("x",3, "y",3),("x",2, "y",-1),("x",2, "y",3),("x",-1, "y",0),("x",2, "y",2
 |5.|KUBAT|Amina|?|?|?|?|?||||||||||||||||
 |6.|KURBANOVA|Tetiana|?|?|?|?|?||||||||||||||||
 |7.|LIPOVIĆ|Alen|?|?|?|?|?||||||||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok|ok|ok||||||||||||||
-|9.|MOSER|Stefan|ok|ok|ok|ok|ok|ok|ok||||||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok|ok|ok|ok|||||||||||||
+|9.|MOSER|Stefan|ok|ok|ok|ok|ok|ok|ok|ok|||||||||||||
 |10.|NADRASA|Mira|?|?|?|?|?||||||||||||||||
 |11.|PERNÍK|Daniel|?|?|?|?|?||||||||||||||||
 |12.|PROCHÁZKA|Vít|?|?|?|?|?||||||||||||||||
-|13.|PROMBERGER|Markus|ok|ok|ok|ok|ok|ok|ok||||||||||||||
+|13.|PROMBERGER|Markus|ok|ok|ok|ok|ok|ok|ok|ok|||||||||||||
 |14.|SAINI|Amandeep|ok|?|ok|?|?||||||||||||||||
 |15.|VENCÁLEK|Lukáš|?|?|?|?|?||||||||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|ok|ok|?|?||||||||||||||||
