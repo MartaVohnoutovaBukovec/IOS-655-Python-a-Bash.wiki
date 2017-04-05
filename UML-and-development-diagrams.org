@@ -67,6 +67,18 @@ There are two special types of dependencies defined between packages: package im
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20activity-example-document-management.png]]
 Graphically represented business or operational workflows to show the activity of any part or component in the system. Activity diagrams are used as an alternative to State Machine diagrams.
 
+** Flowchart
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/flowchart.png]]
+Flowchart is an UML Activity Diagram for program development. So here in more details.
+
+**** Common Shapes of flowchart
+The following are some of the commonly used shapes used in flowcharts[citation needed]. Generally, flowcharts flow from top to bottom and left to right.
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/flowchart_components.png]]
+
+
+
+
+
 **** Communication Diagram
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20Communication%20Diagram.jpg]]
 
