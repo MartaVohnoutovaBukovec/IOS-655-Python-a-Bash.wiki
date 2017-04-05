@@ -5,18 +5,19 @@
 
 There is a lot of theory in Internet. I recommend [[https://www.lucidchart.com/pages/what-is-UML-unified-modeling-language][Lucidchart pages]] because we use their [[https://www.lucidchart.com/pages/what-is-UML-unified-modeling-language][online sw e.g. this one]].
 
-*UML is Unified Modeling Language at present v.2.0.*
+*UML is Unified Modeling Language at present v.2.5.*
 
 The Unified Modeling Language (UML) was created to forge a common, semantically and syntactically rich visual modeling language for the architecture, design, and implementation of complex software systems both structurally and behaviorally. UML has applications beyond software development, such as process flow in manufacturing.
 
 ** UML diagram types
-[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/uml-25-diagrams.png]]
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML-Diagram-types1.png]]
+
 
 UML uses elements and associates them in different ways to form diagrams that represent static, or structural aspects of a system, and behavioral diagrams, which capture the dynamic aspects of a systems.
 Very well the UML diagram types are described [[http://creately.com/blog/diagrams/uml-diagram-types-examples/#ProfileDiagram][here.]]
 
 *** Relations between UML diagram types
-[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Uml_diagram2.png]]
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/uml-25-diagrams.png]]
 *** Structural UML diagrams
 
 **** Class Diagram
