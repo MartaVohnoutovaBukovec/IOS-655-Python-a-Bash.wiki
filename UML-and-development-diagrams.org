@@ -45,7 +45,7 @@ Composite structure diagrams are used to show the internal structure of a class.
 Illustrates system hardware and its software. Useful when a software solution is deployed across multiple machines with unique configurations.
 
 **** Object Diagram
-[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20Object%20Diagram.png]]
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20object-diagram.png]]
 
 Shows the relationship between objects using real world examples and illustrate how a system will look at any given time. Because data is available within objects, they can be used to clarify relationships between objects.
 
