@@ -18,7 +18,8 @@ The most commonly used UML diagram, and the principal foundation of any object-o
 
 **** Component Diagram
 Displays the structural relationship of software system elements, most often employed when working with complex systems with multiple components. Components communicate using interfaces.
-Composite Structure Diagram Composite structure diagrams are used to show the internal structure of a class.
+
+**** Composite Structure Diagram Composite structure diagrams are used to show the internal structure of a class.
 
 **** Deployment Diagram
 Illustrates system hardware and its software. Useful when a software solution is deployed across multiple machines with unique configurations.
