@@ -10,6 +10,7 @@ The Unified Modeling Language (UML) was created to forge a common, semantically 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML-Diagram-types1.png]]
 
 UML uses elements and associates them in different ways to form diagrams that represent static, or structural aspects of a system, and behavioral diagrams, which capture the dynamic aspects of a systems.
+Very well the UML diagram types are described [[http://creately.com/blog/diagrams/uml-diagram-types-examples/#ProfileDiagram][here.]]
 
 *** Structural UML diagrams
 
@@ -27,6 +28,9 @@ Illustrates system hardware and its software. Useful when a software solution is
 
 **** Object Diagram
 Shows the relationship between objects using real world examples and illustrate how a system will look at any given time. Because data is available within objects, they can be used to clarify relationships between objects.
+
+**** Profile diagram
+Profile diagram is a new diagram type introduced in UML 2. This is a diagram type that is very rarely used in any specification. 
 
 **** Package Diagram
 There are two special types of dependencies defined between packages: package import and package merge. Packages can represent the different levels of a system to reveal the architecture. Package dependencies can be marked to show the communication mechanism between levels.
