@@ -75,7 +75,8 @@ Flowchart is an UML Activity Diagram for program development. So here in more de
 The following are some of the commonly used shapes used in flowcharts[citation needed]. Generally, flowcharts flow from top to bottom and left to right.
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/flowchart_components.png]]
 
-
+Flowchart component description
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/commit/d7aeec909955297d46ef42c2405ad8452d83387b]]
 
 
 
