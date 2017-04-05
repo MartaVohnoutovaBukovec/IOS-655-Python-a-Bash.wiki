@@ -12,6 +12,9 @@ The Unified Modeling Language (UML) was created to forge a common, semantically 
 UML uses elements and associates them in different ways to form diagrams that represent static, or structural aspects of a system, and behavioral diagrams, which capture the dynamic aspects of a systems.
 Very well the UML diagram types are described [[http://creately.com/blog/diagrams/uml-diagram-types-examples/#ProfileDiagram][here.]]
 
+*** Relations between UML diagram types
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/commit/289c1a7a125a8d2091782691b41767c9cc28e3d0]]
+
 *** Structural UML diagrams
 
 **** Class Diagram
