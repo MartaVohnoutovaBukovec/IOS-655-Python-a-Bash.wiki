@@ -10,7 +10,7 @@ There is a lot of theory in Internet. I recommend [[https://www.lucidchart.com/p
 The Unified Modeling Language (UML) was created to forge a common, semantically and syntactically rich visual modeling language for the architecture, design, and implementation of complex software systems both structurally and behaviorally. UML has applications beyond software development, such as process flow in manufacturing.
 
 ** UML diagram types
-[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML-Diagram-types1.png]]
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/uml-25-diagrams.png]]
 
 UML uses elements and associates them in different ways to form diagrams that represent static, or structural aspects of a system, and behavioral diagrams, which capture the dynamic aspects of a systems.
 Very well the UML diagram types are described [[http://creately.com/blog/diagrams/uml-diagram-types-examples/#ProfileDiagram][here.]]
@@ -56,18 +56,23 @@ Shows the relationship between objects using real world examples and illustrate 
 Profile diagram is a new diagram type introduced in UML 2. This is a diagram type that is very rarely used in any specification. 
 
 **** Package Diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML-Package_full.png]]
 
 There are two special types of dependencies defined between packages: package import and package merge. Packages can represent the different levels of a system to reveal the architecture. Package dependencies can be marked to show the communication mechanism between levels.
 
 *** Behavioral UML diagrams
 
 **** Activity Diagrams
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20activity-example-document-management.png]]
 Graphically represented business or operational workflows to show the activity of any part or component in the system. Activity diagrams are used as an alternative to State Machine diagrams.
 
 **** Communication Diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20Communication%20Diagram.jpg]]
+
 Similar to sequence diagrams, but the focus is on messages passed between objects. The same information can be represented using a sequence diagram and different objects.
 
 **** Interaction Overview Diagram
+
 There are seven types of interaction diagrams, and this diagram shows the sequence in which they act.
 
 **** Sequence Diagram
@@ -80,4 +85,5 @@ Similar to activity diagrams, they describe the behavior of objects that behave 
 Like Sequence Diagrams, the behavior of objects in a given time frame are represented. If there is a single object, the diagram is simple. With more than one object, interactions of objects are shown during that particular time frame.
 
 **** Use Case Diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20Use-Case-Diagram.png]]
 Represents a particular functionality of a system, created to illustrate how functionalities relate and their internal/external controllers (actors).
