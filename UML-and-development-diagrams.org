@@ -15,21 +15,35 @@ Very well the UML diagram types are described [[http://creately.com/blog/diagram
 *** Structural UML diagrams
 
 **** Class Diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML-Class-Diagram-Example.png]]
+
 The most commonly used UML diagram, and the principal foundation of any object-oriented solution. Classes within a system, attributes and operations and the relationship between each class. Classes are grouped together to create class diagrams when diagramming large systems.
 
 **** Component Diagram
+https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Component-Diagram-Example-UML.png
+
 Displays the structural relationship of software system elements, most often employed when working with complex systems with multiple components. Components communicate using interfaces.
 
 **** Composite Structure Diagram 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20composite-internal-structure-diagram-elements.png]]
+
 Composite structure diagrams are used to show the internal structure of a class.
 
 **** Deployment Diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20deployment%20diagram.png]]
+
 Illustrates system hardware and its software. Useful when a software solution is deployed across multiple machines with unique configurations.
 
 **** Object Diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20Object%20Diagram.png]]
+
 Shows the relationship between objects using real world examples and illustrate how a system will look at any given time. Because data is available within objects, they can be used to clarify relationships between objects.
 
 **** Profile diagram
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20Profile.%20and%20Class%20diagrams.png]]
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML%20profile-diagram-overview.png]]
+
 Profile diagram is a new diagram type introduced in UML 2. This is a diagram type that is very rarely used in any specification. 
 
 **** Package Diagram
