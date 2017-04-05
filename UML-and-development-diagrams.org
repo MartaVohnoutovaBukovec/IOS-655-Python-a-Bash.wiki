@@ -13,10 +13,10 @@ UML uses elements and associates them in different ways to form diagrams that re
 
 *** Structural UML diagrams
 
-*Class Diagram* 
+**** Class Diagram
 The most commonly used UML diagram, and the principal foundation of any object-oriented solution. Classes within a system, attributes and operations and the relationship between each class. Classes are grouped together to create class diagrams when diagramming large systems.
 
-*Component Diagram *
+**** Component Diagram
 Displays the structural relationship of software system elements, most often employed when working with complex systems with multiple components. Components communicate using interfaces.
 Composite Structure Diagram Composite structure diagrams are used to show the internal structure of a class.
 
@@ -28,7 +28,8 @@ Shows the relationship between objects using real world examples and illustrate 
 
 *Package Diagram *
 There are two special types of dependencies defined between packages: package import and package merge. Packages can represent the different levels of a system to reveal the architecture. Package dependencies can be marked to show the communication mechanism between levels.
-Behavioral UML diagrams
+
+*** Behavioral UML diagrams
 
 *Activity Diagrams *
 Graphically represented business or operational workflows to show the activity of any part or component in the system. Activity diagrams are used as an alternative to State Machine diagrams.
