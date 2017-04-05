@@ -20,6 +20,8 @@ Very well the UML diagram types are described [[http://creately.com/blog/diagram
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/UML-Class-Diagram-Example.png]]
 
 The most commonly used UML diagram, and the principal foundation of any object-oriented solution. Classes within a system, attributes and operations and the relationship between each class. Classes are grouped together to create class diagrams when diagramming large systems.
+UML Class relations
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Uml_classes_realtions.png]]
 
 **** Component Diagram
 https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Component-Diagram-Example-UML.png
