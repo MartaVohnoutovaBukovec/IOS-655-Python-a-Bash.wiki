@@ -84,7 +84,128 @@ or *”0101011001100001011011000110000101110010001000000100110101101111011100100
 Every letter has 8 digits and represents one letter in binary.
 ```
 *** Homework 4 - quite quite difficult vigenre_cipher.py
+*** Principle
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg]
+
+[Vigenere table]]
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg]]
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png]]
+
+*** Coding
+```diff
+->>> a="Příšerně žluťoučký kůň úpěl ďábelské ódy"
+->>> a.encode("utf8"),a.encode("utf16")
+(b'P\xc5\x99\xc3\xad\xc5\xa1ern\xc4\x9b \xc5\xbelu\xc5\xa5ou\xc4\x8dk\xc3\xbd k\xc5\xaf\xc5\x88 \xc3\xbap\xc4\x9bl \xc4\x8f\xc3\xa1belsk\xc3\xa9 \xc3\xb3dy', b'\xff\xfeP\x00Y\x01\xed\x00a\x01e\x00r\x00n\x00\x1b\x01 \x00~\x01l\x00u\x00e\x01o\x00u\x00\r\x01k\x00\xfd\x00 \x00k\x00o\x01H\x01 \x00\xfa\x00p\x00\x1b\x01l\x00 \x00\x0f\x01\xe1\x00b\x00e\x00l\x00s\x00k\x00\xe9\x00 \x00\xf3\x00d\x00y\x00')
+
+->>> b'P\xc5\x99\xc3\xad\xc5\xa1ern\xc4\x9b \xc5\xbelu\xc5\xa5ou\xc4\x8dk\xc3\xbd k\xc5\xaf\xc5\x88 \xc3\xbap\xc4\x9bl \xc4\x8f\xc3\xa1belsk\xc3\xa9 \xc3\xb3dy'.decode("utf8")
+'Příšerně žluťoučký kůň úpěl ďábelské ódy'
+
+```
+
+
+** Program Vigenere cipher
+```diff
+# Module mCipher
+# Vigerere cipher function
+
+def vigenere(s,k,en):
+        
+    s,k=s.replace(" ","").upper(),k.replace(" ","").upper()     # remove all spaces and chenge to all capitals - for string and key
+    out_s = ""
+    
+    if len(s) > len(k):
+        k = (k * len(s))[0:len(s)]                              # add key to the length of string 
+    else:
+        k = k[:len(s)]
+
+    if en:       
+        for i in range(len(s)):
+            if ord(s[i]) in range(65,91):                       # outside alphabets let it be as it is
+                number_ord = ord(s[i]) + ord(k[i]) - 65
+                if number_ord > 90:                             # adjust alphabet boundary
+                    number_ord -= 26
+            else:
+                number_ord = ord(s[i])
+            
+            out_s = out_s + chr(number_ord)
+    else:
+        for i in range(len(s)):
+            if ord(s[i]) in range(65,91):                       # outside alphabets let it be as it is
+                number_ord = ord(s[i]) - ord(k[i]) + 65
+                if number_ord < 65:                             # adjust alphabet boundary
+                    number_ord += 26
+            else:
+                number_ord = ord(s[i])
+                
+            out_s = out_s + chr(number_ord)
+   
+    return  out_s
+
+#print(vigenere("kleinehaarschnittkoch","brinellrockwellvickers",1))
+#print(vigenere("LCMVRPSROTCYLYTOBMYGY","brinellrockwellvickers",0))
+
+#print(vigenere("zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz","brinellrockwellvickers",1))
+#print(vigenere("AQHMDKKQNBJVDKKUHBJDQRAQHMDKKQNB","brinellrockwellvickers",0))
+
+```
+
+
+*** Imports
+We have a programm **mCipher** with one definition **vigenere** and it is saved in **python library**. 
+We can import it as a module and have three ways.
+
+```diff
+->>> import mCipher
+->>> mCipher.vigenere("I have a cat her name is Tit","Titan",1)
+'BPTVRTKTTUXZGAZXQLTVM'
+
+->>> from mCipher import vigenere
+->>> vigenere("I have a cat her name is Tit","Titan",1)
+''BPTVRTKTTUXZGAZXQLTVM''
+
+->>> from mCipher import vigenere as v
+->>> v("BPTVRTKTTUXZGAZXQLTVM","Titan",0)
+'IHAVEACATHERNAMEISTIT'
+```
+
 *** Homework 5 - quite difficult base_to_base.py
+```diff
+any number base to 10-base
+->>> int("cangaroo",36)
+963555890856
+
+10-base to 2 (b) (bin), 8 (o) (oct) , 16 (x) (hex) base
+->>> format(12456897,"b")
+'101111100001001111000001'
+
+or
+
+->>> oct(12456897)
+'0o57411701'
+
+** Example program
+# any base to any base function example
+# Function definition is here
+
+def base_to_base(s_in,b_in,b_out):
+   return str_base(int(str(s_in),b_in),"0123456789abcdefghijklmnopqrstuvwxyz"[:b_out])
+   
+def str_base(number, base):
+   (d,m) = divmod(number, len(base))
+   if d > 0:
+      return str_base(d,base)+base[m] 
+   
+   return base[m]
+
+- >>> from base_to_base import *
+->>> base_to_base("martavohnoutova",36,19)
+'15ie5de50cag2f229bi'
+->>> base_to_base("2568",10,16)
+'a08'
+->>> 
+``` 
 *** Homework 6 - difficult trans_cipher_with_key.py
 
 With the help of brute force decrypt this message - who will send me the keyword - it is a bonus :-)
