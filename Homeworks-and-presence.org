@@ -254,14 +254,14 @@ def trans_cipher(string,keyword,en):
 
 
 ```
-*** Easy homework 7 csv2html.py
+*** Homework 7 - easy - csv2html.py
 Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
 
-*** Easy Homework 8 Remove duplicities (x and y in both x and y)
+*** Homework 8 - easy - Remove duplicities (x and y in both x and y)
 
 d3= [("x",3, "y",3),("x",2, "y",-1),("x",2, "y",3),("x",-1, "y",0),("x",2, "y",2),("x",3, "y",-1),("x",1, "y",2),("x",0, "y",2),("x",1, "y",0),("x",0, "y",-1),("x",0, "y",1),("x",-1, "y",0),("x",1, "y",-1),("x",-1, "y",1),("x",2, "y",0),("x",1, "y",2),("x",-1, "y",0),("x",1, "y",2),("x",-1, "y",3),("x",-1, "y",2),("x",0, "y",0),("x",1, "y",3),("x",2, "y",0),("x",0, "y",2),("x",-1, "y",-1),("x",0, "y",2),("x",2, "y",3),("x",2, "y",-1),("x",2, "y",0),("x",3, "y",3),("x",-1, "y",0),("x",2, "y",-1),("x",0, "y",-1),("x",2, "y",2),("x",-1, "y",0),("x",2, "y",-1),("x",0, "y",1),("x",0, "y",3),("x",3, "y",1),("x",0, "y",2),("x",2, "y",0),("x",0, "y",2),("x",1, "y",2),("x",0, "y",3),("x",1, "y",0),("x",-1, "y",0),("x",-1, "y",3),("x",1, "y",-1),("x",0, "y",2),("x",2, "y",3),("x",-1, "y",1),("x",1, "y",0),("x",2, "y",3),("x",2, "y",2),("x",1, "y",2),("x",0, "y",-1),("x",-1, "y",1),("x",1, "y",0),("x",0, "y",2),("x",3, "y",3),("x",2, "y",-1),("x",1, "y",3),("x",2, "y",3),("x",1, "y",2),("x",3, "y",0),("x",0, "y",2),("x",3, "y",0),("x",0, "y",-1),("x",3, "y",3),("x",1, "y",3),("x",-1, "y",-1),("x",1, "y",1),("x",0, "y",3),("x",3, "y",-1),("x",1, "y",2),("x",1, "y",0),("x",-1, "y",0),("x",2, "y",3),("x",1, "y",-1),("x",0, "y",0),("x",0, "y",1),("x",1, "y",1),("x",-1, "y",1),("x",-1, "y",0),("x",2, "y",-1),("x",1, "y",-1),("x",3, "y",-1),("x",2, "y",1),("x",0, "y",1),("x",1, "y",1),("x",3, "y",1),("x",2, "y",3),("x",1, "y",3),("x",1, "y",3),("x",1, "y",-1),("x",2, "y",1),("x",0, "y",1),("x",3, "y",0),("x",1, "y",-1),("x",3, "y",-1)]
 
-9. Quite easy
+*** Homework 9 - quite easy - understand an unlnown program
 Here is a program - look at it, or even edit and try and send me the description what the Python program is doing
 ```diff
 # image Klara jpeg watermark
