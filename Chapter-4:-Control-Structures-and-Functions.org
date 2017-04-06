@@ -18,9 +18,9 @@ else:
 else in one row (also in []list or {} set or dictionary
 
 expression1 if boolean_expression else expression2
-
+```
 another example
-
+```diff
 offset = 20
 if not sys.platform.startswith("win"):
       offset = 10
@@ -31,15 +31,49 @@ if not sys.platform.startswith("win"):
 False
 ->>> sys.platform
 'linux'
-
+```
 Condition within expression
-
+```diff
 ->>> offset = 20 if sys.platform.startswith("win") else 10
 ->>> width = 100 + (10 if margin else 0)
-
+```
 Condition in print expression
-
+```diff
 ->>> print("{0} file{1}".format((count if count != 0 else "no"),
 -("s" if count != 1 else "")))
 ```
+** Looping
+*** while Loops
+```diff
+while boolean_expression:
+    while_suite
+else:
+    else_suite
+```
+**** Example
+```diff
+->>> a
+'GHUTVRDBHU'
+->>> a.index("VR")
+4
+->>> a.index("QQ")
+Traceback (most recent call last):
+  File "<pyshell#13>", line 1, in <module>
+    a.index("QQ")
+ValueError: substring not found
+->>> a.find("QQ")
+-1
+->>> 
+```
+*** for Loops
+```diff
+for expression in iterable:
+    for_suite
+else:
+    else_suite
+```
+** Exception Handling
+Python indicates errors and exceptional conditions by raising exceptions, although some third-party Python libraries use more old-fashioned techniques, such as “error” return values.
+
+*** Catching and Raising Exceptions
 
