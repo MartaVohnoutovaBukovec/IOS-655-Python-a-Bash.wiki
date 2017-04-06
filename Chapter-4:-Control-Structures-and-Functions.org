@@ -1,3 +1,45 @@
 * Chapter 4: Control Structures and Functions
 ** Control Structures
 
+Python provides conditional branching with if statements and looping with while and for ... in statements. Python also has a conditional expression—this is a kind of if statement that is Python’s answer to the ternary operator (?:)
+used in C-style languages.
+
+```diff
+if boolean_expression1:
+    suite1
+elif boolean_expression2:
+    suite2
+...
+elif boolean_expressionN:
+    suiteN
+else:
+    else_suite
+
+else in one row (also in []list or {} set or dictionary
+
+expression1 if boolean_expression else expression2
+
+another example
+
+offset = 20
+if not sys.platform.startswith("win"):
+      offset = 10
+
+->>> import os
+->>> import sys
+->>> sys.platform.startswith("win")
+False
+->>> sys.platform
+'linux'
+
+Condition within expression
+
+->>> offset = 20 if sys.platform.startswith("win") else 10
+->>> width = 100 + (10 if margin else 0)
+
+Condition in print expression
+
+->>> print("{0} file{1}".format((count if count != 0 else "no"),
+-("s" if count != 1 else "")))
+```
+
