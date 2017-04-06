@@ -315,6 +315,27 @@ if __name__ == '__main__':
                 
 
 ```
+*** Homework 10 - difficult - draw a flowchart for brute force substitution cipher
+The substitution cipher - only capital letters - are substituted acc.to random mix o alphabets. I.e. every letter is substituted in the same way - e.g.
+
+|A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z|
+|J|V|F|Z|R|B|Q|G|L|O|D|M|N|Y|U|E|X|T|W|I|C|K|A|S|P|H|
+
+You do not know the second row - the order. But you know - it is English, only words and spaces - spaces, commas etc. are not encrypted.
+
+**** Advice
+Make patterns e.g. JJTUY
+'0.0.1.2.3': and in the attached dictionary find the words which corresponds with the pattern - here ['AARON', 'LLOYD', 'OOZED']
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/dictionary.txt][The dictionary txt file is here.]]
+
+The encrypted text is here
+```diff
+N EBH OVNDT HM RDBDTQA ZVMTJ BR B ZVTQGUT DM JA QBA CVMJ B ZMTD DM B ZMTJ N OMGQU UBVT DM RBA CMV NC MC DKTRT CBQQTH ZTDBQR MHT DM AMG RTTJ CBNV QMFT ONQQ OBCD ND DNQQ ND RTDDQTR MH AMGV KBNV BHU OKTH ONHU BHU ONHDTV KBVUTH BQQ DKT QMFTQTRR QBHU ND ONQQ OKNRZTV MC DKT LBVUTH AMG ONQQ GHUTVRDBHU
+
+```
+
+
 *** Homework - bonus1 voluntary  - Brute force - no key needed
 'FCAFLC ORA LWJC WV MLIUU RAEUCU URAELX VAZ ZRPAO UZAVCU. CVMLWUR FPAJCPN.'
 
