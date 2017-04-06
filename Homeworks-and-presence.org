@@ -334,7 +334,7 @@ The encrypted text is here
 N EBH OVNDT HM RDBDTQA ZVMTJ BR B ZVTQGUT DM JA QBA CVMJ B ZMTD DM B ZMTJ N OMGQU UBVT DM RBA CMV NC MC DKTRT CBQQTH ZTDBQR MHT DM AMG RTTJ CBNV QMFT ONQQ OBCD ND DNQQ ND RTDDQTR MH AMGV KBNV BHU OKTH ONHU BHU ONHDTV KBVUTH BQQ DKT QMFTQTRR QBHU ND ONQQ OKNRZTV MC DKT LBVUTH AMG ONQQ GHUTVRDBHU
 
 ```
-
+It means that e.g. "RDBDTQA" has pattern "0,1,2,1,3,4,5" Try to find out in the dictionary the words which corresponds with the pattern.
 
 *** Homework - bonus1 voluntary  - Brute force - no key needed
 'FCAFLC ORA LWJC WV MLIUU RAEUCU URAELX VAZ ZRPAO UZAVCU. CVMLWUR FPAJCPN.'
@@ -380,7 +380,7 @@ N EBH OVNDT HM RDBDTQA ZVMTJ BR B ZVTQGUT DM JA QBA CVMJ B ZMTD DM B ZMTJ N OMGQ
 |5.|KUBAT|Amina|?|x|?|?|?|?|?||||||||||||||
 |6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok||||||||||||||
 |7.|LIPOVIĆ|Alen|?|x|?|?|?|?|?||||||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok||||||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok|a|||||||||||||
 |9.|MOSER|Stefan|ok|x|ok|ok|ok|ok|ok||||||||||||||
 |10.|NADRASA|Mira|a|x|ok|a|ok|ok|a||||||||||||||
 |11.|PERNÍK|Daniel|?|x|?|?|?|?|?||||||||||||||
