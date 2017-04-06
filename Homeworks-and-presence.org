@@ -93,18 +93,6 @@ Every letter has 8 digits and represents one letter in binary.
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png]]
 
-**** Coding
-```diff
-->>> a="Příšerně žluťoučký kůň úpěl ďábelské ódy"
-->>> a.encode("utf8"),a.encode("utf16")
-(b'P\xc5\x99\xc3\xad\xc5\xa1ern\xc4\x9b \xc5\xbelu\xc5\xa5ou\xc4\x8dk\xc3\xbd k\xc5\xaf\xc5\x88 \xc3\xbap\xc4\x9bl \xc4\x8f\xc3\xa1belsk\xc3\xa9 \xc3\xb3dy', b'\xff\xfeP\x00Y\x01\xed\x00a\x01e\x00r\x00n\x00\x1b\x01 \x00~\x01l\x00u\x00e\x01o\x00u\x00\r\x01k\x00\xfd\x00 \x00k\x00o\x01H\x01 \x00\xfa\x00p\x00\x1b\x01l\x00 \x00\x0f\x01\xe1\x00b\x00e\x00l\x00s\x00k\x00\xe9\x00 \x00\xf3\x00d\x00y\x00')
-
-->>> b'P\xc5\x99\xc3\xad\xc5\xa1ern\xc4\x9b \xc5\xbelu\xc5\xa5ou\xc4\x8dk\xc3\xbd k\xc5\xaf\xc5\x88 \xc3\xbap\xc4\x9bl \xc4\x8f\xc3\xa1belsk\xc3\xa9 \xc3\xb3dy'.decode("utf8")
-'Příšerně žluťoučký kůň úpěl ďábelské ódy'
-
-```
-
-
 **** Program Vigenere cipher
 ```diff
 # Module mCipher
@@ -327,6 +315,11 @@ if __name__ == '__main__':
                 
 
 ```
+*** Homework - bonus1  - Brute force - no key needed
+'FCAFLC ORA LWJC WV MLIUU RAEUCU URAELX VAZ ZRPAO UZAVCU. CVMLWUR FPAJCPN.'
+
+*** Homework - bonus2  - Brute force - key is math.pi without dot - 
+'gYQ\x11RKSEF\x13\\K\x19VUDSJK\x14Q@SQ]VJ\x13]Y\x19AXW\x18W@Y\\E\x11EPW\\\x19\\Q\x15EXP\x18ZYU[\x1a\x19qZRU[@X\x17HCYBUDP'
 
 ** Homeworks - statistics
 
