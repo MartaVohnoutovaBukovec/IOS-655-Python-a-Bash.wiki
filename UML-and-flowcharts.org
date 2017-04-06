@@ -1,4 +1,4 @@
-# UML and development diagrams
+# UML and flowcharts
 
 ** Diagram types as a whole
 [[https://www.edrawsoft.com/examples.php][Diagram types as a whole]]
