@@ -1,11 +1,91 @@
 * Homeworks
-1. bigdigits.py 
-1. generate_grid.py
-1. string_of_bites.py
+*** Read it and send me it to my email `marta.vohnoutova@gmail.com` or `mvohnoutova@jcu.cz`
 
-1. vigenre_cipher.py
-1. base_to_base.py
-1. trans_cipher_with_key.py
+*** Homework 1 - quite easy bigdigits.py 
+```diff
+
+Task: From input or from random function print the big digits. Help is the shape of bigdigits.
+
+`Zero = ["  ***  ",`
+        `" *   * ",`
+        `"*     *",`
+        `"*     *",`
+        `"*     *",`
+        `" *   * ",`
+        `"  ***  "]`
+`One = [" * ", "** ", " * ", " * ", " * ", " * ", "***"]`
+`Two = [" *** ", "*   *", "*  * ", "  *  ", " *   ", "*    ", "*****"]`
+`Three = [" *** ", "*   *", "    *", "  ** ", "    *", "*   *", " *** "]`
+`Four = ["   *  ", "  **  ", " * *  ", "*  *  ", "******", "   *  ",`
+        `"   *  "]`
+`Five = ["*****", "*    ", "*    ", " *** ", "    *", "*   *", " *** "]`
+`Six = [" *** ", "*    ", "*    ", "**** ", "*   *", "*   *", " *** "]`
+`Seven = ["*****", "    *", "   * ", "  *  ", " *   ", "*    ", "*    "]`
+`Eight = [" *** ", "*   *", "*   *", " *** ", "*   *", "*   *", " *** "]`
+`Nine = [" ****", "*   *", "*   *", " ****", "    *", "    *", "    *"]`
+
+`Digits = [Zero, One, Two, Three, Four, Five, Six, Seven, Eight, Nine]`
+```
+
+*** Homework 2 - quite easy generate_grid.py
+```diff
+Example
+
+`import random`
+
+
+`def get_int(msg, minimum, default):`
+    `while True:`
+        `try:`
+            `line = input(msg)`
+            `if not line and default is not None:`
+                `return default`
+            `i = int(line)`
+            `if i < minimum:`
+                `print("must be >=", minimum)`
+            `else:`
+                `return i`
+        `except ValueError as err:`
+            `print(err)`
+
+
+`rows = get_int("rows: ", 1, None)`
+`columns = get_int("columns: ", 1, None)`
+`minimum = get_int("minimum (or Enter for 0): ", -1000000, 0)`
+
+`default = 1000`
+`if default < minimum:`
+    `default = 2 * minimum`
+`maximum = get_int("maximum (or Enter for " + str(default) + "): ",`
+                  `minimum, default)`
+
+`row = 0`
+`while row < rows:`
+    `line = ""`
+    `column = 0`
+    `while column < columns:`
+        `i = random.randint(minimum, maximum)`
+        `s = str(i)`
+        `while len(s) < 10:`
+            `s = " " + s`
+        `line += s`
+        `column += 1`
+    `print(line)`
+    `row += 1`
+Based on this generate grid - all random - also no. of rows and no. of collumns
+
+```
+*** Homework 3 - quite easy string_of_bites.py
+```diff
+Try this **[The string](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/string-input.txt)** *”0100100100100000011000010110110100100000011010000110111101101110011011110111001001100101011001000010000001110100011011110010000001110111011001010110110001100011011011110110110101100101001000000111100101101111011101010010000001100001011011000110110000100000011010010110111000100000011101000110100001100101001000000101000001111001011101000110100001101111011011100010000001100011011011110111010101110010011100110110010100111010”
+
+or *”010101100110000101101100011000010111001000100000010011010110111101110010011001110110100001110101011011000110100101110011001000000101011001100001011011000110000101110010001000000100010001101111011010000110000101100101011100100110100101110011”
+
+Every letter has 8 digits and represents one letter in binary.
+```
+*** Homework 4 - quite quite difficult vigenre_cipher.py
+*** Homework 5 - quite difficult base_to_base.py
+*** Homework 6 - difficult trans_cipher_with_key.py
 
 With the help of brute force decrypt this message - who will send me the keyword - it is a bonus :-)
 ```diff
@@ -53,11 +133,10 @@ def trans_cipher(string,keyword,en):
 
 
 ```
+*** Easy homework 7 csv2html.py
+Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
 
-1. 7 Look at csv2html.py in the Summerfiled`s book on a page 97 and try to understand it. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/csv2html.py][See csv2html.py]]
-
-Easy Homework 8
-Remove duplicities (x and y value same)
+*** Easy Homework 8 Remove duplicities (x and y in both x and y)
 
 d3= [("x",3, "y",3),("x",2, "y",-1),("x",2, "y",3),("x",-1, "y",0),("x",2, "y",2),("x",3, "y",-1),("x",1, "y",2),("x",0, "y",2),("x",1, "y",0),("x",0, "y",-1),("x",0, "y",1),("x",-1, "y",0),("x",1, "y",-1),("x",-1, "y",1),("x",2, "y",0),("x",1, "y",2),("x",-1, "y",0),("x",1, "y",2),("x",-1, "y",3),("x",-1, "y",2),("x",0, "y",0),("x",1, "y",3),("x",2, "y",0),("x",0, "y",2),("x",-1, "y",-1),("x",0, "y",2),("x",2, "y",3),("x",2, "y",-1),("x",2, "y",0),("x",3, "y",3),("x",-1, "y",0),("x",2, "y",-1),("x",0, "y",-1),("x",2, "y",2),("x",-1, "y",0),("x",2, "y",-1),("x",0, "y",1),("x",0, "y",3),("x",3, "y",1),("x",0, "y",2),("x",2, "y",0),("x",0, "y",2),("x",1, "y",2),("x",0, "y",3),("x",1, "y",0),("x",-1, "y",0),("x",-1, "y",3),("x",1, "y",-1),("x",0, "y",2),("x",2, "y",3),("x",-1, "y",1),("x",1, "y",0),("x",2, "y",3),("x",2, "y",2),("x",1, "y",2),("x",0, "y",-1),("x",-1, "y",1),("x",1, "y",0),("x",0, "y",2),("x",3, "y",3),("x",2, "y",-1),("x",1, "y",3),("x",2, "y",3),("x",1, "y",2),("x",3, "y",0),("x",0, "y",2),("x",3, "y",0),("x",0, "y",-1),("x",3, "y",3),("x",1, "y",3),("x",-1, "y",-1),("x",1, "y",1),("x",0, "y",3),("x",3, "y",-1),("x",1, "y",2),("x",1, "y",0),("x",-1, "y",0),("x",2, "y",3),("x",1, "y",-1),("x",0, "y",0),("x",0, "y",1),("x",1, "y",1),("x",-1, "y",1),("x",-1, "y",0),("x",2, "y",-1),("x",1, "y",-1),("x",3, "y",-1),("x",2, "y",1),("x",0, "y",1),("x",1, "y",1),("x",3, "y",1),("x",2, "y",3),("x",1, "y",3),("x",1, "y",3),("x",1, "y",-1),("x",2, "y",1),("x",0, "y",1),("x",3, "y",0),("x",1, "y",-1),("x",3, "y",-1)]
 
