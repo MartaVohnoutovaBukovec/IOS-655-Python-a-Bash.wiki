@@ -84,7 +84,7 @@ or *”0101011001100001011011000110000101110010001000000100110101101111011100100
 Every letter has 8 digits and represents one letter in binary.
 ```
 *** Homework 4 - quite quite difficult vigenre_cipher.py
-*** Principle
+**** Principle
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg]
 
 [Vigenere table]]
@@ -93,7 +93,7 @@ Every letter has 8 digits and represents one letter in binary.
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png]]
 
-*** Coding
+**** Coding
 ```diff
 ->>> a="Příšerně žluťoučký kůň úpěl ďábelské ódy"
 ->>> a.encode("utf8"),a.encode("utf16")
@@ -105,7 +105,7 @@ Every letter has 8 digits and represents one letter in binary.
 ```
 
 
-** Program Vigenere cipher
+**** Program Vigenere cipher
 ```diff
 # Module mCipher
 # Vigerere cipher function
@@ -152,7 +152,7 @@ def vigenere(s,k,en):
 ```
 
 
-*** Imports
+**** Imports
 We have a programm **mCipher** with one definition **vigenere** and it is saved in **python library**. 
 We can import it as a module and have three ways.
 
