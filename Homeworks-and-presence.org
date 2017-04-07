@@ -373,23 +373,23 @@ It means that e.g. "RDBDTQA" has pattern "0,1,2,1,3,4,5" Try to find out in the 
 
 | number  | name | first name | 17.2. | 24.2. | 3.3. | 10.3 | 17.3. | 24.3. | 31.3. | 7.4. | 14.4. | 21.4. | 28.4. | 5.5. | 12.5. | 19.5. | 26.5 | |  |  |  |  |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
-|1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|ok|ok|ok||||||||||||||
-|2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|ok|ok|ok||||||||||||||
-|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok|ok|a||||||||||||||
-|4.|Kroll|Laura-Nadine|a|x|a|a|a|a|a||||||||||||||
-|5.|KUBAT|Amina|?|x|?|?|?|?|?||||||||||||||
-|6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok||||||||||||||
-|7.|LIPOVIĆ|Alen|?|x|?|?|?|?|?||||||||||||||
+|1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|ok|ok|ok|ok|||||||||||||
+|2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|ok|ok|ok|ok|||||||||||||
+|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok|ok|a|ok|||||||||||||
+|4.|Kroll|Laura-Nadine|a|x|a|a|a|a|a|a|||||||||||||
+|5.|KUBAT|Amina|?|x|?|?|?|?|?|?|||||||||||||
+|6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok|ok|||||||||||||
+|7.|LIPOVIĆ|Alen|?|x|?|?|?|?|?|?|||||||||||||
 |8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok|a|||||||||||||
-|9.|MOSER|Stefan|ok|x|ok|ok|ok|ok|ok||||||||||||||
-|10.|NADRASA|Mira|a|x|ok|a|ok|ok|a||||||||||||||
-|11.|PERNÍK|Daniel|?|x|?|?|?|?|?||||||||||||||
-|12.|PROCHÁZKA|Vít|?|x|?|?|?|?|?||||||||||||||
-|13.|PROMBERGER|Markus|ok|x|ok|ok|ok|ok|a||||||||||||||
-|14.|SAINI| Amandeep |?|x|ok|a|ok|a|a||||||||||||||
-|15.|VENCÁLEK|Lukáš|?|x|?|?|?|?|?||||||||||||||
-|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|ok|a||||||||||||||
-|17.|NOVÁKOVÁ|Eva|?|x|?|?|?|?|?||||||||||||||
-|18.|PISTONE|Dario|ok|x|ok|a|a|ok|ok||||||||||||||
+|9.|MOSER|Stefan|ok|x|ok|ok|ok|ok|ok|ok|||||||||||||
+|10.|NADRASA|Mira|a|x|ok|a|ok|ok|a|ok|||||||||||||
+|11.|PERNÍK|Daniel|?|x|?|?|?|?|?|?|||||||||||||
+|12.|PROCHÁZKA|Vít|?|x|?|?|?|?|?|?|||||||||||||
+|13.|PROMBERGER|Markus|ok|x|ok|ok|ok|ok|a|ok|||||||||||||
+|14.|SAINI| Amandeep |?|x|ok|a|ok|a|a|ok|||||||||||||
+|15.|VENCÁLEK|Lukáš|?|x|?|?|?|?|?|?|||||||||||||
+|16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|ok|a|ok|||||||||||||
+|17.|NOVÁKOVÁ|Eva|?|x|?|?|?|?|?|?|||||||||||||
+|18.|PISTONE|Dario|ok|x|ok|a|a|ok|ok|ok|||||||||||||
 
 
