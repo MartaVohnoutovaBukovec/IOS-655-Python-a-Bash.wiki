@@ -205,4 +205,7 @@ In Python 3, you can chain Exceptions, which preserve tracebacks:
 ```
 *** More error types together
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/exceptions.png]]
- 
+
+More see [[http://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python][here]] 
+Description of all exceptions see [[https://docs.python.org/3/library/exceptions.html#bltin-exceptions][here]]
+
