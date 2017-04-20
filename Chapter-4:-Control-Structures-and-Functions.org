@@ -106,7 +106,56 @@ If an exception occurs in the try block’s suite, each except clause is tried i
 For example, if a KeyError exception occurs in a dictionary lookup, the first except clause that has an Exception class will match since KeyError is an (indirect) subclass of Exception . If no group lists Exception (as is normally the case), but one did have a LookupError , the KeyError will match, because KeyError is a subclass of LookupError . And if no group lists Exception or LookupError , but one does list KeyError , then that group will match. 
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/ErrorHierarchy2.png]]
+```diff
+->>> 10 * (1/0)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ZeroDivisionError: division by zero
+->>> 4 + spam*3
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'spam' is not defined
+->>> '2' + 2
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: Can't convert 'int' object to str implicitly
 
+->>> try:
+-	10/0
+-except ZeroDivisionError:
+-	print("Zero division forbidden")
+
+	
+Zero division forbidden
+
+->>> try:
+-	10/0
+-except Exception:
+-	print("Zero division forbidden")
+
+	
+Zero division forbidden
+->>> 
+
+->>> try:
+-	10/0
+-except Exception as err:
+-	print(err.args)
+
+	
+-('division by zero',)
+
+In Python 3, you can chain Exceptions, which preserve tracebacks:
+
+->>> raise RuntimeError('specific message') from error
+
+->>> if 0 < distance <= RADIUS:
+    #Do something.
+->>> elif RADIUS < distance:
+    #Do something.
+->>> else:
++    raise AssertionError("Unexpected value of 'distance'!", distance)
+```
 *** Traceback
 ```diff
 ->>> import sys, traceback
@@ -154,4 +203,72 @@ For example, if a KeyError exception occurs in a dictionary lookup, the first ex
 +------------------------------------------------------------
 +>>> 
 
+More error types together
+-... except (RuntimeError, TypeError, NameError):
+-...     pass
 ```
+*** Exceptions in a nutshell
+BaseException
+ +-- SystemExit
+ +-- KeyboardInterrupt
+ +-- GeneratorExit
+ +-- Exception
+      +-- StopIteration
+      +-- StopAsyncIteration
+      +-- ArithmeticError
+      |    +-- FloatingPointError
+      |    +-- OverflowError
+      |    +-- ZeroDivisionError
+      +-- AssertionError
+      +-- AttributeError
+      +-- BufferError
+      +-- EOFError
+      +-- ImportError
+           +-- ModuleNotFoundError
+      +-- LookupError
+      |    +-- IndexError
+      |    +-- KeyError
+      +-- MemoryError
+      +-- NameError
+      |    +-- UnboundLocalError
+      +-- OSError
+      |    +-- BlockingIOError
+      |    +-- ChildProcessError
+      |    +-- ConnectionError
+      |    |    +-- BrokenPipeError
+      |    |    +-- ConnectionAbortedError
+      |    |    +-- ConnectionRefusedError
+      |    |    +-- ConnectionResetError
+      |    +-- FileExistsError
+      |    +-- FileNotFoundError
+      |    +-- InterruptedError
+      |    +-- IsADirectoryError
+      |    +-- NotADirectoryError
+      |    +-- PermissionError
+      |    +-- ProcessLookupError
+      |    +-- TimeoutError
+      +-- ReferenceError
+      +-- RuntimeError
+      |    +-- NotImplementedError
+      |    +-- RecursionError
+      +-- SyntaxError
+      |    +-- IndentationError
+      |         +-- TabError
+      +-- SystemError
+      +-- TypeError
+      +-- ValueError
+      |    +-- UnicodeError
+      |         +-- UnicodeDecodeError
+      |         +-- UnicodeEncodeError
+      |         +-- UnicodeTranslateError
+      +-- Warning
+           +-- DeprecationWarning
+           +-- PendingDeprecationWarning
+           +-- RuntimeWarning
+           +-- SyntaxWarning
+           +-- UserWarning
+           +-- FutureWarning
+           +-- ImportWarning
+           +-- UnicodeWarning
+           +-- BytesWarning
+           +-- ResourceWarning
