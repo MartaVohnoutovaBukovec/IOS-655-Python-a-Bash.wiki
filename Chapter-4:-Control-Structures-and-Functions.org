@@ -202,7 +202,7 @@ In Python 3, you can chain Exceptions, which preserve tracebacks:
 +TypeError: 'float' object is not callable
 +------------------------------------------------------------
 +>>> 
-
+```
 *** More error types together
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/exceptions.png]]
  
