@@ -74,6 +74,7 @@ else:
 ```
 ** Exception Handling
 Python indicates errors and exceptional conditions by raising exceptions, although some third-party Python libraries use more old-fashioned techniques, such as “error” return values.
+The built-in exception classes can be subclassed to define new exceptions; programmers are encouraged to derive new exceptions from the Exception class or one of its subclasses, and not from BaseException. More information on defining exceptions is available in the Python Tutorial under User-defined Exceptions.
 
 *** Catching and Raising Exceptions
 ```diff
@@ -88,6 +89,15 @@ else:
    else_suite
 finally:
    finally_suite
+
+->>> while True print('It is True')
+SyntaxError: invalid syntax
+->>> 
+Raising new exception
+
+->>>raise new_exc from original_exc
+e.g
+raise ValueError('A very specific bad thing happened')
 ```
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Error_hierarchy.png]]
 
@@ -96,3 +106,52 @@ If an exception occurs in the try block’s suite, each except clause is tried i
 For example, if a KeyError exception occurs in a dictionary lookup, the first except clause that has an Exception class will match since KeyError is an (indirect) subclass of Exception . If no group lists Exception (as is normally the case), but one did have a LookupError , the KeyError will match, because KeyError is a subclass of LookupError . And if no group lists Exception or LookupError , but one does list KeyError , then that group will match. 
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/ErrorHierarchy2.png]]
+
+*** Traceback
+```diff
+->>> import sys, traceback
+->>> def run_user_code(envdir):
+-    source = input(">>> ")
+-    try:
+-        exec(source, envdir)
+-    except:
+-        print("Exception in user code:")
+-        print("-"*60)
+-        traceback.print_exc(file=sys.stdout)
+-        print("-"*60)
+
+->>> envdir = {}
+->>> while True:
+-	    run_user_code(envdir)
+
+	    
++>>> def another_function():
+-Exception in user code:
++------------------------------------------------------------
++Traceback (most recent call last):
++  File "<pyshell#8>", line 4, in run_user_code
++  File "<string>", line 1
++    def another_function():
+                          ^
++SyntaxError: unexpected EOF while parsing
++------------------------------------------------------------
+->>> pi()
++Exception in user code:
++------------------------------------------------------------
++Traceback (most recent call last):
++  File "<pyshell#8>", line 4, in run_user_code
++  File "<string>", line 1, in <module>
++NameError: name 'pi' is not defined
++------------------------------------------------------------
++>>> import math
++>>> math.pi()
++Exception in user code:
++------------------------------------------------------------
++Traceback (most recent call last):
++  File "<pyshell#8>", line 4, in run_user_code
++  File "<string>", line 1, in <module>
++TypeError: 'float' object is not callable
++------------------------------------------------------------
++>>> 
+
+```
