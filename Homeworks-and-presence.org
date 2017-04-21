@@ -446,7 +446,9 @@ for filename in sys.argv[1:]:
 
 
 ```
-
+*** Homework 12 easy - find occurence of all words in text
+Find occurrence of all words in given text , sort them and print them to a file. Send me the file and the program.
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Optimalizace-tvorby-roli%CC%81-pomoci%CC%81-RBAC-modelu-v2.txt][The text file is here]]
 
 ** Homeworks - statistics
 
