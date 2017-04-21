@@ -157,7 +157,14 @@ In Python 3, you can chain Exceptions, which preserve tracebacks:
 +    raise AssertionError("Unexpected value of 'distance'!", distance)
 ```
 *** Traceback
+This method sets tb as the new traceback for the exception and returns the exception object. It is usually used in exception handling code like this:
 ```diff
+try:
+    ...
+except SomeException:
+    tb = sys.exc_info()[2]
+    raise OtherException(...).with_traceback(tb)
+
 ->>> import sys, traceback
 ->>> def run_user_code(envdir):
 -    source = input(">>> ")
@@ -202,10 +209,189 @@ In Python 3, you can chain Exceptions, which preserve tracebacks:
 +TypeError: 'float' object is not callable
 +------------------------------------------------------------
 +>>> 
+
+Choose right exception or more common
+
+->>> a=[1,2,3]
+->>> try:
+-	print(a[5])
+-except IndexError as err:
+-	print(err.args)
+
+	
+('list index out of range',)
+->>> try:
+-	print(a[5])
+-except Exception as err:
+-	print(err.args)
+
+	
+('list index out of range',)
+->>> try:
+-	print(a[5])
+-except ValueError as err:
+-	print(err.args)
+
+	
+Traceback (most recent call last):
+  File "<pyshell#65>", line 2, in <module>
+    print(a[5])
+IndexError: list index out of range
+->>> try:
+-	print(a[5])
+-except LookupError as err:
+-	print(err.args)
+
+	
+('list index out of range',)
+
+->>> try:
+-	print(a[5])
+-except LookupError as err:
+-	print("Be careful, the index is {}".format(err.args))
+
+	
+Be careful, the index is ('list index out of range',)
+
+```
+*** Nice exception-handling example
+```diff
+def read_data(filename):
+    lines = []
+    fh = None
+    try:
+       fh = open(filename, encoding="utf8")
+       for line in fh:
+           if line.strip():
+               lines.append(line)
+     except (IOError, OSError) as err:
+        print(err)
+        return []
+     finally:
+        if fh is not None:
+           fh.close()
+     return lines
+```
+***Raising exceptions
+Exceptions provide a useful means of changing the flow of control. We can take advantage of this either by using the built-in exceptions, or by creating our own, raising either kind when we want to. Examples
+
+1. raise exception(args)
+1. raise exception(args) from original_exception
+1. raise
+
+When the third syntax is used, that is, when no exception is specified, raise will reraise the currently active exception—and if there isn’t one it will raise a TypeError .
+
+*** Custom exceptions
+Custom exceptions are custom data types (classes).
+The syntax is
+```diff
+class exceptionName(baseException): pass
+
+class FoundException(Exception): pass
+try:
+   for row, record in enumerate(table):
+       for column, field in enumerate(record):
+            for index, item in enumerate(field):
+                if item == target:
+                    raise FoundException()
+except FoundException:
+   print("found at ({0}, {1}, {2})".format(row, column, index))
+else:
+   print("not found")
+
 ```
 *** More error types together
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/exceptions.png]]
 
 More see [[http://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python][here]] 
 Description of all exceptions see [[https://docs.python.org/3/library/exceptions.html#bltin-exceptions][here]]
+
+** Custom functions
+Four kinds of functions can be created in Python: 
+1. global functions - most common
+1. local functions - (also called nested functions) are functions that are defined inside other functions. These functions are visible only to the function where they are defined
+1. lambda functions -functions are expressions, so they can be created at their point of use; however, they are much more limited than normal functions.
+1. methods - are functions that are associated with a particular data type and can be used only in conjunction with the data type
+
+The general syntax for creating a (global or local) function is:
+```diff
+def functionName(parameters):
+   suite
+
+example
+
+def heron(a, b, c):
+   s = (a + b + c) / 2
+   return math.sqrt(s * (s - a) * (s - b) * (s - c))
+
+->>> import string
+->>> letters=string.ascii_letters
+->>> print(letters)
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+def letter_count(text, letters=string.ascii_letters):
+   letters = frozenset(letters)
+   count = 0
+   for char in text:
+       if char in letters:
+           count += 1
+   return count
+
+->>> a
+'vghsagdufg 67235hjsahsfa6dsa0-9023-5jksajkfbJ@$%^&&'
+->>> def shorten(a, length=25, indicator="..."):
+
+	text=a
+	if len(text) > length:
+		text = text[:length - len(indicator)] + indicator
+	return text
+
+the rest is defined by default
+
+->>> shorten(a)
+'vghsagdufg 67235hjsahs...'
+->>> def shorten(text, length=25, indicator="..."):
+
+	if len(text) > length:
+		text = text[:length - len(indicator)] + indicator
+	return text
+
+->>> shorten(a)
+'vghsagdufg 67235hjsahs...'
+
+all is defined, order is followed
+
+->>> shorten(a,12,"-")
+'vghsagdufg -'
+
+all is defined, order is different
+
+->>> shorten(length=12,text=a,indicator="-")
+'vghsagdufg -'
+
+->>> shorten(length=12,text=a,"-")
+-SyntaxError: positional argument follows keyword argument
+
+->>> shorten(indicator="-",length=12,text=a)
+'vghsagdufg -'
+
+->>> shorten(a,12,"-")
+'vghsagdufg -'
+->>> 
+
+```
+This is followed also normally in Python and we do not realized it.
+```diff
+-open(filename, encoding="utf8")
+
+but all parameters are
+open(file, mode='r', buffering=-1, encoding=None, errors=None, newline=None, closefd=True, opener=None)
+
+-open(filename, "r", None, "utf8", None, None, True)
+
+but we keep the by default, so if no encoding - by default utf8
+
+In text mode, if encoding is not specified the encoding used is platform dependent: --locale.getpreferredencoding(False) 
+is called to get the current locale encoding. (For reading and writing raw bytes use binary mode and leave encoding unspecified.) 
+
 
