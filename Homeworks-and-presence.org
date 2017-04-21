@@ -450,6 +450,15 @@ for filename in sys.argv[1:]:
 Find and count the occurrence of all words in given text , sort them and print them to a file. Send me the file and the program. Get rid the words of colons, quotas, semicolons etc.
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Optimalizace-tvorby-roli%CC%81-pomoci%CC%81-RBAC-modelu-v2.txt][The text file is here]]
 
+*** Homework 13 easy - make patterns
+From [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/dictionary.txt][The dictionary txt file is here.]] make patterns and sorted it into a text file in a shape:
+
+Pattern "list of candidates from dictionary separated by ',' "
+e.g.
+'0.0.1.2.3' ['AARON', 'LLOYD', 'OOZED']
+
+Send me a program and the file.
+
 ** Homeworks - statistics
 
 | number  | name | first name | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
