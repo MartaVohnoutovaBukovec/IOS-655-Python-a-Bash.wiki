@@ -497,12 +497,12 @@ Send me a program and the file.
 |5.|KUBAT|Amina|?|x|?|?|?|?|?|?|x|?|||||||||||
 |6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok|ok|x|a|||||||||||
 |7.|LIPOVIĆ|Alen|?|x|?|?|?|?|?|?|x|?|||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok|a|x|ok||ok|ok||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok|a|x|ok||ok|ok||ok|ok|||||
 |9.|MOSER|Stefan|ok|x|ok|ok|ok|ok|ok|ok|x|a|a|a|a|a|a|a|a|a|a|a|
 |10.|NADRASA|Mira|a|x|ok|a|ok|ok|a|ok|x|ok|||||||||||
 |11.|PERNÍK|Daniel|?|x|?|?|?|?|?|?|x|?|||||||||||
 |12.|PROCHÁZKA|Vít|?|x|?|?|?|?|?|?|x|?|||||||||||
-|13.|PROMBERGER|Markus|ok|x|ok|ok|ok|ok|a|ok|x|ok|||||||||||
+|13.|PROMBERGER|Markus|ok|x|ok|ok|ok|ok|a|ok|x|ok||||ok|ok||||||
 |14.|SAINI| Amandeep |?|x|ok|a|ok|a|a|ok|x|?|||||||||||
 |15.|VENCÁLEK|Lukáš|?|x|?|?|?|?|?|?|x|?|||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|ok|a|ok|x|ok|||||||||||
