@@ -1,0 +1,4 @@
+* * Chapter 6. Object-Oriented Programming
+
+** ** Object-oriented design
+**Object **is a collection of data and associated behavior. **Oriented **means directed towards.
