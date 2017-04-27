@@ -27,12 +27,28 @@ Associations can be different and can be (1 to 1 (1 - 1)), (1 to many (1 - *)), 
 
 *** Specify attributes and behaviors
 
+**** Attributes
+
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/objects%20property%20methods.jpg]]
 
 And more specific.
 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/attributes.jpg]]
+
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/classes%20and%20objects.jpg]]
 
+**** Behavior
 
+Behavior is action. It is defined by specific class of objects and accept parameters and returns values.
 
- 
+ [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/attributes%20and%20behavior.jpg]]
+
+*Each object is a member of a certain class.*
+
+*** Hiding details and creating public interface
+
+*Interface* is a collection of attributes and methods which the object can use for communication with other objects. For some other objects some attributes and methods are not interesting or must not be seen. Not to display some information is called *information hiding*.
+
+*Abstraction* we play with models not real things, so some level of abstration and simplification is used.
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hidden%20information1.jpg]]
