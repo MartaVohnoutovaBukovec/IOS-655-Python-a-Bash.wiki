@@ -1,4 +1,15 @@
-* * Chapter 6. Object-Oriented Programming
+* Chapter 6. Object-Oriented Programming
 
-** ** Object-oriented design
-**Object **is a collection of data and associated behavior. **Oriented **means directed towards.
+** Object-oriented design
+*Object* is a collection of data and associated behavior. 
+
+*Oriented* means directed towards.
+
+*Object Oriented Analysis (OOA)* defines reuirements and needs.
+
+*Object-oriented design (OOD)* is converting of requirements into specification. Name objects, define behaviors, define relations.
+
+*Object Oriented Programming (OOP)* is a process to convert analysis and design into programs.
+
+*Objects and classes*
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/objects%20and%20class.jpg]]
