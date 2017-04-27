@@ -27,5 +27,12 @@ Associations can be different and can be (1 to 1 (1 - 1)), (1 to many (1 - *)), 
 
 *** Specify attributes and behaviors
 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/objects%20property%20methods.jpg]]
+
+And more specific.
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/classes%20and%20objects.jpg]]
+
+
 
  
