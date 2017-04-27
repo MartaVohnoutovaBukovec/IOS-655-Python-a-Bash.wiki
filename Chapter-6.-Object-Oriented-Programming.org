@@ -12,4 +12,20 @@
 *Object Oriented Programming (OOP)* is a process to convert analysis and design into programs.
 
 *Objects and classes*
+
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/objects%20and%20class.jpg]]
+
+What is a difference between an object and a class? A class describes objects.
+
+Objects are associated.
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/associations%20of%20objects.jpg]]
+
+Associations can be different and can be (1 to 1 (1 - 1)), (1 to many (1 - *)), (many to many (* - *))
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/RBAC%20enhanced.jpg]]
+
+*** Specify attributes and behaviors
+
+
+ 
