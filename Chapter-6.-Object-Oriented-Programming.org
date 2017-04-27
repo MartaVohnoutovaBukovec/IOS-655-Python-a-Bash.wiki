@@ -52,3 +52,15 @@ Behavior is action. It is defined by specific class of objects and accept parame
 *Abstraction* we play with models not real things, so some level of abstration and simplification is used.
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hidden%20information1.jpg]]
+
+*** Composition and inheritance
+*Composition* - consists of..."man has a brain"
+
+*Aggregation* - can be ...."man has a hat"
+
+*Dependency* - man must breathe
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/composition%20and%20association.jpg]]
+
+*Inheritance* - what is in common
+[[http://images.devshed.com/da/stories/An%20Overview%20of%20Java/image2.jpg]]
