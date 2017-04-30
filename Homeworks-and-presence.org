@@ -517,7 +517,7 @@ The written exam part will be of similar length and difficulty. To pass you must
 
 | number  | name | first name | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. | 9. | 10. | 11. | 12. | 13. | 14. | 15. | Result|  |  |  |  |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
-|1.|ALJEIROUDI|Abd Alkareem|0|1|1|1|1|1|1|1|0|1|1|1|0|1|passed||||||
+|1.|ALJEIROUDI|Abd Alkareem|0|1|1|1|1|1|1|1|0|1|1|1|1|0|1|passed|||||
 |2.|DRECHSLEROVÁ|Anna|1|1|1|1|0|1|1|1|1|0|0|1|1|1|0|passed|||||
 |13.|PROMBERGER|Markus|1|1|1|1|1|0|0|1|0|1|1|1|1|0|0|passed|||||
 |16.|Rodriguez Ruano|Sonja|1|1|0|1|0|1|1|1|1|1|0|1|1|1|1|passed|||||
