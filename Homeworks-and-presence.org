@@ -518,6 +518,6 @@ Send me a program and the file.
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
 |1.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
 |2.|DRECHSLEROVÁ|Anna|||||||||||||||||||||
-|13.|PROMBERGER|Markus|||||||||||||||||||||
+|13.|PROMBERGER|Markus|1|1|1|1|1|0|0|1|0|1|1|1|1|0|0||||||
 |16.|Rodriguez Ruano|Sonja|||||||||||||||||||||
 
