@@ -510,3 +510,14 @@ Send me a program and the file.
 |18.|PISTONE|Dario|ok|x|ok|a|a|ok|ok|ok|x|ok|||||||||||
 
 
+* Training test UAI 655 summer 2017
+
+** Test A
+
+| number  | name | first name | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. | 9. | 10. | 11. | 12. | 13. | 14. | 15. | Result|  |  |  |  |
+| -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
+|1.|ALJEIROUDI|Abd Alkareem|||||||||||||||||||||
+|2.|DRECHSLEROVÁ|Anna|||||||||||||||||||||
+|13.|PROMBERGER|Markus|||||||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|||||||||||||||||||||
+
