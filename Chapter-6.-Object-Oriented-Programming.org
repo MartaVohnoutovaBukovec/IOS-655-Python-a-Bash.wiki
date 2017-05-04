@@ -151,9 +151,30 @@ One of best advantages of OOP. We can use both
 
 *Base class (super class)* to refer to a class that is inherited; a base class may be the immediate ancestor, or may be further up the inheritance tree.
 
-*Subclass (derived class)*, derived 
+*Subclass (derived class)* 
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/class_and_subclass.jpg]]
 
 If we have an object of class martaDict (a class that inherits dict ) and we call a method that is defined by both dict and martaDict , Python will correctly call the martaDict version—this is known as *dynamic method binding*, also called *polymorphism*. If we need to call the base class version of a method inside a reimplemented method we can do so by using the *built-in super() function*.
+
+*Duck typing*
+duck typing—“if it walks like a duck and quacks like a duck, it is a duck”. In other words, if we want to call certain methods on an object, it doesn’t matter what class the object is, only that it has the methods we want to call. But we can encounter also surprises we do not expect....
+
+*Polymorphism* (in the context of object-oriented programming) means a subclass can override a method of the base class. This means a method of a class can do different things in subclasses. For example: a class Animal can have a method talk() and the subclasses Dog and Cat of Animal can let the method talk() make different sounds.
+
+*Duck typing *means code will simply accept any object that has a particular method. Let's say we have the following code: *animal.quack()*. If the given object animal has the method we want to call then we're good (no additional type requirements needed). *It does not matter whether animal is actually a Duck or a different animal which also happens to quack.* That's why it is called duck typing: if it looks like a duck (e.g., it has a method called quack() then we can act as if that object is a duck).
+
+So are these related? They are simply separate features that a programming language may have. There are programming languages which have polymorphism but that do not have duck typing (such as Java). *There are also languages that have polymorphism and duck typing (such as Python)*.
+
+*Inheritance* 
+relationships, where a class’s objects are essentially the same as some other class’s objects, but with some variations,such as extra data attributes and extra methods. Another approach is to use 
+
+*Aggregation (also called composition)*
+this is where a class includes one or more instance variables that are of other classes. Aggregation is used to model has-a relationships. In Python, every class uses inheritance, because all custom classes have object as their ultimate base class, and most classes also use aggregation since most classes have instance variables of various types.
+
+*Two features that Python does not provide*. 
+
+1. *Overloading*, that is, having methods with the same name with different parameter lists in the same class. 
+1. *Access control* there are no bulletproof mechanisms for enforcing data privacy. However, if we create attributes (instance variables or methods) that begin with two leading underscores, Python will prevent unintentional accesses so that they can be considered to be private.
+
 
