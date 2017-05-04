@@ -393,6 +393,27 @@ class Circle(Point):
 ```
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/class_Circle.png]]
 
+```diff
+->>> from Circle1 import Circle
+->>> o=Circle(12,15,5)
+->>> o.distance_from_origin()
+15.811388300841898
+->>> o.edge_distance_from_origin()
+3.811388300841898
+->>> 
+->>> c=Point(5,16)
+->>> o=Circle(12,c)
+```
+Look at
+```diff
+class Circle(Point):
+   def __init__(self, radius, x=0, y=0):
+      super().__init__(x, y)
+      self.radius = radius
+
+but Point() instead super() also works
+       Point().__init__(x, y)
+```
 .........................
 * Examples
 
