@@ -426,6 +426,10 @@ class Circle(Point):
 but Point() instead super() also works
        Point().__init__(x, y)
 ```
+
+** Using Properties to Control Attribute Access
+
+
 .........................
 * Examples
 
