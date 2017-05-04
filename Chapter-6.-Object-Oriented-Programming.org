@@ -67,3 +67,28 @@ Behavior is action. It is defined by specific class of objects and accept parame
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/composition%20and%20association.jpg]]
 
+* Python and object-oriented programming
+
+Python is a multiparadigm language—it allows us to program in *procedural, object-oriented, and functional style, or in any mixture of styles*, since it does not force us to program in any one particular way.
+
+In this section we will look at some of the problems of a purely procedural approach by considering a situation where we need to represent circles, potentially lots of them. The minimum data required to represent a circle is its (x, y) position and its radius. One simple approach is to use a 3-tuple for each circle.
+```diff
+circle = (11, 60, 8)
+```
+We could mean (x, y, radius) or, just as easily, (radius, x, y).
+If we have two functions, distance_from_origin(x, y) and edge_distance_from_origin(x, y, radius) , we would need to use tuple unpacking to call them with a circle tuple:
+```diff
+distance = distance_from_origin(*circle[:2])
+distance = edge_distance_from_origin(*circle)
+```
+Both of these assume that the circle tuples are of the form (x, y, radius). We can solve the problem of knowing the element order and of using tuple unpacking by using a named tuple:
+```diff
+
+import collections
+Circle = collections.namedtuple("Circle", "x y radius")
+circle = Circle(13, 84, 9)
+distance = distance_from_origin(circle.x, circle.y)
+
+```
+
+
