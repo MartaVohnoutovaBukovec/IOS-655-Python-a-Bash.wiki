@@ -245,7 +245,86 @@ Point(15, 22)
 ->>> type(a)
 <class 'Point.Point'>
 ->>> 
+
 ```
+The Point class has two data attributes, *self.x* and *self.y*, and five methods (not counting inherited methods), four of which are special methods.
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/class_Point.png]]
+
+To create an object:
+
+1. raw or uninitialized object must be created
+1. object must be initialized, ready for use
+
+Unlike Java and C, in Python it is always in two steps.
+
+When an object is created (e.g., p = Point.Point()), first the special method *__new__()* is called to create the object,
+and then the special method *__init__()* is called to initialize it.
+In practice almost every Python class we create will require us to *reimplement only the* *__init__()* method.
+
+Python will automatically go through the object’s base classes, and their base classes, and so on, until it finds the method—and if the method is not found an *AttributeError* exception is raised.
+
+For example, if we execute *p = Point.Point()*, Python begins by looking for the method *Point.__new__()*. Since we have not reimplemented this method, Python looks for the method in Point’s base classes. In this case there is only one base class, object, and this has the required method, so Python calls *object.__new__()* and creates a raw uninitialized object. Then Python looks for the initializer, *__init__()*, and since we have reimplemented it, Python doesn’t need to look further and calls *Point.__init__()*. Finally, Python sets *p* to be an object reference to the newly created and initialized object of type Point.
+
+```diff
+def __init__(self, x=0, y=0):
+   self.x = x
+   self.y = y
+
+def distance_from_origin(self):
+   return math.hypot(self.x, self.y)
+
+->>> a.distance_from_origin()   # Idle will offer the method automatically
+26.627053911388693
+
+->>> a
+Point(15, 22)
+->>> b
+Point(12, 15)
+->>> a.__eq__(b)
+False
+->>> a.__eq__(point)
+False
+->>> c=(15,22)
+->>> a.__eq__(c)
+Traceback (most recent call last):
+  File "<pyshell#27>", line 1, in <module>
+    a.__eq__(c)
+  File "C:/JCU/IOS 655 Python a Bash/diveintopython3-master/examples\Point.py", line 30, in __eq__
+    return self.x == other.x and self.y == other.y
+AttributeError: 'tuple' object has no attribute 'x'
+->>> c=Point.Point(15,22)
+->>> a.__eq__(c)
+True
+->>> 
+
+->>> dir(c)
+['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'distance_from_origin', 'x', 'y']
+->>> dir(Point.Point())
+['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'distance_from_origin', 'x', 'y']
+->>> 
+
+->>> c.__ne__(a)
+False
+->>> c
+Point(15, 22)
+->>> a
+Point(15, 22)
+->>> 
+
+in case of change again
+
+->>> import Point
+->>> a=Point.Point(15,22)
+->>> a.__repr__()
+'The point has coordinates(15, 22)'
+
+We must give the module name if we used *import Point*. This import would not be necessary if we had done the
+import differently, for example, *from Point import Point* or we can use *as*   *from Point import Point as p*
+
+```
+** Inheritance and Polymorphism
+
 
 .........................
 * Examples
