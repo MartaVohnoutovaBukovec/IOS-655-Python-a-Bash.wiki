@@ -90,5 +90,36 @@ circle = Circle(13, 84, 9)
 distance = distance_from_origin(circle.x, circle.y)
 
 ```
+Unfortunately, problems remain. For example, there is nothing to stop an invalid circle from being created:
+```diff
+circle = Circle(33, 56, -5)
+```
+This inability to validate when creating an object is probably the worst aspect of taking a purely procedural approach. Using a dictionary might be an alternative, e.g.
+```diff
+circle = dict(x=36, y=77, radius=8) 
+```
+but again there is no way to ensure a valid radius and no way to prevent inappropriate methods from being called.
 
+** Object-Oriented Concepts and Terminology
+
+We have already encountered many classes, for example: *dict , int , and str*. We use the term *object* or  *instance*, to refer to an instance of a particular class. For example, *5 is an int object* and *"marta" is a str object*. 
+Most classes encapsulate both data and the methods that can be applied to that data. For example, the *str class* holds a string of Unicode characters as its data and supports methods such as *str.upper()*.
+
+*** Special methods
+Such features are provided by special methods—these are like normal methods except that their names always begin and end with two underscores, and are predefined. For example, if we want to create a class that supports concatenation using the *+ operator* and also the *len() function*, we can do so by implementing the *__add__()* and *__len__()* special methods in our class. Conversely, *we should never define any method with a name that begins and ends with two underscores* unless it is one of the predefined special methods and is appropriate to our class. This will ensure that we never get conflicts with later versions of Python even if they introduce new predefined special methods.
+
+*** Attributes
+
+```diff
+->>> x = complex(15,24)
+->>> x
+(15+24j)
+->>> dir(x)
+['__abs__', '__add__', '__bool__', '__class__', '__delattr__', '__dir__', '__divmod__', '__doc__', '__eq__', '__float__', '__floordiv__', '__format__', '__ge__', '__getattribute__', '__getnewargs__', '__gt__', '__hash__', '__init__', '__int__', '__le__', '__lt__', '__mod__', '__mul__', '__ne__', '__neg__', '__new__', '__pos__', '__pow__', '__radd__', '__rdivmod__', '__reduce__', '__reduce_ex__', '__repr__', '__rfloordiv__', '__rmod__', '__rmul__', '__rpow__', '__rsub__', '__rtruediv__', '__setattr__', '__sizeof__', '__str__', '__sub__', '__subclasshook__', '__truediv__', 'conjugate', 'imag', 'real']
+->>> x.real
+15.0
+->>> x.imag
+24.0
+```
+*Data attributes* (often referred to simply as “attributes”) are normally implemented as instance variables, that is, variables that are unique to a particular object. We will see examples of this, and also examples of how to *provide data attributes as properties*. As we will see, using properties makes it easy to do *data validation*.
 
