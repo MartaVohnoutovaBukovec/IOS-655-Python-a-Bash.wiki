@@ -121,5 +121,18 @@ Such features are provided by special methods—these are like normal methods ex
 ->>> x.imag
 24.0
 ```
-*Data attributes* (often referred to simply as “attributes”) are normally implemented as instance variables, that is, variables that are unique to a particular object. We will see examples of this, and also examples of how to *provide data attributes as properties*. As we will see, using properties makes it easy to do *data validation*.
+*Attributes* are normally implemented as instance variables, that is, variables that are unique to a particular object. We will see examples of this, and also examples of how to *provide data attributes as properties*. As we will see, using properties makes it easy to do *data validation*.
+
+Attributes 
+1. Data attributes 
+1. Callable attributes (methods)
+
+Variables
+1. Local variables can be created inside the method; these are accessed without qualification. 
+1. Class variables (sometimes called static variables) can be accessed by qualifying their name with the class name
+1. global variables, that is, module variables, are accessed without qualification.
+
+
+
+
 
