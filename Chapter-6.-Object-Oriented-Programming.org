@@ -123,16 +123,34 @@ Such features are provided by special methods—these are like normal methods ex
 ```
 *Attributes* are normally implemented as instance variables, that is, variables that are unique to a particular object. We will see examples of this, and also examples of how to *provide data attributes as properties*. As we will see, using properties makes it easy to do *data validation*.
 
-Attributes 
+*Attributes* 
+
 1. Data attributes 
 1. Callable attributes (methods)
 
-Variables
-1. Local variables can be created inside the method; these are accessed without qualification. 
-1. Class variables (sometimes called static variables) can be accessed by qualifying their name with the class name
-1. global variables, that is, module variables, are accessed without qualification.
+*Variables*
 
+1. *Local variables* can be created inside the method; these are accessed without qualification. 
+1. *Class variables* (also called static variables) can be accessed by qualifying their name with the class name
+1. *Global variables* - module variables, accessed without qualification.
 
+*Namespace*
 
+Mapping from names to objects. E.g. *math module* by qualifying them with
+their namespace name
+```diff
+import math
+math.pi()
+math.sin()
+```
+*Subclasses (specialization)*
+
+One of best advantages of OOP. We can use both 
+1. built-in or from the standard library
+1. our own custom classes
+
+*Base class (super class)* to refer to a class that is inherited; a base class may be the immediate ancestor, or may be further up the inheritance tree.
+
+*Subclass (derived class)*, derived 
 
 
