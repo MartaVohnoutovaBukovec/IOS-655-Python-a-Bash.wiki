@@ -324,7 +324,19 @@ import differently, for example, *from Point import Point* or we can use *as*   
 
 ```
 ** Inheritance and Polymorphism
-The Circle class builds on the Point class using inheritance. The Circle class adds one additional data attribute (radius), and three new methods. It also reimplements a few of Point’s methods. Here is the complete class definition:
+The Circle class builds on the Point class using inheritance. The Circle class adds one additional data attribute (radius), and three new methods. It also reimplements a few of Point’s methods. 
+
+*** Special methods
+|Special Method |Usage |Description|
+|---------------------|------------|--------------------------------------------|
+| __lt__(self, other) |x < y  |Returns True if x is less than y|
+| __le__(self, other) |x <= y |Returns True if x is less than or equal to y|
+| __eq__(self, other) |x == y |Returns True if x is equal to y|
+| __ne__(self, other) |x != y |Returns True if x is not equal to y|
+| __ge__(self, other) |x >= y |Returns True if x is greater than or equal to y|
+| __gt__(self, other) |x > y  |Returns True if x is greater than y|
+
+Here is the complete class definition:
 
 ```diff
 # Class Circle
