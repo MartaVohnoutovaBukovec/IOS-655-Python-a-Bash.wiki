@@ -502,7 +502,7 @@ Send me a program and the file.
 |10.|NADRASA|Mira|a|x|ok|a|ok|ok|a|ok|x|ok|||||||||||
 |11.|PERNÍK|Daniel|?|x|?|?|?|?|?|?|x|?|||||||||||
 |12.|PROCHÁZKA|Vít|?|x|?|?|?|?|?|?|x|?|||||||||||
-|13.|PROMBERGER|Markus|ok|x|ok|ok|ok|ok|a|ok|x|ok|ok||||||||||
+|13.|PROMBERGER|Markus|ok|x|ok|ok|ok|ok|a|ok|x|ok|ok|a|||||||||
 |14.|SAINI| Amandeep |?|x|ok|a|ok|a|a|ok|x|?|||||||||||
 |15.|VENCÁLEK|Lukáš|?|x|?|?|?|?|?|?|x|?|||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|x|ok|ok|a|ok|a|ok|x|ok|ok||||||||||
