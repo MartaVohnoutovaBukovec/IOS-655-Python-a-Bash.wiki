@@ -153,4 +153,4 @@ One of best advantages of OOP. We can use both
 
 *Subclass (derived class)*, derived 
 
-
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/class_and_subclass.jpg]]
