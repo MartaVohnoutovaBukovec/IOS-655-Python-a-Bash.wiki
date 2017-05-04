@@ -177,6 +177,76 @@ this is where a class includes one or more instance variables that are of other 
 1. *Overloading*, that is, having methods with the same name with different parameter lists in the same class. 
 1. *Access control* there are no bulletproof mechanisms for enforcing data privacy. However, if we create attributes (instance variables or methods) that begin with two leading underscores, Python will prevent unintentional accesses so that they can be considered to be private.
 
+*** Custom Classes
+```diff
+class className:
+   suite
+class className(base_classes):
+   suite
+```
+suite can be also *pass* for nothing added.
+Class instances are created by calling the class with any necessary arguments; for example, *x = complex(4, 8)* creates a complex number and sets x to be an object reference to it.
+
+*** Attributes and Methods
+```diff
+class Point:
+
+   def __init__(self, x=0, y=0):
+      self.x = x
+      self.y = y
+
+   def distance_from_origin(self):
+      return math.hypot(self.x, self.y)
+
+   def __eq__(self, other):
+      return self.x == other.x and self.y == other.y
+
+   def __repr__(self):
+      return "Point({0.x!r}, {0.y!r})".format(self)
+
+   def __str__(self):
+      return "({0.x!r}, {0.y!r})".format(self)
+
+ RESTART: C:/JCU/IOS 655 Python a Bash/diveintopython3-master/examples/Point.py 
+->>> point = Point()
+->>> point
+Point(0, 0)
+->>> point.x=12
+->>> point.y=15
+->>> point
+Point(12, 15)
+->>> str(point)
+'(12, 15)'
+->>> a=point
+->>> b=point
+->>> a == b
+True
+->>> a is b
+True
+->>> a == point
+True
+->>> 
+
+or other way
+
+->>> import Point
+
+->>> a=Point.Point()
+->>> repr(a)
+'Point(0, 0)'
+->>> a.x=15
+->>> a.y=22
+->>> repr(a)
+'Point(15, 22)'
+->>> a
+Point(15, 22)
+->>> type(repr(a))
+<class 'str'>
+->>> type(a)
+<class 'Point.Point'>
+->>> 
+```
+
 .........................
 * Examples
 
