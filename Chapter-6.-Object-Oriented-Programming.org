@@ -369,5 +369,19 @@ class Agent:
         PropertyClass = self.type_map[(property_type, payment_type)]
         init_args = PropertyClass.prompt_init()
         self.property_list.append(PropertyClass(**init_args))
+
+->>> marta=Property()
+->>> marta
+<__main__.Property object at 0x7f92b9e6de48>
+->>> marta.display
+<bound method Property.display of <__main__.Property object at 0x7f92b9e6de48>>
+->>> byt=Apartment()
+->>> byt
+<__main__.Apartment object at 0x7f92bb5a5ba8>
+->>> type(byt)
+<class '__main__.Apartment'>
+>>> type(byt.display)
+<class 'method'>
+->>> 
 ```
 
