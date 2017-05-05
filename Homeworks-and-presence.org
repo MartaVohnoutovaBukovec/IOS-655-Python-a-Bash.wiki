@@ -514,9 +514,9 @@ Send me a program and the file.
 The written exam part will be of similar length and difficulty. To pass you must have 75% of right answers. To be allowed to do the exam, 80% of all homework (excluding the voluntarily ones) must be done and verified.
 
 
-**[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/homework/Test%20A.docx][Test A is here]] Test A[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/homework/Test%20B.docx][Test B is here]]
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/homework/Test%20A.docx][Test A is here]] [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/homework/Test%20B.docx][Test B is here]]
 
-
+** Test A
 
 | number  | name | first name | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. | 9. | 10. | 11. | 12. | 13. | 14. | 15. | Result|  |  |  |  |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
