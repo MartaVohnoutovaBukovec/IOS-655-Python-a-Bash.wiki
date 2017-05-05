@@ -468,7 +468,7 @@ Send me a program and the file.
 |3.|HADDADY KHELEJAN|Solmaz|ok|ok|ok|?|?||||||||||||||||
 |4.|Kroll|Laura-Nadine|?|?|?|?|?||||||||||||||||
 |5.|KUBAT|Amina|?|?|?|?|?||||||||||||||||
-|6.|KURBANOVA|Tetiana|?|?|?|?|?||||||||||||||||
+|6.|KURBANOVA|Tetiana|ok|?|ok|?|?||||||||||||||||
 |7.|LIPOVIĆ|Alen|?|?|?|?|?||||||||||||||||
 |8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok|ok|ok|ok|ok|OK|ok|ok|ok||||||||
 |9.|MOSER|Stefan|ok|ok|ok|ok|ok|ok|ok|ok||OK|||||||||||
@@ -490,14 +490,14 @@ Send me a program and the file.
 
 | number  | name | first name | 17.2. | 24.2. | 3.3. | 10.3 | 17.3. | 24.3. | 31.3. | 7.4. | 14.4. | 21.4. | 28.4. | 5.5. | 12.5. | 19.5. | 26.5 | |  |  |  |  |
 | -- | -------- | ---------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
-|1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|ok|ok|ok|ok|x|ok|ok||||||||||
-|2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|ok|ok|ok|ok|x|ok|ok||||||||||
-|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok|ok|a|ok|x|ok|||||||||||
+|1.|ALJEIROUDI|Abd Alkareem|ok|x|ok|ok|ok|ok|ok|ok|x|ok|ok|ok|||||||||
+|2.|DRECHSLEROVÁ|Anna|ok|x|ok|ok|ok|ok|ok|ok|x|ok|ok|ok|||||||||
+|3.|HADDADY KHELEJAN|Solmaz|ok|x|ok|ok|ok|ok|a|ok|x|ok||ok|||||||||
 |4.|Kroll|Laura-Nadine|a|x|a|a|a|a|a|a|x|a|||||||||||
 |5.|KUBAT|Amina|?|x|?|?|?|?|?|?|x|?|||||||||||
-|6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok|ok|x|a|ok||||||||||
+|6.|KURBANOVA|Tetiana|ok|x|ok|?|ok|ok|ok|ok|x|a|ok|ok|||||||||
 |7.|LIPOVIĆ|Alen|?|x|?|?|?|?|?|?|x|?|||||||||||
-|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok|a|x|ok|ok||||||||||
+|8.|LYSOV|Alexandre Gennadievitch|ok|x|ok|ok|ok|ok|ok|a|x|ok|ok|ok|||||||||
 |9.|MOSER|Stefan|ok|x|ok|ok|ok|ok|ok|ok|x|a|a|a|a|a|a|a|a|a|a|a|
 |10.|NADRASA|Mira|a|x|ok|a|ok|ok|a|ok|x|ok|||||||||||
 |11.|PERNÍK|Daniel|?|x|?|?|?|?|?|?|x|?|||||||||||
