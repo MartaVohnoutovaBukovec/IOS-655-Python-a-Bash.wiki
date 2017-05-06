@@ -469,7 +469,7 @@ Send me a program and the file.
 |3.|HADDADY KHELEJAN|Solmaz|ok|ok|ok|?|?||||||||||||||||
 |4.|Kroll|Laura-Nadine|?|?|?|?|?||||||||||||||||
 |5.|KUBAT|Amina|?|?|?|?|?||||||||||||||||
-|6.|KURBANOVA|Tetiana|ok|?|ok|?|?||||||||||||||||
+|6.|KURBANOVA|Tetiana|ok|?|ok|ok|ok||ok|ok|||||||||||||
 |7.|LIPOVIĆ|Alen|?|?|?|?|?||||||||||||||||
 |8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok|ok|ok|ok|ok|OK|ok|ok|ok||||||||
 |9.|MOSER|Stefan|ok|ok|ok|ok|ok|ok|ok|ok||OK|||||||||||
