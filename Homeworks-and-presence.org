@@ -173,7 +173,7 @@ or
 ->>> oct(12456897)
 '0o57411701'
 
-** Example program
+Example program
 # any base to any base function example
 # Function definition is here
 
@@ -193,7 +193,8 @@ def str_base(number, base):
 ->>> base_to_base("2568",10,16)
 'a08'
 ->>> 
-``` 
+```
+
 *** Homework 6 - difficult trans_cipher_with_key.py
 
 With the help of brute force decrypt this message - who will send me the keyword - it is a bonus :-)
@@ -315,7 +316,7 @@ if __name__ == '__main__':
                 
 
 ```
-*** Homework 10 - difficult - draw a flowchart for brute force substitution cipher
+*** Homework 10 - difficult - brute force substitution cipher
 The substitution cipher - only capital letters - are substituted acc.to random mix o alphabets. I.e. every letter is substituted in the same way - e.g.
 
 |A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z|
