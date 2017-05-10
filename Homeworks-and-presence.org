@@ -479,7 +479,7 @@ Send me a program and the file.
 |13.|PROMBERGER|Markus|ok|ok|ok|ok|ok|ok|ok|ok|||||||||||||
 |14.|SAINI|Amandeep|ok|?|ok|?|?||||||||||||||||
 |15.|VENCÁLEK|Lukáš|?|?|?|?|?||||||||||||||||
-|16.|Rodriguez Ruano|Sonja|ok|ok|ok|?|?||||||||||||||||
+|16.|Rodriguez Ruano|Sonja|ok|ok|ok|?|?||ok|ok|ok||ok|ok|ok||||||||
 |17.|NOVÁKOVÁ|Eva|?|?|?|?|?||||||||||||||||
 |18.|PISTONE|Dario|ok|?|?|?|?||||||||||||||||
 
