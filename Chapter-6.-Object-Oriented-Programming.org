@@ -608,8 +608,55 @@ The Circle’s initializer, *Circle.__init__()*, includes the statement *self.ra
 [[https://www.programiz.com/python-programming/property][See more about @property]]
 
 *** Creating Complete Fully Integrated Data Types
+See FuzzyFoo and FuzzyFooAlt. 
 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/fuzzy.png]]
 
+The __new__() is reimplemented. 
+```diff
+# reimplemented
+class FuzzyBool(float):
+   def __new__(cls, value=0.0):
+      return super().__new__(cls,
+          value if 0.0 <= value <= 1.0 else 0.0)
+```
+Look at others and guess if it is necessary to reimplement it.
+```diff
+
+# implemented cannot be inherited
+
+def __invert__(self):
+    return FuzzyBool(1.0 - float(self))
+
+def __and__(self, other):
+    return FuzzyBool(min(self, other))
+
+def __iand__(self, other):
+    return FuzzyBool(min(self, other))
+
+# stay as it is ... inherited (__or__() and __ior__())
+
+# reimplement - we need exact shape for *eval()* 
+def __repr__(self):
+   return ("{0}({1})".format(self.__class__.__name__, super().__repr__()))
+
+# inherit only
+float.__str__()
+
+# boolean muse be reimplemented
+>>> 1.0 == True
+True
+->>> 0.75 == True
+False
+->>> 0.75 == False
+False
+
+def __bool__(self):
+   return self > 0.5
+def __int__(self):
+   return round(self)
+
+```
 .........................
 * Examples
 
