@@ -657,6 +657,17 @@ def __int__(self):
    return round(self)
 
 ```
+Creating classes the way we did for the first *FuzzyBool *implementation is much more common and is sufficient for almost every purpose. However, if we need to create an immutable class, the way to do it is to reimplement *object.__new__()* having inherited one of Python’s immutable types such as float, int, str, or tuple, and then implement all the other methods we need.
+The disadvantage of doing this is that we may need to unimplement some methods—this breaks polymorphism, so in most cases using aggregation as we did in the first FuzzyBool implementation is a much better approach.
+
+** Custom Collection Classes
+After the imports we create some custom exception classes:
+```diff
+class ImageError(Exception): pass
+class CoordinateError(ImageError): pass
+```
+We have shown only the first two exception classes; the others *(LoadError, SaveError, ExportError, and NoFilenameError)* are all created the same way and all inherit from *ImageError*.
+
 .........................
 * Examples
 
