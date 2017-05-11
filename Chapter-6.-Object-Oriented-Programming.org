@@ -515,8 +515,8 @@ AssertionError: radius must be nonzero and non-negative
 ```
 *** Property decorator
 
-If we provide only getters as we have done here, the properties are *read-only*.The code for the area property is the same as for the previous *area()* method. The *edge_distance_from_origin*’s code is slightly different from before because it
-now accesses the base class’s distance_from_origin property instead of calling a distance_from_origin() method. The most notable difference to both is the *property decorator*. A decorator is a function that takes a function or method as its argument and returns a “decorated” version, that is, a version of the function or method that is modified in some way. A decorator is indicated by preceding its name with an at symbol (@). We can also create custom decorators.
+If we provide only getters as we have done here, the properties are *read-only*.The code for the area property is the same as for the previous *area()* method. The *edge_distance_from_origin* ’s code is slightly different from before because it
+now accesses the base class’s distance_from_origin property instead of calling a distance_from_origin() method. The most notable difference to both is the *property decorator*. A decorator is a function that takes a function or method as its argument and returns a “decorated” version, that is, a version of the function or method that is modified in some way. A decorator is indicated by preceding its name with an at symbol *(@)*. We can also create custom decorators.
 
 The *property() decorator function* is built-in and takes up to four arguments: 
 1. a getter function
