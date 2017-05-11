@@ -674,6 +674,8 @@ Example
 
 
 ```diff
+See Image.py
+
 #!/usr/bin/env python3
 # Copyright (c) 2008-11 Qtrac Ltd. All rights reserved.
 # This program or module is free software: you can redistribute it and/or
@@ -958,7 +960,39 @@ if __name__ == "__main__":
     doctest.testmod()
 ```
 
+```diff
+->>> import Image
+->>> i= Image.Image(50,50,"c:\JCU\IOS/ 655/ Python/ a/ Bash\diveintopython3-master\examples\vykres.png","#FFFFFF")
+->>> 
+
+->>> i= Image.Image(50,50,"c:\JCU\IOS/ 655/ Python/ a/ Bash\diveintopython3-master\examples\vykres.png","#AAAAAA")
+->>> i.export("vykres1.xpm")
+->>> i= Image.Image(50,50,"c:\JCU\IOS/ 655/ Python/ a/ Bash\diveintopython3-master\examples\vykres.png","#222222")
+->>> i.export("vykres2.xpm")
+->>> i= Image.Image(50,200,"c:\JCU\IOS/ 655/ Python/ a/ Bash\diveintopython3-master\examples\vykres.png","#BBBBBB")
+->>> i.export("vykres3.xpm")
+->>> 
+
+def export(self, filename):
+   if filename.lower().endswith(".xpm"):
+      self.__export_xpm(filename)
+   else:
+      raise ExportError("unsupported export format: " +
+             os.path.splitext(filename)[1])
+
+->>> i.export("vykres2.jpg")
+Traceback (most recent call last):
+  File "<pyshell#109>", line 1, in <module>
+    i.export("vykres2.jpg")
+  File "C:\JCU\IOS 655 Python a Bash\diveintopython3-master\examples\Image.py", line 230, in export
+    os.path.splitext(filename)[1])
+Image.ExportError: unsupported export format: .jpg
+->>> 
+```
+** Creating Collection Classes Using Aggregation
+
 ..................
+------------------------
 * Examples
 
 ```diff
