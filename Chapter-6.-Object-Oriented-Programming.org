@@ -450,7 +450,27 @@ NameError: name 'Shape' is not defined
 ->>> 
 ```
 ** Using Properties to Control Attribute Access
-Here are the implementations of the getter methods for the ShapeAlt.Circle class’s area and edge_ distance_from_origin properties:
+Here are the implementations of the getter methods for the ShapeAlt.Circle class’s area and edge_ distance_from_origin properties.
+
+*** Property decorator
+
+If we provide only getters as we have done here, the properties are *read-only*.The code for the area property is the same as for the previous *area()* method. The *edge_distance_from_origin* ’s code is slightly different from before because it
+now accesses the base class’s distance_from_origin property instead of calling a distance_from_origin() method. The most notable difference to both is the *property decorator*. A decorator is a function that takes a function or method as its argument and returns a “decorated” version, that is, a version of the function or method that is modified in some way. A decorator is indicated by preceding its name with an at symbol *(@)*. We can also create custom decorators.
+
+The *property() decorator function* is built-in and takes up to four arguments: 
+1. a getter function
+1. a setter function
+1. a deleter function
+1. a docstring
+
+The effect of using @property is the same as calling the property() function with just one argument, *the getter function*. We could have created the area property like this:
+```diff
+def area(self):
+   return math.pi * (self.radius ** 2)
+area = property(area)
+```
+It is not necessary to use property for __...__ but for the rest.
+
 ```diff
 @property
 def area(self):
@@ -513,23 +533,83 @@ Traceback (most recent call last):
 AssertionError: radius must be nonzero and non-negative
 ->>> 
 ```
-*** Property decorator
+See decorating
 
-If we provide only getters as we have done here, the properties are *read-only*.The code for the area property is the same as for the previous *area()* method. The *edge_distance_from_origin* ’s code is slightly different from before because it
-now accesses the base class’s distance_from_origin property instead of calling a distance_from_origin() method. The most notable difference to both is the *property decorator*. A decorator is a function that takes a function or method as its argument and returns a “decorated” version, that is, a version of the function or method that is modified in some way. A decorator is indicated by preceding its name with an at symbol *(@)*. We can also create custom decorators.
-
-The *property() decorator function* is built-in and takes up to four arguments: 
-1. a getter function
-1. a setter function
-1. a deleter function
-1. a docstring
-
-The effect of using @property is the same as calling the property() function with just one argument, the getter function. We could have created the area property like this:
 ```diff
-def area(self):
-   return math.pi * (self.radius ** 2)
-area = property(area)
+class P:
+
+    def __init__(self,x):
+        self.x = x
+
+    @property
+    def x(self):
+        return self.__x
+
+    @x.setter
+    def x(self, x):
+        if x < 0:
+            self.__x = 0
+        elif x > 1000:
+            self.__x = 1000
+        else:
+            self.__x = x
+
+->>> import ShapeAlt
+->>> p3=ShapeAlt.P(42)
+->>> p3.x
+42
+->>> p3=ShapeAlt.P(42000)
+->>> p3.x
+1000
+->>> p3=ShapeAlt.P(-8)
+->>> p3.x
+0
+->>> 
+
+class Robot:
+
+    def __init__(self, name, build_year, lk = 0.5, lp = 0.5 ):
+        self.name = name
+        self.build_year = build_year
+        self.__potential_physical = lk
+        self.__potential_psychic = lp
+
+    @property
+    def condition(self):
+        s = self.__potential_physical + self.__potential_psychic
+        if s <= -1:
+           return "I feel miserable!"
+        elif s <= 0:
+           return "I feel bad!"
+        elif s <= 0.5:
+           return "Could be worse!"
+        elif s <= 1:
+           return "Seems to be okay!"
+        else:
+           return "Great!" 
+  
+if __name__ == "__main__":
+    x = Robot("Marvin", 1979, 0.2, 0.4 )
+    y = Robot("Caliban", 1993, -0.4, 0.3)
+    print("I am robot ",x.name," born ",x.build_year, " and my condition is ", x.condition)
+    print("I am robot ",y.name," born ",y.build_year, " and my condition is ", y.condition)
+
+->>> 
+ RESTART: C:/JCU/IOS 655 Python a Bash/diveintopython3-master/examples/Robot.py 
+I am robot  Marvin  born  1979  and my condition is  Seems to be okay!
+I am robot  Caliban  born  1993  and my condition is  I feel bad!
+->>> 
 ```
+Every property that is created has a getter, setter, and deleter attribute, so once the radius property is created using @property, the radius.getter, radius.setter, and radius.deleter attributes become available. The radius.getter is set to the getter method by the @property decorator. The other two are set up by Python so that they do nothing (so the attribute cannot be written to or deleted), unless they are used as decorators, in which case they in effect replace themselves
+with the method they are used to decorate.
+
+The Circle’s initializer, *Circle.__init__()*, includes the statement *self.radius = radius*; this will call the radius property’s setter, so if an invalid radius is given when a Circle is created an *AssertionError exception* will be raised.
+
+[[https://www.programiz.com/python-programming/property][See more about @property]]
+
+*** Creating Complete Fully Integrated Data Types
+
+
 .........................
 * Examples
 
