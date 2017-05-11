@@ -668,7 +668,11 @@ class CoordinateError(ImageError): pass
 ```
 We have shown only the first two exception classes; the others *(LoadError, SaveError, ExportError, and NoFilenameError)* are all created the same way and all inherit from *ImageError*.
 
-.........................
+Example 
+[[https://raw.githubusercontent.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Image.py][Image.py]]
+
+
+..................
 * Examples
 
 ```diff
