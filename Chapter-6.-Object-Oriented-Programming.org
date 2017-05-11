@@ -426,10 +426,110 @@ class Circle(Point):
 but Point() instead super() also works
        Point().__init__(x, y)
 ```
-
+** Repetition
+```diff
+->>> Point(45,12)
+Point(45, 12)
+->>> p1=Point(45,12)
+->>> p1
+Point(45, 12)
+->>> p2=Point()
+->>> p2
+Point(0, 0)
+->>> p2.x=55
+->>> p2.y=66
+->>> p2
+Point(55, 66)
+->>> p3=Shape.Point(77,88)
+Traceback (most recent call last):
+  File "<pyshell#22>", line 1, in <module>
+    p3=Shape.Point(77,88)
+NameError: name 'Shape' is not defined
+->>> import Shape
+->>> p3=Shape.Point(77,88)
+->>> 
+```
 ** Using Properties to Control Attribute Access
+Here are the implementations of the getter methods for the ShapeAlt.Circle class’s area and edge_ distance_from_origin properties:
+```diff
+@property
+def area(self):
+   return math.pi * (self.radius ** 2)
+@property
+def edge_distance_from_origin(self):
+   return abs(self.distance_from_origin - self.radius)
+
+# from ShapeAlt.py
+ @property
+    def circumference(self):
+        """The circle's circumference
+
+        >>> circle = Circle(3)
+        >>> d = circle.circumference
+        >>> int(d)
+        18
+        """
+        return 2 * math.pi * self.radius
 
 
+    @property
+    def radius(self):
+        """The circle's radius
+
+        >>> circle = Circle(-2)
+        Traceback (most recent call last):
+        ...
+        AssertionError: radius must be nonzero and non-negative
+        >>> circle = Circle(4)
+        >>> circle.radius = -1
+        Traceback (most recent call last):
+        ...
+        AssertionError: radius must be nonzero and non-negative
+        >>> circle.radius = 6
+        """
+        return self.__radius
+
+    @radius.setter
+    def radius(self, radius):
+        assert radius > 0, "radius must be nonzero and non-negative"
+        self.__radius = radius
+
+
+->>> import ShapeAlt
+->>> import Shape
+->>> p1=Shape.Circle(4,5,6)
+->>> p2=ShapeAlt.Circle(7,8,9)
+->>> p1
+Circle(4, 5, 6)
+->>> p2
+Circle(7, 8, 9)
+->>> p1.radius = -8
+->>> p2.radius= -8
+Traceback (most recent call last):
+  File "<pyshell#35>", line 1, in <module>
+    p2.radius= -8
+  File "C:\JCU\IOS 655 Python a Bash\diveintopython3-master\examples\ShapeAlt.py", line 154, in radius
+    assert radius > 0, "radius must be nonzero and non-negative"
+AssertionError: radius must be nonzero and non-negative
+->>> 
+```
+*** Property decorator
+
+If we provide only getters as we have done here, the properties are *read-only*.The code for the area property is the same as for the previous *area()* method. The *edge_distance_from_origin*’s code is slightly different from before because it
+now accesses the base class’s distance_from_origin property instead of calling a distance_from_origin() method. The most notable difference to both is the *property decorator*. A decorator is a function that takes a function or method as its argument and returns a “decorated” version, that is, a version of the function or method that is modified in some way. A decorator is indicated by preceding its name with an at symbol (@). We can also create custom decorators.
+
+The *property() decorator function* is built-in and takes up to four arguments: 
+1. a getter function
+1. a setter function
+1. a deleter function
+1. a docstring
+
+The effect of using @property is the same as calling the property() function with just one argument, the getter function. We could have created the area property like this:
+```diff
+def area(self):
+   return math.pi * (self.radius ** 2)
+area = property(area)
+```
 .........................
 * Examples
 
