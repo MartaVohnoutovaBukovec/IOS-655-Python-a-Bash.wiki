@@ -474,11 +474,11 @@ Send me a program and the file.
 |7.|LIPOVIĆ|Alen|?|?|?|?|?||||||||||||||||
 |8.|LYSOV|Alexandre Gennadievitch|ok|ok|ok|ok|ok|ok|ok|ok|ok|OK|ok|ok|ok||||||||
 |9.|MOSER|Stefan|ok|ok|ok|ok|ok|ok|ok|ok||OK|||||||||||
-|10.|NADRASA|Mira|?|?|?|?|?||||||||||||||||
+|10.|NADRASA|Mira|ok|ok|ok|?|ok||ok|ok|ok|||ok|||||||||
 |11.|PERNÍK|Daniel|?|?|?|?|?||||||||||||||||
 |12.|PROCHÁZKA|Vít|?|?|?|?|?||||||||||||||||
 |13.|PROMBERGER|Markus|ok|ok|ok|ok|ok|ok|ok|ok|||||||||||||
-|14.|SAINI|Amandeep|ok|?|ok|?|?||||||||||||||||
+|14.|SAINI|Amandeep|ok|ok|ok|ok|ok|ok|ok|ok|ok|||ok|||||||||
 |15.|VENCÁLEK|Lukáš|?|?|?|?|?||||||||||||||||
 |16.|Rodriguez Ruano|Sonja|ok|ok|ok|?|?||ok|ok|ok||ok|ok|ok||||||||
 |17.|NOVÁKOVÁ|Eva|?|?|?|?|?||||||||||||||||
