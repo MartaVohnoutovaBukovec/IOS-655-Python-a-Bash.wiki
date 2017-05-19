@@ -260,7 +260,7 @@ wordfree (3)         - perform word expansion like a posix-shell
 % exit
 
 ```
-* **whatis**
+*** whatis
 ```diff 
 -marta@marta-ubuntu:~$ whatis uname
 uname (2)            - get name and information about current kernel
@@ -306,7 +306,7 @@ screenshot explains how to open the man page in the correct section.
 -marta@marta-ubuntu:~$ man 5 passwd
 
 ```
-* **man man** 
+*** man man 
 ```diff 
 -marta@marta-ubuntu:~$ man man
 MAN(1)                        Manual pager utils                        MAN(1)
@@ -446,7 +446,7 @@ and dir2 is a subdirectory from dir1 ).
 17. Remove the directory testdir.
 
 ## working with files 
-* **all files are case sensitive**
+*** all files are case sensitive
 ```diff 
 -marta@marta-ubuntu:/$ pwd
 /
@@ -632,7 +632,7 @@ Reading state information... Done
 ```
 *** Run Krusader
 ![Run Krusader](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/run_krusader.png)
-* **mv**
+*** mv
 ## Shell variables 
 
 ```diff 
