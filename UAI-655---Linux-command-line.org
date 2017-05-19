@@ -1,8 +1,8 @@
-# UAI 655 - Linux command line
+*  UAI 655 - Linux command line
 
 The study guide is [Linux Fun](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/linuxfun.pdf). Because the target of the course is Python - you do not need to know all, we go through only basics. In the [Bash course](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash) you will find out also the previous Bash lectures. There is also [a complete Ubuntu manual](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Getting%20Started%20with%20Ubuntu%2014.04.pdf) 
 
-**Log in**
+** Log in
 * user: student1..20
 * password: UAI655
 
@@ -166,12 +166,12 @@ logout
 root@marta-ubuntu:/home/marta# exit
 exit
 ```
-# Line commands
-**Table of Contents**
+* Line commands
+** Table of Contents
 
-## man pages 
+* man pages 
 
-* **man $command** 
+** man $command
 ```diff 
 -marta@marta-ubuntu:~$ man uname
 UNAME(1)                         User Commands                        UNAME(1)
@@ -190,7 +190,7 @@ DESCRIPTION
               and -i if unknown:
 
 ```
-* **man -k (apropos)** 
+** man -k (apropos)
 ```diff 
 -marta@marta-ubuntu:~$ man -k help
 or
@@ -255,7 +255,7 @@ wish8.6 (1)          - Simple windowing shell
 wordexp (3)          - perform word expansion like a posix-shell
 wordfree (3)         - perform word expansion like a posix-shell
 
-**try - start another shell** 
+** try - start another shell 
 - marta@marta-ubuntu:~$ wish
 % exit
 
@@ -267,13 +267,13 @@ uname (2)            - get name and information about current kernel
 uname (1)            - print system information
 
 ```
-* **whereis**
+** whereis
 ```diff 
 -marta@marta-ubuntu:~$ whereis python
 python: /usr/bin/python2.7-config /usr/bin/python2.7 /usr/bin/python3.5m-config /usr/bin/python3.5 /usr/bin/python3.5-config /usr/bin/python /usr/bin/python3.5m /usr/lib/python2.7 /usr/lib/python3.5 /etc/python3.4 /etc/python2.7 /etc/python3.5 /etc/python /usr/local/lib/python2.7 /usr/local/lib/python3.5 /usr/include/python2.7 /usr/include/python3.5 /usr/include/python3.5m /usr/share/python /usr/share/man/man1/python.1.gz
 
 ```
-* **man sections** 
+** man sections
 ```diff 
 +from man man
 SECTION  directive  in
@@ -295,7 +295,7 @@ SECTION  directive  in
        9   Kernel routines [Non standard]
 
 ```
-* **man $section $file** 
+** man $section $file
 ```diff 
 Therefor, when referring to the man page of the passwd command, you will see it written
 as passwd(1); when referring to the passwd file, you will see it written as passwd(5). The
@@ -339,13 +339,13 @@ DESCRIPTION
 
 ```
 
-## working with directories 
-* **pwd** 
+** working with directories 
+*** pwd
 ```diff 
 -marta@marta-ubuntu:~$ pwd
 /home/marta
 ```
-* **cd**
+*** cd
 ```diff 
 -marta@marta-ubuntu:~$ pwd
 /home/marta
@@ -361,7 +361,7 @@ DESCRIPTION
 /home/marta
 
 ```
-* **absolute and relative paths** 
+** absolute and relative paths 
 ```diff 
 -marta@marta-ubuntu:~$ pwd
 /home/marta
@@ -374,7 +374,7 @@ DESCRIPTION
 ```
 To complete the name of directory of file, simply press Tab....
 
-* **ls**
+*** ls
 Look at backspaces for spaces in directory names.
 ```diff 
 -marta@marta-ubuntu:~$ cd IOS\ 655\ Python\ a\ Bash/
@@ -397,7 +397,7 @@ total 101M
 drwxrwxr-x 2 marta marta 4,0K úno 13 12:25 Biopython
 
 ```
-* **mkdir**
+*** mkdir
 ```diff 
 -marta@marta-ubuntu:~$ mkdir test_directory
 -marta@marta-ubuntu:~$ ls -lh |grep test_directory
@@ -413,7 +413,7 @@ subdirectory
 subsubdirectory
 
 ```
-* **rmdir**
+*** rmdir
 ```diff 
 -rmdir test_directory/
 rmdir: failed to remove 'test_directory/': Directory not empty
@@ -423,7 +423,7 @@ second_subdirectory
 ```
 The subdirectory was removed
 
-* **practice: working with directories**
+** practice: working with directories
 
 1. Display your current directory.
 2. Change to the /etc directory.
@@ -461,13 +461,13 @@ marta.py
 
 ```
 
-* **everything is a file** 
+** everything is a file 
 A directory is a special kind of file, but it is still a (case sensitive!) file. Each terminal
 window (for example `/dev/pts/4`), any hard disk or partition (for example `/dev/sdb1`) and
 any process are all represented somewhere in the file system as a file. It will become clear
 throughout this course that everything on Linux is a file.
 
-* **file**
+*** file
 Tells file type, never mind the end of file.
 ```diff 
 -marta@marta-ubuntu:~$ file m.txt marta.py unnamed.jpg 
@@ -494,7 +494,7 @@ exit
 marta@marta-ubuntu:~$ 
 ```
 
-* **touch** 
+*** touch 
 File creation
 ```diff 
 -marta@marta-ubuntu:~$ touch madonna
@@ -506,7 +506,7 @@ rw-rw-r--  1 marta marta        0 úno 13 21:11 madonna
 rw-rw-r--  1 marta marta        0 čec 11  1302 Madonna
 
 ```
-* **rm**
+*** rm
 When you no longer need a file, use rm to remove it. Unlike some graphical user interfaces,
 the command line in general does not have a waste bin or trash can to recover files. When
 you use rm to remove a file, the file is gone. Therefore, be careful when removing files!
@@ -526,7 +526,7 @@ logged on as root, **be very careful with** `rm -rf` (the **f** means force and 
 since being root implies that permissions don't apply to you. You can literally erase your
 entire file system by accident.
 
-* **cp**
+*** cp
 To copy a file, use `cp` with a source and a target argument.
 ```diff 
 -marta@marta-ubuntu:~$ touch madonna
@@ -566,7 +566,7 @@ cp: overwrite './Pictures1/madonna'? y
 cp: overwrite './Pictures1/Madonna'? y
 ```
 
-* **rename**
+*** rename
 Use mv to rename or move to another directory.
 **Rename files or directories** -  directory is with **d**
 Confirmation `mv -i`
@@ -581,7 +581,7 @@ drwxr-xr-x  3 marta marta     4096 úno 13 15:39 Downloads
 -marta@marta-ubuntu:~$ mv Pictures1 Pictures2
 
 ```
-* **rename on Debian/Ubuntu**
+*** rename on Debian/Ubuntu
 ```diff 
 marta@marta-ubuntu:~$ rename 's/\.txt/\.png/' m*.txt
 marta@marta-ubuntu:~$ ls m*
@@ -595,7 +595,7 @@ w.txt  ww.txt
 amarta.txt  b33.png  c43.txt  d53.txt  mm.png  m.png  w.txt  ww.txt
 
 ```
-* **practice: working with files**
+*** practice: working with files
 
 1. List the files in the /bin directory
 1. Display the type of file of /bin/cat, /etc/passwd and /usr/bin/passwd.
@@ -618,7 +618,7 @@ amarta.txt  b33.png  c43.txt  d53.txt  mm.png  m.png  w.txt  ww.txt
 1. Use rename to rename all *.conf files to *.backup . 
 
 
-**Krusader**
+** Krusader
 For easier handling with files and directories, install **Krusader**
 ![Krusader for easy handling with files and directories](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/krusader.png)
 
@@ -630,7 +630,7 @@ Building dependency tree
 Reading state information... Done
 
 ```
-**Run Krusader**
+*** Run Krusader
 ![Run Krusader](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/run_krusader.png)
 * **mv**
 ## Shell variables 
@@ -678,7 +678,7 @@ Reading state information... Done
 /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/bin/python3.5
 ```
 Can use `Tab`, no spaces.
-* **chmod**
+*** chmod
 `chmod options permissions filename`
 
 4 stands for "read",
@@ -703,4 +703,4 @@ rwx--xrwx 1 marta marta 0 úno 14 08:46 madonna
 rwxrwxr-x 1 marta marta 0 úno 14 08:46 Madonna
 
 ```
-# The rest is in [LinuxFun.pdf](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/linuxfun.pdf)
+** The rest is in [LinuxFun.pdf](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/linuxfun.pdf)
