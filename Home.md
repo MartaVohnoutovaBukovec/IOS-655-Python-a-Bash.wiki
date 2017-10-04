@@ -1,20 +1,20 @@
 ## Welcome to the IOS-655-Python-a-Bash wiki year winter 2017!
 
-## The deadline for credits is 18th May 2017. I will be in my office all day. The condition for credits is sufficient attendance and 80% of homeworks. [The situation you can check here.](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/wiki/Homeworks-and-presence)
+## The deadline for credits is 5th January 2018. I will be in my office all day. The condition for credits is 80% attendance (or appologized) and 80% of homeworks (We will create a credit system of 100 points max - it means that you must have 80 points from homeworks minimum to be. [The situation you can check here.](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/wiki/Homeworks-and-presence)
 
-## For the exam only students with credits will be pertitted.
+## For the exam only students with credits will be pertmitted.
 
-## The term for exam is 23rd May 2017 in our schoolroom BB-7.
+## The term for exam is **we will agree** 2017/2017 in our schoolroom Pc.4.
 1. Written part 1 PM -75 minutes
 1. 60 minutes marking, validation
 1. Individual oral exams - 30 minutes each up to 8 PM.
 
-## The second term for exam is 25th May 2017 in our schoolroom BB-128.
+## The second term for exam is .........
 1. Written part 1 PM -75 minutes
 1. 60 minutes marking, validation
 1. Individual oral exams - 30 minutes each up to the last.
 
-## The third term for exam is 13th June 2017 in our schoolroom BB-4. This time with examining board.
+## The third term for exam is ........ This time with examining board.
 1. Written part 1 PM -75 minutes
 1. 60 minutes marking, validation
 1. Individual oral exams - 30 minutes each up to the last.
