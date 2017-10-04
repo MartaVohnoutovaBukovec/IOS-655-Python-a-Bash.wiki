@@ -14,8 +14,8 @@ to start terminal
 
 We will play only with the command line.
 
-```diff 
--marta@marta-ubuntu:~$ whoami
+```diff
+-marta@marta-ubuntu: ~$ whoami
 marta
 
 -marta@marta-ubuntu:~$ hostname
@@ -106,7 +106,7 @@ EXAMPLES
 ```
 Network informations
 
-```diff 
+```diff
 -marta@marta-ubuntu:~$ ifconfig
 eth0      Link encap:Ethernet  HWaddr 00:21:70:ef:22:36  
           inet addr:192.168.20.8  Bcast:192.168.20.255  Mask:255.255.255.0
@@ -150,7 +150,7 @@ eth0      Link encap:Ethernet  HWaddr 00:21:70:ef:22:36
 By shutting down the network interface and enabling it again, we force Debian to renew an
 ip address from the bridged network. **It is commands for edministrators.**
 
-```diff 
+```diff
 +# do not run ifdown while connected over ssh!
 -ifup -a
 -ifdown -a
@@ -158,7 +158,7 @@ ip address from the bridged network. **It is commands for edministrators.**
 -access denied
 ```
 Access to administrators rights
-```diff 
+```diff
 -marta@marta-ubuntu:~$ ifup -a
 ifup: failed to open lockfile /run/network/ifstate.lo: Permission denied
 -marta@marta-ubuntu:~$ sudo -i
@@ -175,7 +175,7 @@ exit
 * man pages 
 
 ** man $command
-```diff 
+```diff
 -marta@marta-ubuntu:~$ man uname
 UNAME(1)                         User Commands                        UNAME(1)
 
@@ -194,7 +194,7 @@ DESCRIPTION
 
 ```
 ** man -k (apropos)
-```diff 
+```diff
 -marta@marta-ubuntu:~$ man -k help
 or
 -marta@marta-ubuntu:~$ man apropos help
@@ -264,20 +264,20 @@ wordfree (3)         - perform word expansion like a posix-shell
 
 ```
 *** whatis
-```diff 
+```diff
 -marta@marta-ubuntu:~$ whatis uname
 uname (2)            - get name and information about current kernel
 uname (1)            - print system information
 
 ```
 ** whereis
-```diff 
+```diff
 -marta@marta-ubuntu:~$ whereis python
 python: /usr/bin/python2.7-config /usr/bin/python2.7 /usr/bin/python3.5m-config /usr/bin/python3.5 /usr/bin/python3.5-config /usr/bin/python /usr/bin/python3.5m /usr/lib/python2.7 /usr/lib/python3.5 /etc/python3.4 /etc/python2.7 /etc/python3.5 /etc/python /usr/local/lib/python2.7 /usr/local/lib/python3.5 /usr/include/python2.7 /usr/include/python3.5 /usr/include/python3.5m /usr/share/python /usr/share/man/man1/python.1.gz
 
 ```
 ** man sections
-```diff 
+```diff
 +from man man
 SECTION  directive  in
        /etc/manpath.config),  and  to  show only the first page found, even if
@@ -310,7 +310,7 @@ screenshot explains how to open the man page in the correct section.
 
 ```
 *** man man 
-```diff 
+```diff
 -marta@marta-ubuntu:~$ man man
 MAN(1)                        Manual pager utils                        MAN(1)
 
@@ -344,12 +344,12 @@ DESCRIPTION
 
 ** working with directories 
 *** pwd
-```diff 
+```diff
 -marta@marta-ubuntu:~$ pwd
 /home/marta
 ```
 *** cd
-```diff 
+```diff
 -marta@marta-ubuntu:~$ pwd
 /home/marta
 -marta@marta-ubuntu:~$ cd /etc
@@ -365,7 +365,7 @@ DESCRIPTION
 
 ```
 ** absolute and relative paths 
-```diff 
+```diff
 -marta@marta-ubuntu:~$ pwd
 /home/marta
 -marta@marta-ubuntu:~$ cd /etc/vim
@@ -379,7 +379,7 @@ To complete the name of directory of file, simply press Tab....
 
 *** ls
 Look at backspaces for spaces in directory names.
-```diff 
+```diff
 -marta@marta-ubuntu:~$ cd IOS\ 655\ Python\ a\ Bash/
 -marta@marta-ubuntu:~/IOS 655 Python a Bash$ ls
 admin_manual.pdf
@@ -401,7 +401,7 @@ drwxrwxr-x 2 marta marta 4,0K úno 13 12:25 Biopython
 
 ```
 *** mkdir
-```diff 
+```diff
 -marta@marta-ubuntu:~$ mkdir test_directory
 -marta@marta-ubuntu:~$ ls -lh |grep test_directory
 drwxrwxr-x  2 marta marta 4,0K úno 13 19:33 test_directory
@@ -417,7 +417,7 @@ subsubdirectory
 
 ```
 *** rmdir
-```diff 
+```diff
 -rmdir test_directory/
 rmdir: failed to remove 'test_directory/': Directory not empty
 -rmdir -p test_directory/
@@ -450,7 +450,7 @@ and dir2 is a subdirectory from dir1 ).
 
 ## working with files 
 *** all files are case sensitive
-```diff 
+```diff
 -marta@marta-ubuntu:/$ pwd
 /
 -marta@marta-ubuntu:/$ cd ~
@@ -472,7 +472,7 @@ throughout this course that everything on Linux is a file.
 
 *** file
 Tells file type, never mind the end of file.
-```diff 
+```diff
 -marta@marta-ubuntu:~$ file m.txt marta.py unnamed.jpg 
 m.txt:       ASCII text
 marta.py:    Python script, ASCII text executable
@@ -497,9 +497,9 @@ exit
 marta@marta-ubuntu:~$ 
 ```
 
-*** touch 
+*** touch
 File creation
-```diff 
+```diff
 -marta@marta-ubuntu:~$ touch madonna
 -marta@marta-ubuntu:~$ file madonna 
 madonna: empty
@@ -516,7 +516,7 @@ you use rm to remove a file, the file is gone. Therefore, be careful when removi
 **confirmation flag -i**
 or use alias
 
-```diff 
+```diff
 -marta@marta-ubuntu:~$ alias rm="rm -i"
 -marta@marta-ubuntu:~$ rm Mad* mad*
 rm: remove regular empty file 'Madonna'? y
@@ -531,12 +531,12 @@ entire file system by accident.
 
 *** cp
 To copy a file, use `cp` with a source and a target argument.
-```diff 
+```diff
 -marta@marta-ubuntu:~$ touch madonna
 -marta@marta-ubuntu:~$ cp madonna Madonna
 ```
 If the target is a directory, then the source files are copied to that **target directory**.
-```diff 
+```diff
 -marta@marta-ubuntu:~$ cd IOS\ 655\ Python\ a\ Bash/
 -marta@marta-ubuntu:~/IOS 655 Python a Bash$ cp ../madonna .
 -marta@marta-ubuntu:~/IOS 655 Python a Bash$ ls madonna 
@@ -544,7 +544,7 @@ madonna
 ```
 To copy complete directories, use `cp -r` (the -r option forces recursive copying of all files
 in all subdirectories).
-```diff 
+```diff
 -marta@marta-ubuntu:~$ cp -r Pictures/ Pictures1
 -marta@marta-ubuntu:~$ ls Pictures
 Wallpapers
@@ -557,12 +557,12 @@ Wallpapers
 ```
 You can also use cp to copy multiple files into a directory. In this case, **the last argument**
 **(a.k.a. the target) must be a directory**.
-```diff 
+```diff
 -marta@marta-ubuntu:~$ cp madonna Madonna Pictures1/
 -marta@marta-ubuntu:~$ cp madonna Madonna ./Pictures1/
 ```
 To prevent `cp -i` from overwriting existing files, use the -i for interactive option.
-```diff 
+```diff
 -marta@marta-ubuntu:~$ alias cp='cp -i'
 -marta@marta-ubuntu:~$ cp madonna Madonna ./Pictures1/
 cp: overwrite './Pictures1/madonna'? y
@@ -573,7 +573,7 @@ cp: overwrite './Pictures1/Madonna'? y
 Use mv to rename or move to another directory.
 **Rename files or directories** -  directory is with **d**
 Confirmation `mv -i`
-```diff 
+```diff
 -marta@marta-ubuntu:~$ ls -l
 total 39452
 drwxr-xr-x  2 marta marta     4096 pro 15 20:59 Desktop
@@ -585,7 +585,7 @@ drwxr-xr-x  3 marta marta     4096 úno 13 15:39 Downloads
 
 ```
 *** rename on Debian/Ubuntu
-```diff 
+```diff
 marta@marta-ubuntu:~$ rename 's/\.txt/\.png/' m*.txt
 marta@marta-ubuntu:~$ ls m*
 madonna  marta.py  mm.png  m.png
@@ -625,7 +625,7 @@ amarta.txt  b33.png  c43.txt  d53.txt  mm.png  m.png  w.txt  ww.txt
 For easier handling with files and directories, install **Krusader**
 ![Krusader for easy handling with files and directories](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/krusader.png)
 
-```diff 
+```diff
 -marta@marta-ubuntu:~$ sudo apt-get install krusader
 [sudo] password for marta: 
 Reading package lists... Done
@@ -638,7 +638,7 @@ Reading state information... Done
 *** mv
 ## Shell variables 
 
-```diff 
+```diff
 -marta@marta-ubuntu:~$ echo This is the $SHELL shell
 This is the /bin/bash shell
 
@@ -693,7 +693,7 @@ u=user
 g=group
 o=others
 
-```diff 
+```diff
 -marta@marta-ubuntu$ ls -l Mad* mad*
 rwxr-xr-- 1 marta marta 0 úno 14 08:46 madonna
 rwxr-xr-- 1 marta marta 0 úno 14 08:46 Madonna
