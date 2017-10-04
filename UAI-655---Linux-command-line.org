@@ -8,7 +8,8 @@ Because the target of the course is Python - you do not need to know all, we go 
 *** password: Aa123456
 
 ```diff 
--`Ctrl Alt t` start terminal
+to start terminal
+-Ctrl Alt t 
 ```
 We will play only with the command line.
 
