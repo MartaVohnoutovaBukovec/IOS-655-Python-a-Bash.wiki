@@ -1,4 +1,4 @@
-## Welcome to the IOS-655-Python-a-Bash wiki!
+## Welcome to the IOS-655-Python-a-Bash wiki year winter 2017!
 
 ## The deadline for credits is 18th May 2017. I will be in my office all day. The condition for credits is sufficient attendance and 80% of homeworks. [The situation you can check here.](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/wiki/Homeworks-and-presence)
 
