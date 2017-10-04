@@ -1,5 +1,4 @@
 * Homeworks
-** The rest credits e.g. Tetiana will be written directly before exam
 *** Read it and send me it to my email `marta.vohnoutova@gmail.com` or `mvohnoutova@jcu.cz`
 
 *** Homework 1 - quite easy bigdigits.py 
