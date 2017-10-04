@@ -275,6 +275,9 @@ wordfree (3)         - perform word expansion like a posix-shell
 - marta@marta-ubuntu:~$ wish
 % exit
 
+- marta@marta-ubuntu:~$ printenv
+- marta@marta-ubuntu:~$ printenv | grep LS
+
 ```
 *** whatis
 ```diff
