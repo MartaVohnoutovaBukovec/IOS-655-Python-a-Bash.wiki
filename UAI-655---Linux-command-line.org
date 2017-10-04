@@ -210,8 +210,7 @@ DESCRIPTION
 ** man -k (apropos)
 ```diff
 -marta@marta-ubuntu:~$ man -k help
-or
--marta@marta-ubuntu:~$ man apropos help
+
 AptPkg::hash (3pm)   - a helper class for implementing tied hashes
 cifs.idmap (8)       - Userspace helper for mapping ids for Common Internet F...
 cifs.upcall (8)      - Userspace upcall helper for Common Internet File Syste...
