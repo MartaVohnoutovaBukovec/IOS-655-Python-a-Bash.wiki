@@ -54,6 +54,20 @@ drwxr-xr-x  2 marta     4096 pro 15 20:59 Documents
 drwxr-xr-x  3 marta     4096 úno 13 13:51 Downloads
 -rw-r--r--  1 marta     8980 pro 15 20:48 examples.desktop
 
+-marta@marta-ubuntu:~$ ls -lah | grep "txt\|py"
+
+-rw-rw-r--  1 marta marta  811 bře 31  2017 2html.py
+-rw-rw-r--  1 marta marta    0 úno 14  2017 amarta.txt
+-rw-rw-r--  1 marta marta    0 úno 14  2017 c43.txt
+-rw-rw-r--  1 marta marta  781 bře 31  2017 csv2html_marta.py
+-rw-rw-r--  1 marta marta    0 úno 14  2017 d53.txt
+-rw-rw-r--  1 marta marta 400K dub  6 11:06 dictionary.txt
+-rw-rw-r--  1 marta marta  437 dub  3  2017 duck_cipher.py
+-rw-------  1 marta marta  35K kvě 23 13:25 encrmessage.txt_0.odt
+-rw-rw-r--  1 marta marta 4,0K bře 29  2017 geohashing 2.0 u Strapole.txt
+-rw-rw-r--  1 marta marta   78 dub 19 19:01 .~lock.studentcipher.txt#
+-rw-rw-r--  1 marta marta   47 úno 17  2017 marta.py
+
 -marta@marta-ubuntu:~$ pwd
 /home/marta
 
