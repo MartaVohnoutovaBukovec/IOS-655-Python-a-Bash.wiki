@@ -3,14 +3,14 @@
 This is a course UAI 655 Python and Bash course for bioinformatics - beginners.
 The pages you can read or download study material is here [UAI 655](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/tree/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master).
 
-**Contact of Marta**
+* Contact of Marta
 * Marta Vohnoutova
 * mobile: 00420 737 204288
 * email: marta.vohnoutova@gmail.com or mvohnoutova@jcu.cz 
 * data box: 86idu8n 
 * skype: vohnoutova
 
-**Contact of Vineet**
+* Contact of Vineet
 * Vineet Gokhale
 * mobile: 00420 775 930092
 * email: vineet.goki@gmail.com 
