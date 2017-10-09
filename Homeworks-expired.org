@@ -1,4 +1,4 @@
-* Homeworks
+* Homeworks expired
 *** Read it and send me it to my email `marta.vohnoutova@gmail.com` or `mvohnoutova@jcu.cz`
 
 *** Homework 1 - quite easy bigdigits.py 
