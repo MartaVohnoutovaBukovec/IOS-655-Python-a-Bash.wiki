@@ -11,4 +11,28 @@ You must put here 80% of all homeworks which are not marked "voluntary".
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hw_challenge_input.csv][The csv input file, delimiter is semicolon,, is here.]]
 
+# Homeworks for UAI 735I
+
+Create the directory _homework_ under your home directory. Homeworks named /hwnumberyour_account.py/ (e.g. hw5shalaf00.py) put into this directory. 
+You must put here 80% of all homeworks which are not marked "voluntary".
+
+*** Homework Challenge 999 - really difficult - voluntary  
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hw_challenge.jpg]]
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hw_challenge_input.csv][The csv input file, delimiter is semicolon, is here.]]
+
+The task is: Make a python program which can take a csv file of this structure and print on the screen solved 9x9 sudoku. The rules are:
+
+* CSV input: e.g. A1;A2;A3;B3;17 means the sum of fields A1+A2+A3+B3 = 17
+* The numbers in one sum are always unique. 
+* the rules for sudoku are numbers are from 1 to 9 and are unique in every 3x3 square and in all rows and all columns.
+
+To check the algorithm I will use another sudoku version and different csv input.
+If you make the Challenge Python Program, you pass all my requirements and can come to the exam directly.
+
+
+
+
+
 
