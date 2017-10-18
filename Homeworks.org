@@ -1,8 +1,12 @@
 # Homeworks for UAI 735I
 
-*** Create the directory _homework_ under your home directory. Homeworks named hwnumberyour_account.py (e.g. hw5shalaf00.py) put into this directory.
+Create the directory _homework_ under your home directory. Homeworks named /hwnumberyour_account.py/ (e.g. hw5shalaf00.py) put into this directory. 
+You must put here 80% of all homeworks which are not marked "voluntary".
 
 *** Homework Challenge 999 - really difficult - voluntary  
 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hw_challenge.jpg]]
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hw_challenge_input.csv][The csv input file, delimiter is semicolon,, is here.]]
 
 
