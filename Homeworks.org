@@ -13,7 +13,7 @@ E.g. random number is 8756 and sum is 8+7+5+6 = 26 => 2+6 = 8. Sum is 8.
 ```diff
 (i) Input two integers from the keyboard (for example 1 and 3)
 
-(ii) Print the output of their division (1 over 3)
+(ii) Print the output of their division (smaller over bigger)
 
 (iii) Convert the output in step (ii) to a higher precision quantity
 
