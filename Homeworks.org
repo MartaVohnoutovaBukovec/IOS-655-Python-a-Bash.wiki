@@ -3,7 +3,7 @@
 Create the directory _homework_ under your home directory. Homeworks named /hwnumberyour_account.py/ (e.g. hw5shalaf00.py) put into this directory. 
 You must put here 80% of all homeworks which are not marked "voluntary".
 
-*** Homework 1: Sum of digits of a 4-digit integer
+*** Homework 1: Sum of digits of a 4-digit integer - easy - obligatory
 
 *** Homework Challenge 999 - really difficult - voluntary  
 
