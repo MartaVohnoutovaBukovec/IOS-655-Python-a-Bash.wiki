@@ -19,7 +19,19 @@ E.g. random number is 8756 and sum is 8+7+5+6 = 26 => 2+6 = 8. Sum is 8.
 
 (iv) Reconvert the output in Step (iii) to the precision of output in Step (ii)
 ```
+*** Homework 3: Number bases - print code - easy - obligatory
+```diff
+(i) You have a word "femalewolf". 
 
+(ii) This word is the number of 36-number-base
+
+(iii) Convert it into the number of 10-number base.
+
+(iv) Puth the particular digits of this numbers into the following formula: 
+n[0])*n[3]*n[6]*n[9]*n[10]*n[11]
+
+(v) Print out the result (number of three digits) 
+```
 
 *** Homework Challenge 999 - really difficult - voluntary  
 
