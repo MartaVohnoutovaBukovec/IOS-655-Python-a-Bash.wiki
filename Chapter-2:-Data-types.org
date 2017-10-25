@@ -296,8 +296,8 @@ If we need more sophisticated formatting and more escape sequences - use
 *** Raw formatting
 ```diff
 ->>> phone2 = re.compile(r"^((?:[(]\d+[)])?\s*\d+(?:-\d+)?)$")
-->>> phone2
-re.compile('^((?:[(]\\d+[)])?\\s*\\d+(?:-\\d+)?)$')
+->>> print(phone2.pattern)
+'^((?:[(]\d+[)])?\s*\d+(?:-\d+)?)$'
 ->>> type(phone2)
 <class '_sre.SRE_Pattern'>
 ->>> 
