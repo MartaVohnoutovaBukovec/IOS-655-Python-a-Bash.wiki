@@ -3,13 +3,13 @@
 Create the directory _homework_ under your home directory. Homeworks named /hwnumberyour_account.py/ (e.g. hw5shalaf00.py) put into this directory. 
 You must put here 80% of all homeworks which are not marked "voluntary".
 
-*** Homework 1: Sum of digits of a 4-digit integer - easy - obligatory
+*** Homework 1: Sum of digits of a 4-digit integer - easy - obligatory (deadline 2nd November 2017)
 ```diff
 Create a python program which creates a random 4-digit integer, and adds up all the digits until the result is a 1-digit integer. Print the random number and the sum.
 E.g. random number is 8756 and sum is 8+7+5+6 = 26 => 2+6 = 8. Sum is 8.
 ```
 
-*** Homework 2: Division of integers with pre-defined precision - easy - obligatory
+*** Homework 2: Division of integers with pre-defined precision - easy - obligatory (deadline 2nd November 2017)
 ```diff
 (i) Input two integers from the keyboard (for example 1 and 3)
 
@@ -19,7 +19,7 @@ E.g. random number is 8756 and sum is 8+7+5+6 = 26 => 2+6 = 8. Sum is 8.
 
 (iv) Reconvert the output in Step (iii) to the precision of output in Step (ii)
 ```
-*** Homework 3: Number bases - print code - easy - obligatory
+*** Homework 3: Number bases - print code - easy - obligatory (deadline 9th November 2017)
 ```diff
 (i) You have a word "femalewolf". 
 
@@ -33,7 +33,7 @@ n[0]*n[3]*n[6]*n[9]*n[10]*n[11]
 (v) Print out the result (number of three digits) 
 ```
 
-*** Homework Challenge 999 - really difficult - voluntary  
+*** Homework Challenge 999 - really difficult - voluntary (no deadline)
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/hw_challenge.jpg]]
 
