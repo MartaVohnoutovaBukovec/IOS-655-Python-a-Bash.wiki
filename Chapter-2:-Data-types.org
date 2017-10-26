@@ -172,7 +172,7 @@ Decimal('3.1415926535898')
 |math.degrees(r) |Converts float r from radians to degrees|
 |math.e| The constant e; approximately 2.718 281 828 459 045 1|
 |math.exp(x)| Returns e x , i.e., math.e ** x|
-|math.fabs(x) |Returns \| x \|, i.e., the absolute value of x as a float|
+|math.fabs(x) |Returns the absolute value of x as a float|
 |math.factorial(x) |Returns x!|
 |math.floor(x) |Returns ⎣ x ⎦ , i.e., the largest integer less than or equal to x as an int|
 |math.fmod(x, y) |Produces the modulus (remainder) of dividing x by y ; this produces better results than % for float s|
