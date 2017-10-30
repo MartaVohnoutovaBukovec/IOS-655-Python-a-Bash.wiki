@@ -15,9 +15,9 @@ E.g. random number is 8756 and sum is 8+7+5+6 = 26 => 2+6 = 8. Sum is 8.
 
 (ii) Print the output of their division (smaller over bigger)
 
-(iii) Convert the output in step (ii) to Decimal precision
+(iii) Convert the output in step (ii) to Decimal precision using the function Decimal() 
 
-(iv) Reconvert the output in Step (iii) to the precision of output in Step (ii)
+(iv) Reconvert the output in Step (iii) to the precision of output in Step (ii) using the function round()
 ```
 *** Homework 3: Number bases - print code - easy - obligatory (deadline 9th November 2017)
 ```diff
