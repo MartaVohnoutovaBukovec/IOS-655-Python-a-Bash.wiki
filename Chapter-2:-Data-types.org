@@ -176,12 +176,12 @@ Decimal('3.1415926535898')
 |math.factorial(x) |Returns x!|
 |math.floor(x) |Returns ⎣ x ⎦ , i.e., the largest integer less than or equal to x as an int|
 |math.fmod(x, y) |Produces the modulus (remainder) of dividing x by y ; this produces better results than % for float s|
-|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float ) and e the exponent (as an int ) so, x = m × 2 ; see math.ldexp()|
+|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, x = m × 2^n ; see math.ldexp()|
 |math.fsum(i) |Returns the sum of the values in iterable i as a float|
 |math.hypot(x, y) |Returns √ x 2 + y 2 18 ➤|
 |math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
 |math.isnan(x) |Returns True if float x is nan (“not a number”)|
-|math.ldexp(m, e) |Returns m × 2 ; effectively the inverse of math.frexp()|
+|math.ldexp(m, n) |Returns m × 2^n ; effectively the inverse of math.frexp()|
 |math.log(x, b) |Returns log b x; b is optional and defaults to math.e|
 |math.log10(x)| Returns log 10 x|
 |math.log1p(x) |Returns log e (1 + x); accurate even when x is close to 0|
