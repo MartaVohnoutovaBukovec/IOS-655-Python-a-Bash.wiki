@@ -221,7 +221,6 @@ Higher precision. Imported module, try _dir(decimal)_
 ```diff
 ->>> import decimal as d
 ->>> import math
-->>> from decimal import Decimal as d
 ->>> m.pi
 3.141592653589793
 ->>> d.Decimal(math.pi)
