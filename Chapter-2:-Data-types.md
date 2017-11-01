@@ -178,7 +178,7 @@ Decimal('3.1415926535898')
 |math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, 
 x = m×2<sup>n</sup> ; see math.ldexp()|
 |math.fsum(i) |Returns the sum of the values in iterable i as a float|
-|math.hypot(x, y) |Returns \sqrt{x<sup>2</sup> + y<sup>2</sup>}|
+|math.hypot(x, y) |Returns $\sqrt{x<sup>2</sup> + y<sup>2</sup>}$|
 |math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
 |math.isnan(x) |Returns True if float x is nan (“not a number”)|
 |math.ldexp(m, n) |Returns m×2<sup>n</sup>; effectively the inverse of math.frexp()|
