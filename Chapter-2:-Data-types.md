@@ -102,7 +102,7 @@ coding
 |-------------------|---------------------------------------------------------------------------------------|
 |i ^ j| Bitwise XOR (exclusive or) of i and j|
 |i & j| Bitwise AND of i and j|
-|i << j| Shifts i left by j bits; like i * (2 ** j) without overflow checking|
+|i << j| Shifts i left by j bits; like i * (2 <sup>j</sup>) without overflow checking|
 |i >> j| Shifts i right by j bits; like i // (2 ** j) without overflow checking|
 |~i| Inverts i ’s bits|
 
