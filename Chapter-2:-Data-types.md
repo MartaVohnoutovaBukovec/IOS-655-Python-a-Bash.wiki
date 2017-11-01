@@ -190,7 +190,7 @@ Decimal('3.1415926535898')
 |math.radians(d) |Converts float d from degrees to radians|
 |math.sin(x) |Returns the sine of x in radians|
 |math.sinh(x)| Returns the hyperbolic sine of x in radians|
-|math.sqrt(x) |Returns √ x|
+|math.sqrt(x) |Returns square root of x|
 |math.tan(x)| Returns the tangent of x in radians|
 |math.tanh(x) |Returns the hyperbolic tangent of x in radians|
 |math.trunc(x) |Returns the whole part of x as an int ; same as int(x)|
