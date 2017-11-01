@@ -165,12 +165,12 @@ Decimal('3.1415926535898')
 |math.atan2(y, x) |Returns the arc tangent of y / x in radians|
 |math.atanh(x) |Returns the arc hyperbolic tangent of x in radians|
 |math.ceil(x) |Returns ⎡ x ⎤ , i.e., the smallest integer greater than or equal to x as an int|
-|math.copysign(x,y) |Returns x with y ’s sign|
+|math.copysign(x,y) |Returns x with y's sign|
 |math.cos(x) |Returns the cosine of x in radians|
 |math.cosh(x) |Returns the hyperbolic cosine of x in radians|
 |math.degrees(r) |Converts float r from radians to degrees|
 |math.e| The constant e; approximately 2.718 281 828 459 045 1|
-|math.exp(x)| Returns e x , i.e., math.e<sup>x</sup>|
+|math.exp(x)| Returns e<sup>x</sup>|
 |math.fabs(x) |Returns the absolute value of x as a float|
 |math.factorial(x) |Returns x!|
 |math.floor(x) |Returns ⎣ x ⎦ , i.e., the largest integer less than or equal to x as an int|
@@ -178,10 +178,10 @@ Decimal('3.1415926535898')
 |math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, 
 x = m×2<sup>n</sup> ; see math.ldexp()|
 |math.fsum(i) |Returns the sum of the values in iterable i as a float|
-|math.hypot(x, y) |Returns sqrt{x**2 + y**2}|
+|math.hypot(x, y) |Returns \sqrt{x<sup>2</sup> + y<sup>2</sup>}|
 |math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
 |math.isnan(x) |Returns True if float x is nan (“not a number”)|
-|math.ldexp(m, n) |Returns m × 2**n; effectively the inverse of math.frexp()|
+|math.ldexp(m, n) |Returns m × 2<sup>n</sup>; effectively the inverse of math.frexp()|
 |math.log(x, b) |Returns log b x; b is optional and defaults to math.e|
 |math.log10(x)| Returns log 10 x|
 |math.log1p(x) |Returns log e (1 + x); accurate even when x is close to 0|
