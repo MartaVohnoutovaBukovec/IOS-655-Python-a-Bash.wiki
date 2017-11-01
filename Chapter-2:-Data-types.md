@@ -181,13 +181,13 @@ x = m×2<sup>n</sup> ; see math.ldexp()|
 |math.hypot(x, y) |Returns \sqrt{x<sup>2</sup> + y<sup>2</sup>}|
 |math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
 |math.isnan(x) |Returns True if float x is nan (“not a number”)|
-|math.ldexp(m, n) |Returns m × 2<sup>n</sup>; effectively the inverse of math.frexp()|
-|math.log(x, b) |Returns log b x; b is optional and defaults to math.e|
-|math.log10(x)| Returns log 10 x|
-|math.log1p(x) |Returns log e (1 + x); accurate even when x is close to 0|
-|math.modf(x) |Returns x ’s fractional and whole parts as two floats|
+|math.ldexp(m, n) |Returns m×2<sup>n</sup>; effectively the inverse of math.frexp()|
+|math.log(x, b) |Returns log x to the base b; b is optional and defaults to math.e|
+|math.log10(x)| Returns log x to the base 10|
+|math.log1p(x) |Returns log (1 + x) to the base e|
+|math.modf(x) |Returns x's fractional and whole parts as two floats|
 |math.pi |The constant π; approximately 3.141 592 653 589 793 1|
-|math.pow(x, y) |Returns x y as a float|
+|math.pow(x, y) |Returns x<sup>y</sup> as a float|
 |math.radians(d) |Converts float d from degrees to radians|
 |math.sin(x) |Returns the sine of x in radians|
 |math.sinh(x)| Returns the hyperbolic sine of x in radians|
