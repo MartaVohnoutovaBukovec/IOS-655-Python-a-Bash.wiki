@@ -175,8 +175,7 @@ Decimal('3.1415926535898')
 |math.factorial(x) |Returns x!|
 |math.floor(x) |Returns ⎣ x ⎦ , i.e., the largest integer less than or equal to x as an int|
 |math.fmod(x, y) |Produces the modulus (remainder) of dividing x by y ; this produces better results than % for float s|
-|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, 
-x = m×2<sup>n</sup> ; see math.ldexp()|
+|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, x= m×2<sup>n</sup> ; see math.ldexp()|
 |math.fsum(i) |Returns the sum of the values in iterable i as a float|
 |math.hypot(x, y) |Returns square root of x<sup>2</sup> + y<sup>2</sup>|
 |math.isinf(x) |Returns True if float x is ± inf (± ∞)|
