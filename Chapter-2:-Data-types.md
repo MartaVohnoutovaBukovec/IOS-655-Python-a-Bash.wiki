@@ -99,11 +99,10 @@ coding
 |Syntax |Description|
 |-------------------|---------------------------------------------------------------------------------------|
 |i \| j | Bitwise OR of int i and int j ; negative numbers are assumed to be represented using 2’s complement|
-|-------------------|---------------------------------------------------------------------------------------|
 |i ^ j| Bitwise XOR (exclusive or) of i and j|
 |i & j| Bitwise AND of i and j|
 |i << j| Shifts i left by j bits; like i * (2 <sup>j</sup>) without overflow checking|
-|i >> j| Shifts i right by j bits; like i // (2 ** j) without overflow checking|
+|i >> j| Shifts i right by j bits; like i // (2<sup>j</sup>) without overflow checking|
 |~i| Inverts i ’s bits|
 
 *** Boolean
@@ -171,12 +170,13 @@ Decimal('3.1415926535898')
 |math.cosh(x) |Returns the hyperbolic cosine of x in radians|
 |math.degrees(r) |Converts float r from radians to degrees|
 |math.e| The constant e; approximately 2.718 281 828 459 045 1|
-|math.exp(x)| Returns e x , i.e., math.e ** x|
+|math.exp(x)| Returns e x , i.e., math.e<sup>x</sup>|
 |math.fabs(x) |Returns the absolute value of x as a float|
 |math.factorial(x) |Returns x!|
 |math.floor(x) |Returns ⎣ x ⎦ , i.e., the largest integer less than or equal to x as an int|
 |math.fmod(x, y) |Produces the modulus (remainder) of dividing x by y ; this produces better results than % for float s|
-|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, x = m × 2**n ; see math.ldexp()|
+|math.frexp(x)| Returns a 2-tuple with the mantissa (as a float) and n the exponent (as an int) so, 
+x = m×2<sup>n</sup> ; see math.ldexp()|
 |math.fsum(i) |Returns the sum of the values in iterable i as a float|
 |math.hypot(x, y) |Returns sqrt{x**2 + y**2}|
 |math.isinf(x) |Returns True if float x is ± inf ( ± ∞)|
