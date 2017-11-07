@@ -219,13 +219,16 @@ County Starks has ruler Eddard Stark and has 5 children
 
 ->>> b=[chr(i) for i in range(ord("A"),ord("Z"))]
 ->>> b
-['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y']
+['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P',
+'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y']
 ->>> b=[chr(i) for i in range(ord("A"),ord("Z")+1)]
 ->>> b
-['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P',
+'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
 ->>> b.reverse()
 ->>> b
-['Z', 'Y', 'X', 'W', 'V', 'U', 'T', 'S', 'R', 'Q', 'P', 'O', 'N', 'M', 'L', 'K', 'J', 'I', 'H', 'G', 'F', 'E', 'D', 'C', 'B', 'A']
+['Z', 'Y', 'X', 'W', 'V', 'U', 'T', 'S', 'R', 'Q', 'P', 'O', 'N', 'M', 'L', 'K',
+'J', 'I', 'H', 'G', 'F', 'E', 'D', 'C', 'B', 'A']
 ```
 *** List deletion
 Be aware. For mutable collections such as lists, del can be applied to individual items or slices—in both cases using the slice operator, [] . Deletion always removes only the object reference.
@@ -241,10 +244,12 @@ Be aware. For mutable collections such as lists, del can be applied to individua
 ['tiger', 'lion', 'w', 'i', 'l', 'd', ' ', 'c', 'a', 't', 'house cat', 'kuguar']
 ->>> l[2:2]=["wild cat"]
 ->>> l
-['tiger', 'lion', 'wild cat', 'w', 'i', 'l', 'd', ' ', 'c', 'a', 't', 'house cat', 'kuguar']
+['tiger', 'lion', 'wild cat', 'w', 'i', 'l', 'd', ' ', 'c', 'a', 't', 'house cat',
+'kuguar']
 ->>> l.insert(2,"cheeta")
 ->>> l
-['tiger', 'lion', 'cheeta', 'wild cat', 'w', 'i', 'l', 'd', ' ', 'c', 'a', 't', 'house cat', 'kuguar']
+['tiger', 'lion', 'cheeta', 'wild cat', 'w', 'i', 'l', 'd', ' ', 'c', 'a', 't',
+'house cat', 'kuguar']
 
 Wrong approach
 ->>> l=[(l.remove(l[i])) for i in range(len(l)) if len(l[i])==1]
@@ -327,11 +332,13 @@ Look at mighty Python
 ->>> codes = [s + z + c for s in "MF" for z in "SMLX" for c in "BGW"
 -if not (s == "F" and z == "X")]
 ->>> codes
-['MSB', 'MSG', 'MSW', 'MMB', 'MMG', 'MMW', 'MLB', 'MLG', 'MLW', 'MXB', 'MXG', 'MXW', 'FSB', 'FSG', 'FSW', 'FMB', 'FMG', 'FMW', 'FLB', 'FLG', 'FLW']
+['MSB', 'MSG', 'MSW', 'MMB', 'MMG', 'MMW', 'MLB', 'MLG', 'MLW', 'MXB', 'MXG', 'MXW',
+'FSB', 'FSG', 'FSW', 'FMB', 'FMG', 'FMW', 'FLB', 'FLG', 'FLW']
 ->>> 
 ```
 
-* Set Types
+**Set Types**
+
 A set type is a collection data type that supports the membership operator /( in )/, the size function /( len() )/, and is iterable. In addition, set types at least provide a /set.isdisjoint()/ method, and support for comparisons, as well as support for the bitwise operators (which in the context of sets are used for union, intersection, etc.). Python provides two built-in set types: the mutable /*set*/ type
 and the immutable /*frozenset*/ .
 
@@ -369,13 +376,15 @@ TypeError: 'set' object does not support indexing
 ->>> s
 {'house cat', 'e', 'tiger', 'wild cat', 'cheeta', 'kuguar', 'c', 'lion'}
 ->>> S|s  # union
-{0, 'house cat', -29, 7, ('x', 11), 'e', 'tiger', 913, 'sun', 'wild cat', frozenset({8, 4, 7}), 'cheeta', 'kuguar', 'lion', 'c', 'veil'}
+{0, 'house cat', -29, 7, ('x', 11), 'e', 'tiger', 913, 'sun', 'wild cat', frozenset({8, 4, 7}),
+'cheeta', 'kuguar', 'lion', 'c', 'veil'}
 ->>> S&s # intersection
 {'lion'}
 ->>> S-s # difference
 {0, -29, 7, ('x', 11), 913, 'sun', frozenset({8, 4, 7}), 'veil'}
 ->>> S^s # symmetric difference
-{0, 'house cat', -29, 7, ('x', 11), 'e', 'tiger', 913, 'sun', 'wild cat', frozenset({8, 4, 7}), 'cheeta', 'kuguar', 'c', 'veil'}
+{0, 'house cat', -29, 7, ('x', 11), 'e', 'tiger', 913, 'sun', 'wild cat', frozenset({8, 4, 7}),
+'cheeta', 'kuguar', 'c', 'veil'}
 >>> 
 
 ```
@@ -388,7 +397,7 @@ TypeError: 'set' object does not support indexing
 
 
 ```
-** Set Methods and Operators
+***Set Methods and Operators
 |Syntax | Description |
 |-----------------|------------------------------------------------------------------|
 |s.add(x) |Adds item x to set s if it is not already in s|
