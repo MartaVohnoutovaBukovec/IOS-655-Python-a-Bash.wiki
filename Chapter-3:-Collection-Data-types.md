@@ -172,7 +172,10 @@ County Starks has ruler Eddard Stark and has 5 children
 ->>> a
 'I'
 ->>> b
-[' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n', ' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e', 's', ' ', 't', 'o', ' ', 's', 'i', 't', 'Tyrion Lanister']
+[' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r', ' ', 'n',
+'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ', 'o', 'n',
+' ', 't', 'h', 'e', ' ', 'm', 'a', 't', ' ', 's', 'h', 'e', ' ', 'l', 'o', 'v', 'e',
+'s', ' ', 't', 'o', ' ', 's', 'i', 't', 'Tyrion Lanister']
 
 ->>> a, *b, c = "Charles Philip Arthur George Windsor".split(" ")
 ->>> a
