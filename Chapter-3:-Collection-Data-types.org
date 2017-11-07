@@ -273,6 +273,16 @@ another approach
 ->>> l
 ['tiger', 'lion', 'cheeta', 'wild cat', 'house cat', 'kuguar']
 ->>> 
+
+->>>test = list(range(15))
+
+->>>for entry in test:
+->>>  test.remove(entry)
+
+->>>print(test)
+
+Guess the output.
+
 ```
 *** List Comprehensions
 Look at mighty Python
