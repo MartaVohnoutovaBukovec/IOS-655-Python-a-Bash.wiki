@@ -157,8 +157,7 @@ County Starks has ruler Eddard Stark and has 5 children
 ->>> l[0][60]
 'Tyrion Lanister'
 
-->>> l.append("County {0.house_name} has ruler {0.noble_name} {0.noble_surname}  
- and has {0.no_of_children} children".format(GoT))
+->>> l.append("County {0.house_name} has ruler {0.noble_name} {0.noble_surname} and has {0.no_of_children} children".format(GoT))
 ->>> l
 [['I', ' ', 'h', 'a', 'v', 'e', ' ', 'a', ' ', 'c', 'a', 't', ' ', 'h', 'e', 'r',
 ' ', 'n', 'a', 'm', 'e', ' ', 'i', 's', ' ', 'T', 'i', 't', ' ', 'a', 'n', 'd', ' ',
