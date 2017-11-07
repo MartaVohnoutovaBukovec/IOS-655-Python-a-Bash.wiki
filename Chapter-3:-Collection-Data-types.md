@@ -498,7 +498,7 @@ y corresponds to 2
 |---------------------|--------------------------------------------------------------------------|
 |d.clear()| Removes all items from dict d |
 |d.copy() |Returns a shallow copy of dict d 
-|d.fromkeys(s, v) |Returns a dict whose keys are the items in sequence s and whose values are None or v if v is given Shallow and deep copying|
+|d.fromkeys(s, v) |Returns a dict whose keys are the items in sequence s and whose values are None or v if v is given|
 |d.get(k) |Returns key k ’s associated value, or None if k isn’t in dict d ➤ 146|
 |d.get(k, v) |Returns key k ’s associated value, or v if k isn’t in dict d |
 |d.items() |Returns a view of all the (key, value) pairs in dict d |
