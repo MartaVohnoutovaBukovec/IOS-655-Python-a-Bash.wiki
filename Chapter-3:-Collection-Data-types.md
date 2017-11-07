@@ -462,7 +462,7 @@ When iterated, unordered mapping types provide their items in an arbitrary order
 
 Only hashable objects may be used as dictionary keys, so immutable data types such as float , frozenset , int , str , and tuple can be used as dictionary keys, but mutable types such as dict , list , and set cannot. On the other hand, each key’s associated value can be an object reference referring to an object of any type, including numbers, strings, lists, sets, dictionaries, functions, and so on.
 
-** Dictionaries
+**Dictionaries**
 A dict is an unordered collection of zero or more key–value pairs whose keys are object references that refer to hashable objects, and whose values are object references referring to objects of any type. Dictionaries are mutable, so we can easily add or remove items, but since they are unordered they have no notion of index position and so cannot be sliced or strided.
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/dictionary.png]]
 ```diff
@@ -492,7 +492,8 @@ x corresponds to 1
 z corresponds to 3
 y corresponds to 2
 ```
-*** Built-in Dictionary Functions and Methods
+**Built-in Dictionary Functions and Methods**
+
 |Syntax| Description|
 |---------------------|--------------------------------------------------------------------------|
 |d.clear()| Removes all items from dict d |
@@ -509,7 +510,7 @@ y corresponds to 2
 |d.update(a) |Adds every (key, value) pair from a that isn’t in dict d to d , and for every key that is in both d and a , replaces the corresponding value in d with the one in a — a can be a dictionary, an iterable of (key, value) pairs, or keyword arguments| 
 |d.values() |Returns a view of all the values in dict d|
 
-*** Dictionary functions −
+**Dictionary functions** −
 
 |S.No.	|Function  |Description|
 |--------|--------------------|-------------------------------------------------------------------------|
@@ -564,6 +565,7 @@ prices = {
 }
 
 # Find min and max price
+
 min_price = min(zip(prices.values(), prices.keys()))
 max_price = max(zip(prices.values(), prices.keys()))
 
@@ -711,7 +713,7 @@ if name.endswith(".tif") or name.endswith(".jpg")}
 
 ```
 
-*** Default Dictionaries
+**Default Dictionaries**
 Default dictionaries are dictionaries—they have all the operators and methods that dictionaries provide. What makes default dictionaries different from plain dictionaries is the way they handle missing keys; in all other respects they behave identically to dictionaries. (In object-oriented terms, defaultdict is a subclass of dict).
 
 ```diff
@@ -763,7 +765,7 @@ result
 ```
 The words default dictionary will never raise a KeyError . If we were to write x = words["xyz"] and there was no item with key "xyz" , when the access is attempted and the key isn’t found, the default dictionary will immediately create a new item with key "xyz" and value 0 (by calling int() ), and this value is what will be assigned to x.
 
-*** Ordered Dictionaries
+**Ordered Dictionaries**
 
 The ordered dictionaries type— collections.OrderedDict —was introduced with Python 3.1 in fulfillment of PEP 372. Ordered dictionaries can be used as drop-in replacements for unordered dict s because they provide the same API. The difference between the two is that ordered dictionaries store their items in
 the order in which they were inserted—a feature that can be very convenient.
@@ -861,6 +863,7 @@ see
 
 ```
 ** Common Iterable Operators and Functions
+
 |Syntax |Description|
 |--------------------|---------------------------------------------------------------------------|
 |s + t |Returns a sequence that is the concatenation of sequences s and t| 
