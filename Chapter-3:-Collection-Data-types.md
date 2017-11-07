@@ -1,4 +1,4 @@
-* Sequence Types
+**Sequence Types**
 A sequence type is one that supports the membership operator ( in ), the size
 function ( len() ), slices ( [] ), and is iterable. 
 Python provides five built-in sequence types: 
@@ -397,7 +397,8 @@ TypeError: 'set' object does not support indexing
 
 
 ```
-***Set Methods and Operators
+**Set Methods and Operators**
+
 |Syntax | Description |
 |-----------------|------------------------------------------------------------------|
 |s.add(x) |Adds item x to set s if it is not already in s|
