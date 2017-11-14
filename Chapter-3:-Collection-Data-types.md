@@ -329,8 +329,8 @@ Guess the output.
 *** List Comprehensions
 Look at mighty Python
 ```diff
-->>> codes = [s + z + c for s in "MF" for z in "SMLX" for c in "BGW"
--if not (s == "F" and z == "X")]
+->>> codes = [g + s + c for g in "MF" for s in "SMLX" for c in "BGW"
+-if (g != "F" and s != "X")]
 ->>> codes
 ['MSB', 'MSG', 'MSW', 'MMB', 'MMG', 'MMW', 'MLB', 'MLG', 'MLW', 'MXB', 'MXG', 'MXW',
 'FSB', 'FSG', 'FSW', 'FMB', 'FMG', 'FMW', 'FLB', 'FLG', 'FLW']
