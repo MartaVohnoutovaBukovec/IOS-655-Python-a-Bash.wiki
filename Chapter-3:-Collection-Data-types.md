@@ -415,8 +415,8 @@ TypeError: 'set' object does not support indexing
 |s.remove(x) |Removes item x from set s , or raises a KeyError exception if x is not in s ; see also *set.discard()*|
 |s.symmetric_difference(t) or s ^ t |Returns a new set that has every item that is in set s and every item that is in set t , but excluding items that are in both sets|
 |s.symmetric_difference_update(t) or s ^= t|Makes set s contain the symmetric difference of itself and set t|
-|s.union(t) or s pipeline t |Returns a new set that has all the items in set s and all the items in set t that are not in set s|
-|s.update(t) or s pipeline= t| Adds every item in set t that is not in set s , to set s|
+|s.union(t) or s \| t |Returns a new set that has all the items in set s and all the items in set t that are not in set s|
+|s.update(t) or s \|= t| Adds every item in set t that is not in set s , to set s|
 
 Valid also for list...
 
