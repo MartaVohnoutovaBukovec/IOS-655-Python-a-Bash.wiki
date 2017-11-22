@@ -876,9 +876,9 @@ see
 |min(i, key) |Returns the smallest item in iterable i or the item with the smallest key(item) value if a key function is given|
 |range(start,stop,step)| Returns an integer iterator. With one argument ( stop ), the iterator goes from 0 to stop - 1; with two arguments ( start , stop ) the iterator goes from start to stop - 1; with three arguments it goes from start to stop - 1 in steps of step .|
 |reversed(i)|Returns an iterator that returns the items from iterator i in reverse order|
-|sorted(i,key,revere)|Returns a list of the items from iterator i in sorted order; key is used to provide DSU (Decorate, Sort, Undecorate) sorting.If reverse is True the sorting is done in reverse order.|
+|sorted(i,key,reverse)|Returns a list of the items from iterator i in sorted order; key is used to provide sorting mechanism.If reverse is True the sorting is done in reverse order.|
 |sum(i,start)|Returns the sum of the items in iterable i plus start (which defaults to 0); i may not contain strings|
-|zip(i1,..., iN)|Returns an iterator of tuples using the iterators i1 to iN ; see text|
+|zip(i1,..., iN)|Returns an iterator of tuples using the iterators i1 to iN|
 
 ** Copying Collections
 
