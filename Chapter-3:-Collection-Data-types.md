@@ -865,20 +865,20 @@ see
 
 |Syntax |Description|
 |--------------------|---------------------------------------------------------------------------|
-|s + t |Returns a sequence that is the concatenation of sequences s and t| 
-|s * n| Returns a sequence that is int n concatenations of sequence s|
-|x in i|Returns True if item x is in iterable i ; use not in to reverse the test|
-|all(i)| Returns True if every item in iterable i evaluates to True|
-|any(i) |Returns True if any item in iterable i evaluates to True|
-|enumerate(i,start)|Normally used in for ... in loops to provide a sequence of (index, item) tuples with indexes starting at 0 or start ; see text|
-|len(x) |Returns the “length” of x . If x is a collection it is the number of items; if x is a string it is the number of characters.|
-|max(i, key) |Returns the biggest item in iterable i or the item with the biggest key(item) value if a key function is given|
-|min(i, key) |Returns the smallest item in iterable i or the item with the smallest key(item) value if a key function is given|
-|range(start,stop,step)| Returns an integer iterator. With one argument ( stop ), the iterator goes from 0 to stop - 1; with two arguments ( start , stop ) the iterator goes from start to stop - 1; with three arguments it goes from start to stop - 1 in steps of step .|
-|reversed(i)|Returns an iterator that returns the items from iterator i in reverse order|
-|sorted(i,key,reverse)|Returns a list of the items from iterator i in sorted order; key is used to provide sorting mechanism.If reverse is True the sorting is done in reverse order.|
-|sum(i,start)|Returns the sum of the items in iterable i plus start (which defaults to 0); i may not contain strings|
-|zip(i1,..., iN)|Returns an iterator of tuples using the iterators i1 to iN|
+|s + t |Returns a sequence that is the concatenation of sequences **s** and **t**| 
+|s * n| Returns a sequence that is int n concatenations of sequence **s**|
+|x in i|Returns True if item **x** is in iterable **i** ; use not in to reverse the test|
+|all(i)| Returns True if every item in iterable **i** evaluates to **True**|
+|any(i) |Returns True if any item in iterable **i** evaluates to **True**|
+|enumerate(i,start)|Normally used in **for** ... **in** loops to provide a sequence of (index, item) tuples with indexes starting at 0 or **start** ; see text|
+|len(x) |Returns the length of **x** . If **x** is a collection it is the number of items; if **x** is a string it is the number of characters.|
+|max(i, key) |Returns the biggest item in iterable **i** or the item with the biggest **key** value if a key function is given|
+|min(i, key) |Returns the smallest item in iterable **i** or the item with the smallest key(item) value if a **key** function is given|
+|range(start,stop,step)| Returns an integer iterator. With one argument (**stop**), the iterator goes from 0 to **stop**-1; with two arguments (**start**, **stop**) the iterator goes from **start** to **stop**-1; with three arguments it goes from start to **stop**-1 in steps of **step** |
+|reversed(i)|Returns an iterator that returns the items from iterator **i** in reverse order|
+|sorted(i,key,reverse)|Returns a list of the items from iterator **i** in sorted order; **key** is used to provide sorting mechanism.If **reverse** is True the sorting is done in reverse order.|
+|sum(i,start)|Returns the sum of the items in iterable **i** plus **start** (which defaults to 0); i may not contain strings|
+|zip(i1,..., iN)|Returns an iterator of tuples using the iterators **i1** to **iN**|
 
 ** Copying Collections
 
