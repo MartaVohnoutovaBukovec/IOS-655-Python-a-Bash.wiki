@@ -882,13 +882,6 @@ see
 
 ** Copying Collections
 
-* Examples
-** 1. Brute force - no key needed
-'FCAFLC ORA LWJC WV MLIUU RAEUCU URAELX VAZ ZRPAO UZAVCU. CVMLWUR FPAJCPN.'
 
-** 2 Brute force - key is math.pi without dot - 
-'gYQ\x11RKSEF\x13\\K\x19VUDSJK\x14Q@SQ]VJ\x13]Y\x19AXW\x18W@Y\\E\x11EPW\\\x19\\Q\x15EXP\x18ZYU[\x1a\x19qZRU[@X\x17HCYBUDP'
-
-* Homeworks
 
  
