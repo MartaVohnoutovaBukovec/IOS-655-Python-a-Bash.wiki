@@ -15,7 +15,6 @@ elif boolean_expressionN:
 else:
     else_suite
 
-else in one row (also in []list or {} set or dictionary
 
 expression1 if boolean_expression else expression2
 ```
@@ -27,8 +26,6 @@ if not sys.platform.startswith("win"):
 
 ->>> import os
 ->>> import sys
-->>> sys.platform.startswith("win")
-False
 ->>> sys.platform
 'linux'
 ```
@@ -50,21 +47,8 @@ while boolean_expression:
 else:
     else_suite
 ```
-**** Example
-```diff
-->>> a
-'GHUTVRDBHU'
-->>> a.index("VR")
-4
-->>> a.index("QQ")
-Traceback (most recent call last):
-  File "<pyshell#13>", line 1, in <module>
-    a.index("QQ")
-ValueError: substring not found
-->>> a.find("QQ")
--1
-->>> 
-```
+
+
 *** for Loops
 ```diff
 for expression in iterable:
