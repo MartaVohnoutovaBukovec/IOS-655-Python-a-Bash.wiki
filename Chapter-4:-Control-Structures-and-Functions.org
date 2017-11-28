@@ -43,7 +43,7 @@ Condition in print expression
 
 *** for Loop
 ```diff
-for expression in iterable:
+for variable in iterable:
     for_suite
 else:
     else_suite
