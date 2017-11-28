@@ -47,9 +47,9 @@ for expression in iterable:
     for_suite
 else:
     else_suite
-```
 
-Example: Print first 15 Fibonacci numbers - 0, 1, 1, 2, 3, 5, 8, 13, 21, ...
+*Example*: Print first 15 Fibonacci numbers - 0, 1, 1, 2, 3, 5, 8, 13, 21, ...
+```
 
 *** for Loop
 ```diff
@@ -59,8 +59,10 @@ for i in range (0, 13):
     fibonacci.append(new)
     
 print(fibonacci)
-```
+
 ->>> [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377]
+```
+
 
 *** while Loop
 ```diff
@@ -71,7 +73,7 @@ else:
 ```
 
 
-Example: Print Fibonacci series until 1000
+*Example*: Print Fibonacci series until 1000
 
 ```diff
 fibonacci = [0, 1]
