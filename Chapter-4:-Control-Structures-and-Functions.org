@@ -31,7 +31,7 @@ elif (score > 60):
 elif (score > 45):
     print ("Grade: D")
 else:
-    print ("Grade: F)
+    print ("Grade: F")
 ```
 
 ** Looping
