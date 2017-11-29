@@ -14,9 +14,11 @@ elif boolean_expressionN:
     suiteN
 else:
     else_suite
+```
+
+*Example*: Score to grade conversion
 
 ```diff
-
 print ("Enter the score: ")
 score = int (input())
 
