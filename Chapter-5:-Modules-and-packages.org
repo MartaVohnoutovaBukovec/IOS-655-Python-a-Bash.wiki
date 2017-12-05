@@ -30,10 +30,18 @@ for root, dirs, files in os.walk("."):
 ->>> import os,mCipher
 ->>> type(mCipher)
 <class 'module'>
+->>> from mCipher import vigenere, trans_cipher
 
+->>> import mCipher
+->>> dir(mCipher)
+['__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'affine_cipher', 'attrgetter', 'caesar_cipher', 'getKey', 'itemgetter', 'm', 'makeVernamCypher', 'trans_cipher', 'vigenere']
+->>> from mCipher import *
+->>> 
 ```
 * Package
-Packages are namespaces which contain multiple packages and modules themselves. They are simply directories, but with a twist.
-Each package in Python is a directory which MUST contain a special file called __init__.py. This file can be empty, and it indicates that the directory it contains is a Python package, so it can be imported the same way a module can be imported.
+Packages are namespaces which contain multiple packages and modules themselves. They are simply directories, but with a twist. Can be installed e.g. through /pip/ or /easy_install/ etc.
+Each package in Python is a directory which MUST contain a special file called /__init__.py/. This file can be empty, and it indicates that the directory it contains is a Python package, so it can be imported the same way a module can be imported.
 If we create a directory called /marta/, which marks the package name, we can then create a module inside that package called /bar/. We also must not forget to add the /*__init__.py*/ file inside the /marta/ directory.
+
+
 
