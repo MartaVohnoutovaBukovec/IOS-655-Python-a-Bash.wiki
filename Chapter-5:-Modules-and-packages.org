@@ -4,6 +4,28 @@ A Python module, simply put, is a .py file. A module can contain any Python code
 The module must be placed within PATH, best in the Lib directory.
 ```diff
 ->>> import mCipher as m
-
+->>> m.vigenere("I have a cat","Python",1)
+'XFTCSNRYM'
+->>> m.vigenere('XFTCSNRYM',"Python",0)
+'IHAVEACAT'
+->>> 
 ```
+The key difference is that programs are designed to be run, whereas modules are designed to be imported and used by programs. See - mCipher has only functions.
+Not all modules have associated .py files—for example, the sys module is built into Python, and some modules are written in other languages (most commonly, C). However, much of Python’s library is written in Python, so, for example, if we write /import collections/ we can create named tuples by calling /collections.namedtuple()/, and the functionality we are accessing is in the collections.py module file.
+
+```diff
+->>> import os
+->>> os.listdir
+<built-in function listdir>
+->>> os.listdir()
+['01-KfN1400010001-watermarked.tif', '01-KfN1400010001.tif', '01-KfN1400010001_watermark.jpg', '01-KfN1400010001_watermark.tif', '01-KfN14B02720001.txt', '01-KfN14B02720001.xml', '12345_zmena_pixelu.py', '2cervence']
+->>> list(os.walk("."))
+
+for root, dirs, files in os.walk("."):
+    path = root.split(os.sep)
+    print((len(path) - 1) * '***', os.path.basename(root))
+    for file in files:
+        print(len(path) * '---', file)
+```
+
 
