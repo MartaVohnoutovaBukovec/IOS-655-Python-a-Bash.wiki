@@ -1,2 +1,3 @@
 * Modules
+A Python module, simply put, is a .py file. A module can contain any Python code we like.
 
