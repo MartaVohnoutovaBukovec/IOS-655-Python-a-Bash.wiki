@@ -1,3 +1,4 @@
 * Modules
 A Python module, simply put, is a .py file. A module can contain any Python code we like.
+E.g. I created the Python program, which has some encryption/decryption methods.
 
