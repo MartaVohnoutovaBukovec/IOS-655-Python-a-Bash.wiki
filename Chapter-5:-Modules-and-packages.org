@@ -1,4 +1,8 @@
 * Modules
-A Python module, simply put, is a .py file. A module can contain any Python code we like.
-E.g. I created the Python program, which has some encryption/decryption methods.
+A Python module, simply put, is a .py file. A module can contain any Python code we like. [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/mCipher.py] [I created e.g.the Python program mCipher, which contain some encrypting/decrypting methods and can be imported.]]
+
+
+
+```diff
+
 
