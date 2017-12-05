@@ -1,7 +1,9 @@
 * Modules
 A Python module, simply put, is a .py file. A module can contain any Python code we like. 
 [[https://raw.githubusercontent.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/master/mCipher.py][I created e.g.the Python program mCipher, which contain some encrypting/decrypting methods and can be imported.]]
-
+The module must be placed within PATH, best in the Lib directory.
 ```diff
+->>> import mCipher as m
 
+```
 
