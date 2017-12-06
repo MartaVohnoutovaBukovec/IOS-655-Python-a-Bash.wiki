@@ -462,6 +462,12 @@ Lambda can be combined with e.g. map.
 ->>> list(map(lambda x,y,z : 2.5*x + 2*y - z, a,b,c))
 [37.5, 33.0, 24.5, 21.0]
 ->>> 
+->>> a=[1,2,3,4]
+->>> b=[8,9,1,3]
+->>> f = list(map(lambda a,b: a if (a > b) else b,a,b))
+->>> f
+[8, 9, 3, 4]
+
 ```
 
 ** Filtering
@@ -484,3 +490,40 @@ The function
 [0, 2, 8, 34]
 ->>> 
 ```
+** Reducing
+```diff
+->>> import functools as f
+->>> q=[47,11,42,13]
+->>> f.reduce(lambda x,y: x+y, q)
+113
+->>> sum([47,11,42,13])
+113
+->>> q=[47,11,42,13]
+->>> functools.reduce(lambda x,y: x+y, q)
+113
+->>> q=[[12,6],[19,22]]
+->>> functools.reduce(lambda x,y: x+y, q)
+[12, 6, 19, 22]
+->>> q=[[[12,6],[55,16]],[19,22]]
+->>> functools.reduce(lambda x,y: x+y, q)
+[[12, 6], [55, 16], 19, 22]
+
+while
+->>> sum(q)
+Traceback (most recent call last):
+  File "<pyshell#49>", line 1, in <module>
+    sum(q)
+TypeError: unsupported operand type(s) for +: 'int' and 'list'
+->>> 
+```
+Examples
+```diff
+->>> from functools import reduce
+->>> f = lambda a,b: a if (a > b) else b
+->>> reduce(f, [47,11,42,102,13])
+102
+->>> 
+```
+[[https://www.python-course.eu/images/reduce_diagram.png][The logic of reduce]]
+
+
