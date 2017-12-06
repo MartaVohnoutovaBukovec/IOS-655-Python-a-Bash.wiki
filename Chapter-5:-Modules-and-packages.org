@@ -39,7 +39,13 @@ for root, dirs, files in os.walk("."):
 ->>> 
 ```
 These syntaxes *can cause name conflicts* since they make the imported objects (variables, functions, data types, or modules) directly accessible.
-
+The from importable import * syntax imports all the objects from the module (or all the modules from the package).
+For example, if we write from os.path import dirname, we can conveniently call /dirname()/ without qualification. But if further on in our code we write /dirname = "."/, the object reference /dirname/ will now be bound to *the string "."* instead of to the /dirname() function/, so if we try calling /dirname()/ we will get a /TypeError/ exception because dirname now refers to a string and strings are not callable.
+Bu we can write e.g.
+```diff
+->>> from os.path import dirname as my_dirs
+->>> 
+```
 ```diff
 Here are a few import examples:
 ->>> import os
@@ -52,6 +58,20 @@ print(path.basename(filename)) # risk of name collision with path
 print(basename(filename)) # risk of name collision with basename
 ->>> from os.path import *
 print(basename(filename)) # risk of many name collisions
+```
+*How the Python knows where the module is?*
+The built-in /sys/ module has a list called /sys.path/ that holds a list of the directories that constitute the Python
+path. 
+Normally modules and packages are in:
+1.C:\Python31\Lib  - Windows
+1. /usr/lib/ - Linux 
+but it must be in /path/.
+
+```diff
+->>> import mCipher
+->>> print(mCipher.__file__)
+C:/JCU/IOS 655 Python a Bash/pokusy\mCipher.py
+->>> 
 ```
 ---------------------
 * Package
