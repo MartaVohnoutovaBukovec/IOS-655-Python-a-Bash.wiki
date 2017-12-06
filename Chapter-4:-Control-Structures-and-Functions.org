@@ -524,6 +524,7 @@ Examples
 102
 ->>> 
 ```
-[[https://www.python-course.eu/images/reduce_diagram.png][The logic of reduce]]
+The logic of reduce
+[[https://www.python-course.eu/images/reduce_diagram.png]]
 
 
