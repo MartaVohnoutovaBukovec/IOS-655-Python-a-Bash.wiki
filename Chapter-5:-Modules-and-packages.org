@@ -73,6 +73,27 @@ but it must be in /path/.
 C:/JCU/IOS 655 Python a Bash/pokusy\mCipher.py
 ->>> 
 ```
+*** ImportError exception
+```diff
+->>> import nonsense
+Traceback (most recent call last):
+  File "<pyshell#80>", line 1, in <module>
+    import nonsense
+ImportError: No module named 'nonsense'
+->>> 
+```
+At every subsequent import of the module Python will detect that the module has already been imported and will do nothing.
+
+*** Compiling modules
+When Python needs a module’s byte-code compiled code, it generates it automatically—this differs from, say, Java, where compiling to byte code must be done explicitly. 
+1.First Python looks for a file with the same name but with the extension /.pyo/ — optimized byte-code compiled version of the module. If there is no .pyo file (or if it is older than the .py file, that is, if it is out of date), 
+1. Python looks for a file with the extension .pyc—this is a nonoptimized byte-code compiled version of the module. If
+Python finds an up-to-date byte-code compiled version of the module, it loads it; 
+1. otherwise, Python loads the .py file and compiles a byte-code compiled version.
+Either way, Python ends up with the *module in memory in byte-code compiled form*.
+If Python had to byte-compile the /.py/ file, it saves a /.pyc/ version (or /.pyo/ if -O was specified on Python’scommand line, or is set in the PYTHONOPTIMIZE environment variable), providing the directory is writable. Saving the byte code can
+be avoided by using the /-B command line option/, or by setting the PYTHONDONTWRITEBYTECODE environment variable.
+When Python is installed, the standard library modules are usually byte-code compiled as part of the installation process.
 ---------------------
 * Package
 Packages are namespaces which contain multiple packages and modules themselves. They are simply directories, but with a twist. Can be installed e.g. through /pip/ or /easy_install/ etc.
