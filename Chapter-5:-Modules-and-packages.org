@@ -40,6 +40,19 @@ for root, dirs, files in os.walk("."):
 ```
 These syntaxes *can cause name conflicts* since they make the imported objects (variables, functions, data types, or modules) directly accessible.
 
+```diff
+Here are a few import examples:
+->>> import os
+print(os.path.basename(filename)) # safe fully qualified access
+->>> import os.path as path
+print(path.basename(filename)) # risk of name collision with path
+->>> from os import path
+print(path.basename(filename)) # risk of name collision with path
+->>> from os.path import basename
+print(basename(filename)) # risk of name collision with basename
+->>> from os.path import *
+print(basename(filename)) # risk of many name collisions
+```
 ---------------------
 * Package
 Packages are namespaces which contain multiple packages and modules themselves. They are simply directories, but with a twist. Can be installed e.g. through /pip/ or /easy_install/ etc.
