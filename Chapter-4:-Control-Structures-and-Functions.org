@@ -407,4 +407,80 @@ but we keep the by default, so if no encoding - by default utf8
 In text mode, if encoding is not specified the encoding used is platform dependent: --locale.getpreferredencoding(False) 
 is called to get the current locale encoding. (For reading and writing raw bytes use binary mode and leave encoding unspecified.) 
 
+** Lambda functions
+The lambda operator or lambda function is a way to create small anonymous functions, i.e. functions without a name. These functions are throw-away functions, i.e. they are just needed where they have been created. Lambda functions are mainly used in combination with the functions /filter()/, /map()/ and /reduce()/.  
 
+The general syntax of a lambda function is quite simple: 
+
+/lambda argument_list: expression /
+
+The argument list consists of a comma separated list of arguments and the expression is an arithmetic expression using these arguments. You can assign the function to a variable to give it a name. 
+
+The following example of a lambda function returns the sum of its two arguments:
+
+```diff
+->>> l=lambda a,b,c,d: 2*a+3*b-5*c+5*d
+->>> l(1,2,3,4)
+13
+->>> 
+It is the same as
+->>> def l(a,b,c,d):
+-...     return 2*a+3*b-5*c+5*d
+-... 
+->>> l(1,2,3,4)
+13
+->>>
+
+BUT
+->>> 1(1,2,3,4) * l(5,6,9,7)
+Traceback (most recent call last):
+  File "<pyshell#28>", line 1, in <module>
+    1(1,2,3,4) * l(5,6,9,7)
+TypeError: 'int' object is not callable
+->>> type(l)
+<class 'function'>
+->>> 
+```
+** Map
+Lambda can be combined with e.g. map.
+```diff
+->>> C = [39.2, 36.5, 37.3, 38, 37.8]
+->>> F = list(map(lambda x: (float(9)/5)*x + 32, C))
+->>> F
+[102.56, 97.7, 99.14, 100.4, 100.03999999999999]
+
+->>> 9/5 * 39.2 + 32
+102.56
+->>> 
+->>> a = [1,2,3,4]
+->>> b = [17,12,11,10]
+->>> c = [-1,-4,5,9]
+->>> list(map(lambda x,y:x+y, a,b))
+[18, 14, 14, 14]
+->>> list(map(lambda x,y,z:x+y+z, a,b,c))
+[17, 10, 19, 23]
+->>> list(map(lambda x,y,z : 2.5*x + 2*y - z, a,b,c))
+[37.5, 33.0, 24.5, 21.0]
+->>> 
+```
+
+** Filtering
+The function 
+
+/filter(function, sequence)/ 
+
+```diff
+->>> fibonacci = [0,1,1,2,3,5,8,13,21,34,55]
+->>> odd_numbers = list(filter(lambda x: x % 2, fibonacci))
+->>> print(odd_numbers)
+[1, 1, 3, 5, 13, 21, 55]
+->>> even_numbers = list(filter(lambda x: x % 2 == 0, fibonacci))
+->>> print(even_numbers)
+[0, 2, 8, 34]
+->>> 
+
+->>> even_numbers = list(filter(lambda x: x % 2 -1, fibonacci))
+->>> print(even_numbers)
+[0, 2, 8, 34]
+->>> 
+```
