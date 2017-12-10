@@ -1,2 +1,21 @@
 * Chapter 5A: File management
 
+** About files
+The term file management is the manipulation of data in a file or files and documents on a computer. The most basic tasks involved in file manipulation are reading data from files and writing or appending data to files.
+
+** Reading and writing files
+The syntax for reading and writing files in Python is similar to programming languages like C, C++, Java, Perl, and others but a lot easier to handle. 
+
+*** Reading files
+```diff
+->>> f = open("filename", "r")
+->>> for line in f:
+-    print(line.rstrip())
+->>> f.close()              # when finish - alwayas, especially when writing to a file, close it
+
+```
+"r" is optional, without "r", the file is opened for reading only. The open() function returns a file object, which offers attributes and methods. 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/open_file_methods.png]]
+
+
+ 
