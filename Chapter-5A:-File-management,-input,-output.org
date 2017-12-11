@@ -17,6 +17,7 @@ The term file management is the manipulation of data in a file or files and docu
 ** Reading and writing files
 The syntax for reading and writing files in Python is similar to programming languages like C, C++, Java, Perl, and others but a lot easier to handle. 
 The syntax is:
+
 /file object = open(file_name [, access_mode][, buffering])/
 
 
