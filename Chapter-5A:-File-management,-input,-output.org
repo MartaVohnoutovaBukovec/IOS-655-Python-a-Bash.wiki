@@ -20,6 +20,11 @@ The syntax is:
 
 /file object = open(file_name [, access_mode][, buffering])/
 
+*Parameters*
+
+|file_name|a string value that contains the name of the file that you want to access. For read only opening - do /try - except FileNotFoundError/ |
+|access_mode|mode in which the file has to be opened, i.e., read, write, append, see the list of possible values. This is an optional parameter and the default file access mode is read (r).|
+|buffering|0 - no buffering. 1 - line buffering is performed while accessing a file. Integer greater than 1, then buffering action is performed with the indicated buffer size. If negative, the buffer size is the system default(default behavior).|
 
 *** Reading files
 ```diff
