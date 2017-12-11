@@ -1,18 +1,42 @@
-* Chapter 5A: File management
+* Chapter 5A: File management, input, output
+** Input, output
+```diff
+->>> x = input("something:")
+something:10
+````
+Input is always string, so use int(), but use /try - except ValueError/ to avoid errors.
+
+```diff
+->>> x = int(input("integer:"))
+integer:10
+````
 
 ** About files
 The term file management is the manipulation of data in a file or files and documents on a computer. The most basic tasks involved in file manipulation are reading data from files and writing or appending data to files.
 
 ** Reading and writing files
 The syntax for reading and writing files in Python is similar to programming languages like C, C++, Java, Perl, and others but a lot easier to handle. 
+The syntax is:
+/file object = open(file_name [, access_mode][, buffering])/
+
 
 *** Reading files
 ```diff
 ->>> f = open("filename", "r")
 ->>> for line in f:
--    print(line.rstrip())
+-         print(line.rstrip())
+or
+->>> f.read()
+or
+->>> f.readline()
+'This is the first line of the file.\n'
+->>> f.readline()
+'Second line of the file\n'
+If you want to read all the lines of a file in a list you can also use 
+->>> list(f) 
+or 
+->>> f.readlines()
 ->>> f.close()              # when finish - alwayas, especially when writing to a file, close it
-
 ```
 "r" is optional, without "r", the file is opened for reading only. The open() function returns a file object, which offers attributes and methods. 
 
