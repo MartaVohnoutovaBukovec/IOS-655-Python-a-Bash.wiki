@@ -9,7 +9,7 @@ Input is always string, so use int(), but use /try - except ValueError/ to avoid
 ```diff
 ->>> x = int(input("integer:"))
 integer:10
-````
+```
 
 ** About files
 The term file management is the manipulation of data in a file or files and documents on a computer. The most basic tasks involved in file manipulation are reading data from files and writing or appending data to files.
