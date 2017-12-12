@@ -57,12 +57,15 @@ False
 ```
 
 *** Reading files
+Syntax is 
+
+/fileObject.read([count])/
 ```diff
 ->>> f = open("filename", "r")
 ->>> for line in f:
 -         print(line.rstrip())
 or
-->>> f.read()
+->>> f.read()     # if nothing in (), it reads all
 or
 ->>> f.readline()
 'This is the first line of the file.\n'
@@ -78,5 +81,43 @@ or
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/open_file_methods.png]]
 
+```diff
+->>> f = open("LICENSE.txt","r")
+->>> f.read(100)
+'A. HISTORY OF THE SOFTWARE\n==========================\n\nPython was created in the early 1990s by Guid'
+->>> f.read(1)
+'o'
+->>> 
+```
+*File positioning*
+|tell() | current position within the file|
+| seek(offset[, from])|changes the current file position. /offset/ = number of bytes to be moved, /from / reference position from where the bytes are to be moved (0 = begin of file, 1 = current position, 2 = end of file. |
+
+```diff
+->>> f.tell()
+104
+->>> f.seek(0,0)
+0
+->>> f.tell()
+0
+->>> f.read(100)
+'A. HISTORY OF THE SOFTWARE\n==========================\n\nPython was created in the early 1990s by Guid'
+->>> f.tell()
+103
+```
+
 *** Write to files
- 
+Syntax is:
+
+/fileObject.write(string)/
+
+```diff
+->>> f = open("attempt.txt","r+")
+->>> f.write("I have a cat")
+12
+->>> f.seek(0,0)
+0
+->>> f.read()
+'I have a cat'
+->>> 
+```
