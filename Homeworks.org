@@ -2,5 +2,5 @@
 
 [[https://elearning.jcu.cz/course/view.php?id=764][Login to moodle]]
 
-month_index = {"Jan": 1, "Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "Jun": 6, 
-               "Jul": 7, "Aug": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dec": 12}
+names_surnames = {"User1": "1111', "User2": "2222", "User3": "3333",
+                  "User4": "4444", "User5": "5555"}
