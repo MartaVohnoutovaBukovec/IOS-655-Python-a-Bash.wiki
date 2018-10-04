@@ -9,7 +9,7 @@ be run on Windows and Unix-like systems such as Linux, BSD, and Mac OS X,
 simply by copying the file or files that make up the program to the target
 machine, with no “building” or compiling necessary. See more [https://docs.python.org/3/](https://docs.python.org/3/)
 
-[The teaching book is here](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/book.programming_in_python_3.summerfield.pdf)
+The teaching book is in moodle.
 
 One of Python’s great strengths is that it comes with a very complete standard
 library—this allows us to do such things as download a file from the Internet,
