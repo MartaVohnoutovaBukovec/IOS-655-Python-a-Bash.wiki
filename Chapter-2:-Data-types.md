@@ -637,6 +637,24 @@ Biteorder
 [77, 97, 114, 116, 97, 32, 86, 111, 104, 110, 111, 117, 116, 111, 118, 97]
 ->>> 
 ```
+*** Labda example of use
+```diff
+#attempt
+
+a="maly velky muz hnal kone pres plan"
+b=a.split(" ")
+
+def if_else(condition, c) :
+   if condition : return c
+   else         : return c[::-1]
+
+c = list()
+for x in range(len(b)):
+    c.append((lambda x: if_else(x % 2 == 0, b[x]))(x))
+
+print(" ".join(c))
+```
+
 *** Table of Contents - formatting
 
 1. Basic formatting
