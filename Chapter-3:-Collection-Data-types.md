@@ -711,6 +711,11 @@ if name.endswith(".tif") or name.endswith(".jpg")}
 {528000: '01-KfN1400010001_watermark.tif', 79456: 'logo_ju2_small.jpg', 8678: 'baby_labut.jpg', 841: 'accept.jpg', 8: '01-KfN1400010001-watermarked.tif', 6614857: '01-KfN1400010001_watermark.jpg', 1245268: 'tibia.jpg', 339213: 'tibia-watermarked.jpg', 9294: 'arcsight.jpg', 4722: '3.jpg', 42387: 'Dopis Hindenburg_small.jpg', 17844: 'kdo2_watermark.jpg', 2346677: 'Dopis Hindenburg_watermark.jpg', 43779222: 'Diary0002_watermark.tif', 88393: 'brvnatka.jpg', 107001: 'Dopis Hindenburg.tif_small.jpg', 535516: '01-KfN1400010001.tif', 123645: '5125a665-780a-4630-9e1a-0e06985ebb16_l.jpg', 27879198: 'Dopis Hindenburg.tif'}
 
 ```
+Example to play with:
+```diff
+items = {'golden coin': {'price': 100, 'weight': 50, 'amount': 200}, 'silver coin': {'price': 10, 'weight': 20, 'amount': 1000} , 'ruby': {'price': 1000, 'weight': 200, 'amount': 2}}
+```
+Create a list from it.
 
 **Default Dictionaries**
 Default dictionaries are dictionaries—they have all the operators and methods that dictionaries provide. What makes default dictionaries different from plain dictionaries is the way they handle missing keys; in all other respects they behave identically to dictionaries. (In object-oriented terms, defaultdict is a subclass of dict).
