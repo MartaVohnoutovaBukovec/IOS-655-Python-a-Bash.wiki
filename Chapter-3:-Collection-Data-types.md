@@ -597,6 +597,7 @@ dict_items([('AAPL', 612.78), ('ACME', 45.23), ('HPQ', 37.2), ('FB', 10.75), ('I
 ->>> prices.keys()
 dict_keys(['AAPL', 'ACME', 'HPQ', 'FB', 'IBM'])
 ->>> 
+```
 ................................
 ## lambda, map, filter and reduce in Python
 ### lambda
@@ -610,10 +611,10 @@ lambda arguments : expression
 lambda operator can have any number of arguments, but it can have only one expression. It cannot contain any statements and it returns a function object which can be assigned to any variable.
 
 **Example:**
-
+```diff
 # Call the function
 add(2, 3)  # Output: 5
-
+```
 Function in python:
 ```diff
 def add(x, y): 
@@ -622,7 +623,7 @@ def add(x, y):
 
 Above function name is add, it expects two arguments x and y and returns their sum.
 
-Let’s see how we can convert the above function into a lambda function:
+Let’s see how we can convert the above function into a _lambda_ function:
 ```diff
 add = lambda x, y : x + y 
   
@@ -640,13 +641,13 @@ Mostly lambda functions are passed as parameters to a function which expects a f
 
 ### map
 
-Basic syntax
+**Basic syntax**
 ```diff
 map(function_object, iterable1, iterable2,...)
 ```
 map functions expects a function object and any number of iterables like list, dictionary, etc. It executes the function_object for each element in the sequence and returns a list of the elements modified by the function object.
 
-Example:
+**Example:**
 ```diff
 def multiply2(x):
   return x * 2
@@ -655,7 +656,7 @@ map(multiply2, [1, 2, 3, 4])  # Output [2, 4, 6, 8]
 
 In the above example, map executes multiply2 function for each element in the list i.e. 1, 2, 3, 4 and returns [2, 4, 6, 8]
 
-Let’s see how we can write the above code using map and lambda.
+Let’s see how we can write the above code using map and _lambda_.
 ```diff
 map(lambda x : x*2, [1, 2, 3, 4]) #Output [2, 4, 6, 8]
 ```
@@ -700,22 +701,36 @@ print(list_map_output) # Output: [2, 4, 6, 8]
 ### filter
 
 **Basic syntax**
-
+```diff
 filter(function_object, iterable)
+```
 filter function expects two arguments, function_object and an iterable. function_object returns a boolean value. function_object is called for each element of the iterable and filter returns only those element for which the function_object returns true.
 
-Like map function, filter function also returns a list of element. Unlike map function filter function can only have one iterable as input.
+Like _map _function, _filter _function also returns a list of element. Unlike _map _function _filter _function can only have one iterable as input.
 
-Example:
-
-Even number using filter function
-
-
+**Example:**
+Even number using _filter _function
+```diff
+a = [1, 2, 3, 4, 5, 6]
+filter(lambda x : x % 2 == 0, a) # Output: [2, 4, 6]
+```
 Filter list of dicts
+```diff
+dict_a = [{'name': 'python', 'points': 10}, {'name': 'java', 'points': 8}]
 
+filter(lambda x : x['name'] == 'python', dict_a) # Output: [{'name': 'python', 'points': 10}]
+```
+Similar to _map_, _filter _function in Python3 returns a _filter _object or the iterator which gets lazily evaluated. Neither we can access the elements of the filter object with index nor we can use len() to find the length of the filter object.
+```diff
+list_a = [1, 2, 3, 4, 5]
 
-Similar to map, filter function in Python3 returns a filter object or the iterator which gets lazily evaluated. Neither we can access the elements of the filter object with index nor we can use len() to find the length of the filter object.
+filter_obj = filter(lambda x: x % 2 == 0, list_a) # filter object <filter at 0x4e45890>
 
+even_num = list(filter_obj) # Converts the filer obj to a list
+
+print(even_num) # Output: [2, 4]
+```
+## reduce
 
 
 ..............................
