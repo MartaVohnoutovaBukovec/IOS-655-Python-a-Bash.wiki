@@ -731,6 +731,7 @@ even_num = list(filter_obj) # Converts the filer obj to a list
 print(even_num) # Output: [2, 4]
 ```
 ## reduce
+Reduce is a really useful function for performing some computation on a list and returning the result. It applies a rolling computation to sequential pairs of values in a list. For example, if you wanted to compute the product of a list of integers.
 You need to iterate over the dictionary while reducing it with an initial value of zero.
 Note, iterating over a dictionary, actually iterates over the keys so you need to index the dictionary to get the value
 ```diff
@@ -741,6 +742,18 @@ Alternatively, as you are only interested in the values of the dictionary, carin
 ```diff
 reduce(lambda x, value:x + value * (value - 1), h.values(), 0)
 ```
+**Example **
+```diff
+product = 1
+
+list = [1, 2, 3, 4]
+for num in list:
+    product = product * num
+
+from functools import reduce
+product = reduce((lambda x, y: x * y), [1, 2, 3, 4])
+```
+
 **Explain the example**
 ```diff
 dic={'golden coin': 
