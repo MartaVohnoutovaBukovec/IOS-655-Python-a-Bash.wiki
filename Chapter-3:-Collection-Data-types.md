@@ -743,8 +743,15 @@ reduce(lambda x, value:x + value * (value - 1), h.values(), 0)
 ```
 **Explain the example**
 ```diff
+dic={'golden coin': 
+              {'price': 100, 'weight': 50, 'amount': 200}, 
+    'silver coin': 
+              {'price': 10, 'weight': 20, 'amount': 1000}, 
+    'ruby': 
+              {'price': 1000, 'weight': 200, 'amount': 2}}
+
 # Uses the list composition to make the key value pairs over a dictionary.
-dict2list = lambda dic: [(k, v) for (k, v) in dic.iteritems()]
+dict2list = lambda dic: [(k, v) for (k, v) in dic.items()]
 
 # Use the built in dictionary constructor to convert the list.
 list2dict = lambda lis: dict(lis)
