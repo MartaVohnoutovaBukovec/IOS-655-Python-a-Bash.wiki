@@ -731,8 +731,39 @@ even_num = list(filter_obj) # Converts the filer obj to a list
 print(even_num) # Output: [2, 4]
 ```
 ## reduce
+You need to iterate over the dictionary while reducing it with an initial value of zero.
+Note, iterating over a dictionary, actually iterates over the keys so you need to index the dictionary to get the value
+```diff
+reduce(lambda x, key:x + h[key] * (h[key] - 1), h, 0)
+```
+Alternatively, as you are only interested in the values of the dictionary, caring least about the key, just iterate on the values of the dictionary
 
+```diff
+reduce(lambda x, value:x + value * (value - 1), h.values(), 0)
+```
+**Explain the example**
+```diff
+# Uses the list composition to make the key value pairs over a dictionary.
+dict2list = lambda dic: [(k, v) for (k, v) in dic.iteritems()]
 
+# Use the built in dictionary constructor to convert the list.
+list2dict = lambda lis: dict(lis)
+
+# Example Usage follows:
+
+dict1 = { 'a':1, 'b':2, 'c':3, 'd':4 }
+
+# Filter function
+is_even = lambda item: item[1] % 2 == 0
+# Map functions
+add_two = lambda item: (item[0], item[1] + 2)
+add_sss = lambda item: ("%s SSS" % item[0], item[1])
+# Reduce function
+add_all = lambda x, y: ("%s %s" % (x[0], y[0]), x[1] + y[1])
+
+# Make sure you have the [] around the reduce call.
+list2dict([reduce(add_all, map(add_two, map(add_sss, filter(is_even, dict2list( dict1 )))))])
+```
 ..............................
 
 # csv2html
