@@ -562,9 +562,11 @@ prices = {
    'HPQ': 37.20,
    'FB': 10.75
 }
+```
 
 # Find min and max price
 
+```diff
 min_price = min(zip(prices.values(), prices.keys()))
 max_price = max(zip(prices.values(), prices.keys()))
 
@@ -575,9 +577,11 @@ print('sorted prices:')
 prices_sorted = sorted(zip(prices.values(), prices.keys()))
 for price, name in prices_sorted:
     print('    ', name, price)
+```
 
 Output is
 
+```diff
 min price: (10.75, 'FB')
 max price: (612.78, 'AAPL')
 sorted prices:
@@ -901,7 +905,8 @@ If we find a site (and as a simply sanity check, only if it contains a period), 
 add it to the dictionary.
 
 
-*** Dictionary Comprehensions
+### Dictionary Comprehensions
+
 A dictionary comprehension is an expression and a loop with an optional condition enclosed in braces, very 
  similar to a set comprehension. Like list and set comprehensions, two syntaxes are supported:
 
@@ -945,8 +950,11 @@ Default dictionaries are dictionaries—they have all the operators and methods 
 ->>> type(words)
 <class 'collections.defaultdict'>
 ->>> 
+```
 
-# program uniquewords2.py
+**program uniquewords2.py**
+
+```diff
 import string
 import sys
 
@@ -964,7 +972,8 @@ for word in sorted(words):
 
 
 result
--marta@marta-ubuntu:~$ python3 /home/marta/IOS\ 655\ Python\ a\ -Bash/python3_summerfield/home/mark/books/programming-in-python/py30eg/uniquewords1.py -/home/marta/martacsv.csv
+
+->>> marta@marta-ubuntu:~$ python3 /home/marta/IOS\ 655\ Python\ a\ -Bash/python3_summerfield/home/mark/books/programming-in-python/py30eg/uniquewords1.py -/home/marta/martacsv.csv
 'accounts,(555)791-3471,"not' occurs 1 times
 'again' occurs 1 times
 'call' occurs 1 times
@@ -992,7 +1001,7 @@ The words default dictionary will never raise a KeyError . If we were to write x
 The ordered dictionaries type— collections.OrderedDict —was introduced with Python 3.1 in fulfillment of PEP 372. Ordered dictionaries can be used as drop-in replacements for unordered dict s because they provide the same API. The difference between the two is that ordered dictionaries store their items in
 the order in which they were inserted—a feature that can be very convenient.
 
-```dict
+```diff
 ->>> import collections
 ->>> d = collections.OrderedDict([('z', -4), ('e', 19), ('k', 7)])
 
@@ -1026,7 +1035,7 @@ OrderedDict([('e', 19), ('k', 7), ('z', -4)])
 
 ```
 
-* Iterators and Iterable Operations and Functions
+## Iterators and Iterable Operations and Functions
 An iterable data type is one that can return each of its items one at a time. Any object that has an /__iter__() method/, or any sequence (i.e., an object that has a /__getitem__() method/ taking integer arguments starting from 0) is an iterable and can provide an iterator. An iterator is an object that provides a __next__() method which returns each successive item in turn, and raises a StopIteration
 exception when there are no more items.
 Exception in iteration is /StopIteration exception/.
@@ -1046,7 +1055,7 @@ False
 ->>> 
 
 ```
-enumetarate() - very useful. I used it here
+**enumetarate() - very useful**. I used it here
 
 ```diff
 def trans_cipher(string,keyword,en):
@@ -1084,7 +1093,7 @@ see
 ->>> 
 
 ```
-** Common Iterable Operators and Functions
+## Common Iterable Operators and Functions
 
 |Syntax |Description|
 |--------------------|---------------------------------------------------------------------------|
