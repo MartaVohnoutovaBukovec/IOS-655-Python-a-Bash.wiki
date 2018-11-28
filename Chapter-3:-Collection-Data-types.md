@@ -742,7 +742,7 @@ Alternatively, as you are only interested in the values of the dictionary, carin
 ```diff
 reduce(lambda x, value:x + value * (value - 1), h.values(), 0)
 ```
-**Example **
+**Example**
 ```diff
 product = 1
 
@@ -785,7 +785,26 @@ add_all = lambda x, y: ("%s %s" % (x[0], y[0]), x[1] + y[1])
 list2dict([reduce(add_all, map(add_two, map(add_sss, filter(is_even, dict2list( dict1 )))))])
 ```
 ### Exaples of usage map,filter, reduce and others
+In Python3, the functionality of _map _and _filter _was intentionally changed to return iterators, and _reduce _was removed from being a built-in and placed in _functools.reduce_.
+
+So, for _filter _and _map_, you can wrap them with _list()_ to see the results like you did before.
+
 ```diff
+->>> def f(x): return x % 2 != 0 and x % 3 != 0
+...
+->>> list(filter(f, range(2, 25)))
+[5, 7, 11, 13, 17, 19, 23]
+->>> def cube(x): return x*x*x
+...
+->>> list(map(cube, range(1, 11)))
+[1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
+->>> import functools
+->>> def add(x,y): return x+y
+...
+->>> functools.reduce(add, range(1, 11))
+55
+->>>
+
 ->>> def f(x): return x % 2 != 0 and x % 3 != 0
 ...
 ->>> [i for i in range(2, 25) if f(i)]
