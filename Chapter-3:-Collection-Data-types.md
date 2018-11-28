@@ -102,7 +102,7 @@ County Starks has ruler Eddard Stark and has 5 children
 'County Starks has ruler Eddard Stark and has 5 children'
 ->>> 
 ```
-** Lists
+## Lists
 ```diff
 ->>> l=[]
 ->>> type(l)
@@ -193,7 +193,7 @@ County Starks has ruler Eddard Stark and has 5 children
 ->>> len(l)
 3
 ```
-*** List methods
+**List methods**
 
 |Syntax |Description|
 |----------------------|-------------------------------------------------------------------|
@@ -420,7 +420,7 @@ TypeError: 'set' object does not support indexing
 
 Valid also for list...
 
-*** Set Comprehensions
+### Set Comprehensions
 ```diff
 ->>> plants = {"sunflowers","roses","maze"}
 ->>> type(plants)
@@ -441,7 +441,7 @@ Valid also for list...
 <class 'set'>
 ```
 
-*** Frozen Sets
+### Frozen Sets
 A frozen set is a set that, once created, cannot be changed.
 frozen sets support 
 |frozenset.copy() |
@@ -455,7 +455,7 @@ frozen sets support
 
 If a binary operator is used with a set and a frozen set, the data type of the result is the same as the left-hand operand’s data type. So if f is a frozen set and s is a set, f & s will produce a frozen set and s & f will produce a set.
 
-* Mapping Types
+**Mapping Types**
 A mapping type is one that supports the membership operator ( in ) and the size function ( len() ), and is iterable. Mappings are collections of key–value items and provide methods for accessing items and their keys and values.
 When iterated, unordered mapping types provide their items in an arbitrary order. Python 3.0 provides two unordered mapping types, the built-in dict type and the standard library’s collections.defaultdict type.
 
