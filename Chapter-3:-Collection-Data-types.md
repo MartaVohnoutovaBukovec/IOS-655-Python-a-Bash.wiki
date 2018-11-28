@@ -518,7 +518,7 @@ y corresponds to 2
 |3	|str(dict)|Produces a printable string representation of a dictionary|
 |4	|type(variable)|Returns the type of the passed variable. If passed variable is dictionary, then it would return a dictionary type.|
 
-** Dictionary, lists etc. example
+**Dictionary, lists etc. example**
 ```diff
 # dirwalk - example dirwalk2.py in /home/marta/IOS 655 Python a Bash/pokusy
 
