@@ -598,7 +598,6 @@ dict_items([('AAPL', 612.78), ('ACME', 45.23), ('HPQ', 37.2), ('FB', 10.75), ('I
 dict_keys(['AAPL', 'ACME', 'HPQ', 'FB', 'IBM'])
 ->>> 
 ```
-................................
 ## lambda, map, filter and reduce in Python
 ### lambda
 
