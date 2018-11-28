@@ -78,7 +78,7 @@ Marta
 'z'
 
 ```
-** Named Tuples
+**Named Tuples**
 ```diff
 ->>> import collections
 ->>> GoT = collections.namedtuple("noble_houses","house_name noble_name noble_surname,no_of_children")
