@@ -784,12 +784,22 @@ add_all = lambda x, y: ("%s %s" % (x[0], y[0]), x[1] + y[1])
 # Make sure you have the [] around the reduce call.
 list2dict([reduce(add_all, map(add_two, map(add_sss, filter(is_even, dict2list( dict1 )))))])
 ```
-..............................
+### Exaples of usage map,filter, reduce and others
+```diff
+->>> def f(x): return x % 2 != 0 and x % 3 != 0
+...
+->>> [i for i in range(2, 25) if f(i)]
+[5, 7, 11, 13, 17, 19, 23]
+->>> def cube(x): return x*x*x
+...
+->>> [cube(i) for i in range(1, 11)]
+[1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
+->>>
+```
+## csv2html
+**I made my own simple program csv2html_marta.py**
 
-# csv2html
-# I made my own simple program csv2html_marta.py
-
-# Marta csv2html simple
+**Marta csv2html simple**
 
 import sys
 import csv
@@ -817,7 +827,7 @@ try:
 except OSError as err:
     print("OS error: {0}".format(err))
 
-*** Files
+## Files
 Files are opened using the built-in open() function, which returns a “file object” (of type io.TextIOWrapper for text files). The open() function takes one mandatory argument—the filename, which may include a path—and up to six optional arguments, two of which we briefly cover here. The second argument is the mode—this is used to specify whether the file is to be treated as a text file or as a binary file, and whether the file is to be opened for reading, writing, appending, or a combination of these.
 
 For text files, Python uses an encoding that is platform-dependent. Where possible it is best to specify the encoding using open() ’s encoding argument, so the syntaxes we normally use for opening files are these:
