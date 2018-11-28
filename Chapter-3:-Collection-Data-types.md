@@ -814,11 +814,13 @@ So, for _filter _and _map_, you can wrap them with _list()_ to see the results l
 [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
 ->>>
 ```
+
 ## csv2html
 **I made my own simple program csv2html_marta.py**
 
 **Marta csv2html simple**
 
+```diff
 import sys
 import csv
 
@@ -844,7 +846,7 @@ try:
     
 except OSError as err:
     print("OS error: {0}".format(err))
-
+```
 ## Files
 Files are opened using the built-in open() function, which returns a “file object” (of type io.TextIOWrapper for text files). The open() function takes one mandatory argument—the filename, which may include a path—and up to six optional arguments, two of which we briefly cover here. The second argument is the mode—this is used to specify whether the file is to be treated as a text file or as a binary file, and whether the file is to be opened for reading, writing, appending, or a combination of these.
 
