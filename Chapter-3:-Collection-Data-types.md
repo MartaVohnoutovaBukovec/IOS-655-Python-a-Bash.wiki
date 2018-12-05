@@ -1193,22 +1193,31 @@ def largest(lang):
 ```
 ### Reversing a tuple
 ```diff
-->>> languages = ('Python', 'C++', 'Java', 'Perl', 'George']) ->>> print(tuple(reversed(languages))) ('George', 'Perl', 'Java', 'C++', 'Python')
+->>> languages = ('Python', 'C++', 'Java', 'Perl', 'George']) 
+->>> print(tuple(reversed(languages))) ('George', 'Perl', 'Java', 'C++', 'Python')
 
-->>> names = ['d', 'b', 'a', 'c'] ->>> marks = [10, 30, 20, 19] ->>> print(list(zip(names, marks))) [('d', 10), ('b', 30), ('a', 20), ('c', 19)]
+->>> names = ['d', 'b', 'a', 'c'] 
+->>> marks = [10, 30, 20, 19] 
+->>> print(list(zip(names, marks))) [('d', 10), ('b', 30), ('a', 20), ('c', 19)]
 
-->>> prices = { ->>> 'ACME': 45.23, ->>> 'AAPL': 612.78, ->>> 'IBM': 205.55, ->>> 'HPQ': 37.20, ->>> 'FB': 10.75 ->>> }
+->>> prices = {'ACME': 45.23,  'AAPL': 612.78,  'IBM': 205.55,  'HPQ': 37.20,  'FB': 10.75  }
 ```
 
 ### Find min and max price
 ```diff
-->>> min_price = min(zip(prices.values(), prices.keys())) ->>> print('min price:', min_price) min price: (10.75, 'FB')
+->>> min_price = min(zip(prices.values(), prices.keys())) 
+->>> print('min price:', min_price) min price: (10.75, 'FB')
 
-->>> max_price = max(zip(prices.values(), prices.keys())) ->>> print('max price:', max_price) max price: (612.78, 'AAPL')
+->>> max_price = max(zip(prices.values(), prices.keys())) 
+->>> print('max price:', max_price) max price: (612.78, 'AAPL')
 
-->>> print('sorted prices:') ->>> prices_sorted = sorted(zip(prices.values(), prices.keys())) ->>> for price, name in prices_sorted: ->>> print(' ', name, price) sorted prices: FB 10.75 HPQ 37.2 ACME 45.23 IBM 205.55 AAPL 612.78
+->>> print('sorted prices:') 
+->>> prices_sorted = sorted(zip(prices.values(), prices.keys())) 
+->>> for price, name in prices_sorted: 
+->>> print(' ', name, price) sorted prices: FB 10.75 HPQ 37.2 ACME 45.23 IBM 205.55 AAPL 612.78
 
-->>> price = dict(zip(prices.values(), prices.keys())) ->>> price {10.75: 'FB', 205.55: 'IBM', 612.78: 'AAPL', 45.23: 'ACME', 37.2: 'HPQ'}
+->>> price = dict(zip(prices.values(), prices.keys())) 
+->>> price {10.75: 'FB', 205.55: 'IBM', 612.78: 'AAPL', 45.23: 'ACME', 37.2: 'HPQ'}
 ```
 
 ### Programming Practice:
