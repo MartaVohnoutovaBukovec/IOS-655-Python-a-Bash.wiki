@@ -1,0 +1,1 @@
+[Chapter 3.1: List, Dictionary (not only) Comprehensions, lambda, map, reduce, filter](https://github.com/VinGok/Python-Basics/wiki/Chapter-3.1:-List,-Dictionary-(not-only)-Comprehensions,-lambda,-map,-reduce,-filter)
