@@ -1118,37 +1118,37 @@ see
 
 **1. Check whether the key apple is present in dictionary price.**
 ```diff
-price = {"grape": 35, "apple": 50, "orange": 60}
-print("apple" in price.keys())
+->>> price = {"grape": 35, "apple": 50, "orange": 60}
+->>> print("apple" in price.keys())
 ```
 **2.  Check whether the key peach is present in dictionary price.**
 ```diff
-price = {"grape": 35, "apple": 50, "orange": 60}
-fruits = set(price.keys())
-print('peach' in fruits)
+->>> price = {"grape": 35, "apple": 50, "orange": 60}
+->>> fruits = set(price.keys())
+->>> print('peach' in fruits)
 ```
 **3. Find the element with maximum length.** 
 ```diff
-languages = ('Python', 'C++', 'Java', 'Perl')
-print(max(languages, key = len))
+->>> languages = ('Python', 'C++', 'Java', 'Perl')
+->>> print(max(languages, key = len))
 ```
 ** 4. Find the maximum number in the below list.** 
 ```diff
-numbers = [16, 29, 35, 90, 65, 167, 98]
-print(max(numbers))
+->>> numbers = [16, 29, 35, 90, 65, 167, 98]
+->>> print(max(numbers))
 ```
 
 **5. Find the number with highest last digit** 
 
 ```diff
-numbers = [16, 29, 35, 90, 65, 167, 98]
+->>> numbers = [16, 29, 35, 90, 65, 167, 98]
 ```
 **Method 1**
 ```diff
 def last(num):
     return num%10
 
-print (max(numbers, key=last))
+->>> print (max(numbers, key=last))
 ```
 **Method 2**
 ```diff
@@ -1156,11 +1156,11 @@ def last(num):
     num = str(num)
     return num[-1]
 
-print (max(numbers, key=last))
+->>> print (max(numbers, key=last))
 ```
 **5. Find the longest element in the list; in case of conflict find the one with highest first character**
 ```diff
-languages = ['Python', 'C++', 'Java', 'Perl', 'George']
+->>> languages = ['Python', 'C++', 'Java', 'Perl', 'George']
 
 def largest(lang):
     count = 0
@@ -1169,27 +1169,27 @@ def largest(lang):
             count = count + 1
     return len(lang), count
 
-print (max(languages, key=largest))
+->>> print (max(languages, key=largest))
 ```
 **6. Print list elements along with their corresponding indices.**
 ```diff
-languages = ['Python', 'C++', 'Java', 'Perl']
-list1 = list(enumerate(languages))
-for num, lang in list1:
-    print ("{0} is at index {1}".format(lang, num))
+->>> languages = ['Python', 'C++', 'Java', 'Perl']
+->>> list1 = list(enumerate(languages))
+->>> for num, lang in list1:
+-          print ("{0} is at index {1}".format(lang, num))
 ```
 **7. Assign student registration numbers starting from 11100 and print the names and corresponding numbers.**
 ```diff
-students = ['Alex', 'Veronika', 'Martin', 'Sowmya']
+->>> students = ['Alex', 'Veronika', 'Martin', 'Sowmya']
 
-for i in enumerate(students, 11100):
-    print ("{0}'s reg. number is {1}".format(i[1], i[0]))
+->>> for i in enumerate(students, 11100):
+-    print ("{0}'s reg. number is {1}".format(i[1], i[0]))
 ```
 **8. Enumerate dictionary keys.**
 ```diff
-profits = {"Google": 10.98, "Nokia": 3.45, "Siemens": 2.67}
+->>> profits = {"Google": 10.98, "Nokia": 3.45, "Siemens": 2.67}
 
-print(list(enumerate(profits.keys())))
+->>> print(list(enumerate(profits.keys())))
 ```
 ### Reversing a tuple
 ```diff
