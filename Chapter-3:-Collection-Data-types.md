@@ -1191,14 +1191,17 @@ profits = {"Google": 10.98, "Nokia": 3.45, "Siemens": 2.67}
 
 print(list(enumerate(profits.keys())))
 ```
-Reversing a tuple
+### Reversing a tuple
+```diff
 ->>> languages = ('Python', 'C++', 'Java', 'Perl', 'George']) ->>> print(tuple(reversed(languages))) ('George', 'Perl', 'Java', 'C++', 'Python')
 
 ->>> names = ['d', 'b', 'a', 'c'] ->>> marks = [10, 30, 20, 19] ->>> print(list(zip(names, marks))) [('d', 10), ('b', 30), ('a', 20), ('c', 19)]
 
 ->>> prices = { ->>> 'ACME': 45.23, ->>> 'AAPL': 612.78, ->>> 'IBM': 205.55, ->>> 'HPQ': 37.20, ->>> 'FB': 10.75 ->>> }
+```
 
-Find min and max price
+### Find min and max price
+```diff
 ->>> min_price = min(zip(prices.values(), prices.keys())) ->>> print('min price:', min_price) min price: (10.75, 'FB')
 
 ->>> max_price = max(zip(prices.values(), prices.keys())) ->>> print('max price:', max_price) max price: (612.78, 'AAPL')
@@ -1206,13 +1209,15 @@ Find min and max price
 ->>> print('sorted prices:') ->>> prices_sorted = sorted(zip(prices.values(), prices.keys())) ->>> for price, name in prices_sorted: ->>> print(' ', name, price) sorted prices: FB 10.75 HPQ 37.2 ACME 45.23 IBM 205.55 AAPL 612.78
 
 ->>> price = dict(zip(prices.values(), prices.keys())) ->>> price {10.75: 'FB', 205.55: 'IBM', 612.78: 'AAPL', 45.23: 'ACME', 37.2: 'HPQ'}
+```
 
-Programming Practice:
-7. The below dictionary ip_access consists of a list of IP addresses along with their number of access to a particular website. ip_access = {"48.21.210.112": 9, "110.48.210.54": 5, "180.237.190.30": 5}
+### Programming Practice:
+
+**7. The below dictionary ip_access consists of a list of IP addresses along with their number of access to a particular website. ip_access = {"48.21.210.112": 9, "110.48.210.54": 5, "180.237.190.30": 5}**
 
 Sort the items on the basis of (i) IP addresses, (ii) number of attempts (if there is conflict use IP addresses as the tie breaker)
 
-8. In the below dictionary, sort the values in descending order, and display keys and values in the sorted order. items = {'a': 34, 'cd': 68, 'gf': 25, 'me': 2.4, 'abc': -2.25, 'fg': -0.23}
+**8. In the below dictionary, sort the values in descending order, and display keys and values in the sorted order.** items = {'a': 34, 'cd': 68, 'gf': 25, 'me': 2.4, 'abc': -2.25, 'fg': -0.23}
 
 Expected output: [('cd', 68), ('a', 34), ('gf', 25), ('me', 2.4), ('fg', -0.23), ('abc', -2.25)]
 
