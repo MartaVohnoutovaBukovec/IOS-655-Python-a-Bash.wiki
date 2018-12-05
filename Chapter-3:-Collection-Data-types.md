@@ -1114,6 +1114,107 @@ see
 
 ** Copying Collections
 
+### Examples
+
+**1. Check whether the key apple is present in dictionary price.**
+```diff
+price = {"grape": 35, "apple": 50, "orange": 60}
+print("apple" in price.keys())
+```
+**2.  Check whether the key peach is present in dictionary price.**
+```diff
+price = {"grape": 35, "apple": 50, "orange": 60}
+fruits = set(price.keys())
+print('peach' in fruits)
+```
+**3. Find the element with maximum length.** 
+```diff
+languages = ('Python', 'C++', 'Java', 'Perl')
+print(max(languages, key = len))
+```
+** 4. Find the maximum number in the below list.** 
+```diff
+numbers = [16, 29, 35, 90, 65, 167, 98]
+print(max(numbers))
+```
+
+**5. Find the number with highest last digit** 
+
+```diff
+numbers = [16, 29, 35, 90, 65, 167, 98]
+```
+**Method 1**
+```diff
+def last(num):
+    return num%10
+
+print (max(numbers, key=last))
+```
+**Method 2**
+```diff
+def last(num):
+    num = str(num)
+    return num[-1]
+
+print (max(numbers, key=last))
+```
+**5. Find the longest element in the list; in case of conflict find the one with highest first character**
+```diff
+languages = ['Python', 'C++', 'Java', 'Perl', 'George']
+
+def largest(lang):
+    count = 0
+    for i in lang:
+        if i.lower() in "aeiou":
+            count = count + 1
+    return len(lang), count
+
+print (max(languages, key=largest))
+```
+**6. Print list elements along with their corresponding indices.**
+```diff
+languages = ['Python', 'C++', 'Java', 'Perl']
+list1 = list(enumerate(languages))
+for num, lang in list1:
+    print ("{0} is at index {1}".format(lang, num))
+```
+**7. Assign student registration numbers starting from 11100 and print the names and corresponding numbers.**
+```diff
+students = ['Alex', 'Veronika', 'Martin', 'Sowmya']
+
+for i in enumerate(students, 11100):
+    print ("{0}'s reg. number is {1}".format(i[1], i[0]))
+```
+**8. Enumerate dictionary keys.**
+```diff
+profits = {"Google": 10.98, "Nokia": 3.45, "Siemens": 2.67}
+
+print(list(enumerate(profits.keys())))
+```
+Reversing a tuple
+->>> languages = ('Python', 'C++', 'Java', 'Perl', 'George']) ->>> print(tuple(reversed(languages))) ('George', 'Perl', 'Java', 'C++', 'Python')
+
+->>> names = ['d', 'b', 'a', 'c'] ->>> marks = [10, 30, 20, 19] ->>> print(list(zip(names, marks))) [('d', 10), ('b', 30), ('a', 20), ('c', 19)]
+
+->>> prices = { ->>> 'ACME': 45.23, ->>> 'AAPL': 612.78, ->>> 'IBM': 205.55, ->>> 'HPQ': 37.20, ->>> 'FB': 10.75 ->>> }
+
+Find min and max price
+->>> min_price = min(zip(prices.values(), prices.keys())) ->>> print('min price:', min_price) min price: (10.75, 'FB')
+
+->>> max_price = max(zip(prices.values(), prices.keys())) ->>> print('max price:', max_price) max price: (612.78, 'AAPL')
+
+->>> print('sorted prices:') ->>> prices_sorted = sorted(zip(prices.values(), prices.keys())) ->>> for price, name in prices_sorted: ->>> print(' ', name, price) sorted prices: FB 10.75 HPQ 37.2 ACME 45.23 IBM 205.55 AAPL 612.78
+
+->>> price = dict(zip(prices.values(), prices.keys())) ->>> price {10.75: 'FB', 205.55: 'IBM', 612.78: 'AAPL', 45.23: 'ACME', 37.2: 'HPQ'}
+
+Programming Practice:
+7. The below dictionary ip_access consists of a list of IP addresses along with their number of access to a particular website. ip_access = {"48.21.210.112": 9, "110.48.210.54": 5, "180.237.190.30": 5}
+
+Sort the items on the basis of (i) IP addresses, (ii) number of attempts (if there is conflict use IP addresses as the tie breaker)
+
+8. In the below dictionary, sort the values in descending order, and display keys and values in the sorted order. items = {'a': 34, 'cd': 68, 'gf': 25, 'me': 2.4, 'abc': -2.25, 'fg': -0.23}
+
+Expected output: [('cd', 68), ('a', 34), ('gf', 25), ('me', 2.4), ('fg', -0.23), ('abc', -2.25)]
 
 
  
