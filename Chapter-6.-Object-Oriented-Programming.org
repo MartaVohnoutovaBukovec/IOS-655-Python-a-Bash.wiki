@@ -1197,6 +1197,55 @@ class Agent:
 <class '__main__.Apartment'>
 >>> type(byt.display)
 <class 'method'>
+->>>
+Another example
+
+class Warrior():
+
+    def __init__(self,health=50,is_alive = True):
+        self.health = 50        
+        self.is_alive = (health >= 0)
+        self.attack = 5
+        
+
+class Knight(Warrior):
+
+    def __init__(self, health = 50,is_alive = True, axe=66):
+        super().__init__(health,is_alive)        
+        self.attack = 7
+        self.axe = axe
+        
+                
+
+def fight(fighter1,fighter2):
+    while fighter1.is_alive and fighter2.is_alive:
+        fighter2.health -= fighter1.attack        
+        fighter2.is_alive = (fighter2.health >= 0)        
+        if fighter2.is_alive:
+            fighter1.health -= fighter2.attack
+            fighter1.is_alive = (fighter1.health >= 0)
+    
+    return fighter1.is_alive   
+
+
+chuck = Warrior()
+bruce = Warrior()
+carl = Knight()
+dave = Warrior()
+
+print(fight(chuck, bruce))
+print(fight(dave, carl))
+print(chuck.is_alive)
+print(bruce.is_alive)
+print(carl.is_alive)
+print(dave.is_alive)
+
 ->>> 
+True
+False
+True
+False
+True
+False
 ```
 
