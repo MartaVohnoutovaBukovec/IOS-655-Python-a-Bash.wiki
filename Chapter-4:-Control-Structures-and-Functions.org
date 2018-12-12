@@ -391,6 +391,29 @@ all is defined, order is different
 ->>> shorten(a,12,"-")
 'vghsagdufg -'
 ->>> 
+More examples
+# raise exception
+# Marta
+
+i=5
+try:
+    assert i==0
+except AssertionError as err:
+    print('What a stupid guy ',i,err)
+
+a=[1,2,3]
+try:
+    print(a[5])
+except IndexError as err:
+    print(err.args)
+
+
+if i == 0:
+    print(i)
+elif i == 1:
+    print(i)
+else:
+    raise AssertionError("Unexpected value!", i)
 
 ```
 This is followed also normally in Python and we do not realized it.
