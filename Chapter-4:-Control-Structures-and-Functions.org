@@ -103,6 +103,33 @@ else:
 finally:
    finally_suite
 
+Example:
+a=[1,2,3]
+for i in range(0,4):
+    try:
+        x=a[i]
+        print(i,'Spravne')
+    except IndexError as variable1:
+        print(i,variable1.args,'Zaloguji, ze se provedlo spatne')
+    except Exception as variableN:
+        print(i,variableN.args,'Zaloguji, ze se provedlo spatne')        
+    else:
+        print(i,'Zaloguji, ze se provedlo spravne')
+    finally:
+        print(i,'Finally je tu vzdy')
+
+0 Spravne
+0 Zaloguji, ze se provedlo spravne
+0 Finally je tu vzdy
+1 Spravne
+1 Zaloguji, ze se provedlo spravne
+1 Finally je tu vzdy
+2 Spravne
+2 Zaloguji, ze se provedlo spravne
+2 Finally je tu vzdy
+3 ('list index out of range',) Zaloguji, ze se provedlo spatne
+3 Finally je tu vzdy
+
 ->>> while True print('It is True')
 SyntaxError: invalid syntax
 ->>> 
