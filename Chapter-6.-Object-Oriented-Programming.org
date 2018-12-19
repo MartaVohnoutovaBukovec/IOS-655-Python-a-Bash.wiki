@@ -55,7 +55,7 @@ Behavior is action. It is defined by specific class of objects and accept parame
 
 *Inheritance* - what is in common
 
-[[http://images.devshed.com/da/stories/An%20Overview%20of%20Java/image2.jpg]]
+[[https://www.python-course.eu/images/inheritance.png]]
 
 
 *** Composition and inheritance
