@@ -1247,5 +1247,57 @@ True
 False
 True
 False
+
+# another example
+
+'''
+Object Oriented Python marta UAI735i
+1
+'''
+class warrior():
+    def __init__(self, name,weapon = 'axe', health = 50, attack = 5):
+        self.name = name
+        self.weapon = weapon
+        self.health = health
+        self.attack = attack
+
+    def introduction(self):
+        print('My name is {0} health is {1} attack strength is {2}'.format(self.name,self.health, self.attack))
+        
+    def fight(self):
+        print("{0} has {1}".format(self.name,self.weapon))
+'''
+polymorhism
+'''
+class knight(warrior):  
+    def __init__(self, name):         # name is positional, health not      
+        super().__init__(name)
+        self.attack=7
+        self.weapon = 'two-hand-sword'
+        skills='boxing'
+        self.skills = skills
+
+    def fight(self):
+        print("{0} has {1}, health is {2} and he knows {3}".format(self.name,self.weapon,self.health,self.skills))
+        
+'''
+Duck typing
+'''
+
+def duck(what):
+    what.fight()
+
+manA=warrior('Michal')
+manB=knight('Elmar')
+manA.introduction()
+duck(manA)
+manB.introduction()
+duck(manB)
+
+print(dir(manA))      
+print(manA.__class__.__name__,manB.__class__.__name__)
+print(manA.__module__)
+
+
 ```
 
