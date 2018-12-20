@@ -100,5 +100,67 @@ Packages are namespaces which contain multiple packages and modules themselves. 
 Each package in Python is a directory which MUST contain a special file called /__init__.py/. This file can be empty, and it indicates that the directory it contains is a Python package, so it can be imported the same way a module can be imported.
 If we create a directory called /marta/, which marks the package name, we can then create a module inside that package called /bar/. We also must not forget to add the /*__init__.py*/ file inside the /marta/ directory.
 
+------------------
+** Deep copy and Shallow copy
+*** Shallow Copy
 
+A shallow copy creates a new object which stores the reference of the original elements.
 
+So, a shallow copy doesn't create a copy of nested objects, instead it just copies the reference of nested objects. This means, a copy process does not recurse or create copies of nested objects itself.
+```diff
+import copy
+old_list = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+new_list = copy.copy(old_list)
+
+print("Old list:", old_list)
+print("New list:", new_list)
+
+Old list: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+New list: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+new_list = copy.copy(old_list)
+
+#append - add to the end
+
+old_list.append([4, 4, 4])
+
+print("Old list:", old_list)
+print("New list:", new_list)
+
+Old list: [[1, 1, 1], [2, 2, 2], [3, 3, 3], [4, 4, 4]]
+New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+
+#Adding new nested object using Shallow copy
+old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+new_list = copy.copy(old_list)
+
+old_list[1][1] = 'AA'
+
+print("Old list:", old_list)
+print("New list:", new_list)
+```
+*** Deep copy
+```diff
+import copy
+
+old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+new_list = copy.deepcopy(old_list)
+
+print("Old list:", old_list)
+print("New list:", new_list)
+
+Old list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+
+# add nested data 
+old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+new_list = copy.deepcopy(old_list)
+
+old_list[1][0] = 'BB'
+
+print("Old list:", old_list)
+print("New list:", new_list)
+
+Old list: [[1, 1, 1], ['BB', 2, 2], [3, 3, 3]]
+New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
