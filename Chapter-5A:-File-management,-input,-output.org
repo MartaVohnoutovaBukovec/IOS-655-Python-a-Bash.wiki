@@ -136,3 +136,50 @@ Import the module /os/
 | /os.chdir("newdir")/ |change the current position to the directory |
 | /os.getcwd()/ |displays the current directory |
 | /os.rmdir('dirname')/ |revoves directory |
+
+** csv files
+
+```diff
+import csv
+
+with open('employee_birthday.txt') as csv_file:
+    csv_reader = csv.reader(csv_file, delimiter=',')
+    line_count = 0
+    for row in csv_reader:
+        if line_count == 0:
+            print(f'Column names are {", ".join(row)}')
+            line_count += 1
+        else:
+            print(f'\t{row[0]} works in the {row[1]} department, and was born in {row[2]}.')
+            line_count += 1
+    print(f'Processed {line_count} lines.')
+```
+*** Optional Python CSV reader Parameters
+
+The reader object can handle different styles of CSV files by specifying additional parameters, some of which are shown below:
+
+    *delimiter* specifies the character used to separate each field. The default is the comma (',').
+
+    *quotechar* specifies the character used to surround fields that contain the delimiter character. The default is a double quote (' " ').
+
+    *escapechar* specifies the character used to escape the delimiter character, in case quotes aren’t used. The default is no escape character.
+
+*** Writing CSV Files With csv
+
+You can also write to a CSV file using a writer object and the .write_row() method:
+```diff
+import csv
+
+with open('employee_file.csv', mode='w') as employee_file:
+    employee_writer = csv.writer(employee_file, delimiter=',', quotechar='"', quoting=csv.QUOTE_MINIMAL)
+
+    employee_writer.writerow(['John Smith', 'Accounting', 'November'])
+    employee_writer.writerow(['Erica Meyers', 'IT', 'March'])
+```
+The *quotechar optional parameter* tells the writer which character to use to quote fields when writing. Whether quoting is used or not, however, is determined by the quoting optional parameter:
+
+    If quoting is set to *csv.QUOTE_MINIMAL*, then .writerow() will quote fields only if they contain the delimiter or the quotechar. This is the default case.
+    If quoting is set to *csv.QUOTE_ALL*, then .writerow() will quote all fields.
+    If quoting is set to *csv.QUOTE_NONNUMERIC*, then .writerow() will quote all fields containing text data and convert all numeric fields to the float data type.
+    If quoting is set to *csv.QUOTE_NONE*, then .writerow() will escape delimiters instead of quoting them. In this case, you also must provide a value for the escapechar optional parameter.
+
