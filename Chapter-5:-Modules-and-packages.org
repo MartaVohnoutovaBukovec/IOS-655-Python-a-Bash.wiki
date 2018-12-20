@@ -108,59 +108,81 @@ A shallow copy creates a new object which stores the reference of the original e
 
 So, a shallow copy doesn't create a copy of nested objects, instead it just copies the reference of nested objects. This means, a copy process does not recurse or create copies of nested objects itself.
 ```diff
-import copy
-old_list = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-new_list = copy.copy(old_list)
+->>> import copy
+->>>old_list = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+->>>new_list = copy.copy(old_list)
 
-print("Old list:", old_list)
-print("New list:", new_list)
+->>> print("Old list:", old_list)
+->>> print("New list:", new_list)
 
-Old list: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-New list: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+->>> Old list: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+->>> New list: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 
-old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
-new_list = copy.copy(old_list)
+->>> old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+->>> new_list = copy.copy(old_list)
 
 #append - add to the end
 
-old_list.append([4, 4, 4])
+->>> old_list.append([4, 4, 4])
 
-print("Old list:", old_list)
-print("New list:", new_list)
+->>> print("Old list:", old_list)
+->>> print("New list:", new_list)
 
 Old list: [[1, 1, 1], [2, 2, 2], [3, 3, 3], [4, 4, 4]]
 New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
 
 #Adding new nested object using Shallow copy
-old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
-new_list = copy.copy(old_list)
+->>> old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+->>> new_list = copy.copy(old_list)
 
-old_list[1][1] = 'AA'
+->>> old_list[1][1] = 'AA'
 
-print("Old list:", old_list)
-print("New list:", new_list)
+->>> print("Old list:", old_list)
+->>> print("New list:", new_list)
 ```
 *** Deep copy
+A deep copy creates a new object and recursively adds the copies of nested objects present in the original elements.
 ```diff
-import copy
+->>> import copy
 
-old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
-new_list = copy.deepcopy(old_list)
+->>> old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+->>> new_list = copy.deepcopy(old_list)
 
-print("Old list:", old_list)
-print("New list:", new_list)
+->>> print("Old list:", old_list)
+->>> print("New list:", new_list)
 
 Old list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
 New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
 
+
 # add nested data 
-old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
-new_list = copy.deepcopy(old_list)
+->>> old_list = [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+->>> new_list = copy.deepcopy(old_list)
 
-old_list[1][0] = 'BB'
+->>> old_list[1][0] = 'BB'
 
-print("Old list:", old_list)
-print("New list:", new_list)
+->>> print("Old list:", old_list)
+->>> print("New list:", new_list)
 
 Old list: [[1, 1, 1], ['BB', 2, 2], [3, 3, 3]]
 New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
+
+# and see
+->>> a
+[2, 3, 4, 88, 9999]
+->>> b=copy.copy(a)
+->>> c=deepcopy(a)
+->>> id(a)
+140569946565704
+->>> id(b)
+140569921928520
+->>> id(c)
+140569947011400
+->>> d=a
+->>> id(d)
+140569946565704
+->>> a.append(123456)
+->>> print(a,b,c,d)
+[2, 3, 4, 88, 9999, 123456] [2, 3, 4, 88, 9999] [2, 3, 4, 88, 9999] [2, 3, 4, 88, 9999, 123456]
+->>> 
+```
