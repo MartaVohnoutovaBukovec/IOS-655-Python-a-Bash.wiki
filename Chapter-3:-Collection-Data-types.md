@@ -1201,6 +1201,18 @@ def largest(lang):
 ->>> print(list(zip(names, marks))) [('d', 10), ('b', 30), ('a', 20), ('c', 19)]
 
 ->>> prices = {'ACME': 45.23,  'AAPL': 612.78,  'IBM': 205.55,  'HPQ': 37.20,  'FB': 10.75  }
+
+# another example
+->>> a=[4, 5, 6, 7]
+->>> b=[8, 9, 1, 12]
+->>> c=[4,8,15,7]
+->>> map(lambda i,j: i+j, a,b)
++<map object at 0x02DE2730>
+->>> [ (lambda i,j: i+j) for i,j in zip(a,b)]
+[<function <listcomp>.<lambda> at 0x02DE1F60>, <function <listcomp>.<lambda> at 0x02DE1FA8>, <function <listcomp>.<lambda> at 0x02DF9030>, <function <listcomp>.<lambda> at 0x02DF9078>]
+->>> list(map(lambda i,j: i+j, a,b))
+[12, 14, 7, 19]
+
 ```
 
 ### Find min and max price
