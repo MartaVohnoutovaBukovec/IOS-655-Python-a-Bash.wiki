@@ -65,7 +65,7 @@ coding
 ->>> locale.getpreferredencoding()
 'UTF-8'
 ```
-*** Numeric Operators and Functions
+### Numeric Operators and Functions
 
 |Syntax |Description|
 |-------------------|---------------------------------------------------------------------------------------|
@@ -84,7 +84,7 @@ coding
 |pow(x, y, z)|faster alternative to (x ** y) % z|
 |round(x, n)| Returns x rounded to n integral digits if n is a negative int or returns x rounded to n decimal places if n is a positive int, the returned value has the same type as x|
 
-** Integer Conversion Functions
+## Integer Conversion Functions
 
 |Syntax |Description|
 |-------------------|---------------------------------------------------------------------------------------|
@@ -104,7 +104,7 @@ coding
 |i >> j| Shifts i right by j bits; like i // (2<sup>j</sup>) without overflow checking|
 |~i| Inverts i ’s bits|
 
-*** Boolean
+### Boolean
 _and or not_
 
 ```diff
@@ -118,7 +118,7 @@ True
 ->>> a is True
 True
 ```
-*** Floating point
+### Floating point
 Python provides three kinds of floating-point values: the built-in _float_ and _complex_ types, and the _decimal_. If an operation is attempted using incompatible types, a _TypeError_ exception is raised.
 
 ```diff
@@ -136,7 +136,7 @@ ab <class 'str'>
 [1, 2, 5] <class 'list'>
 ```
 
-** Try it practically
+### Try it practically
 ```diff
 ->>> import math as m
 ->>> from decimal import Decimal as d
@@ -152,7 +152,7 @@ Decimal('3.141592653589793115997963468544185161590576171875')
 Decimal('3.1415926535898')
 
 ```
-*** Math Module’s Functions and Constants
+### Math Module’s Functions and Constants
 
 |Syntax |Description|
 |------------|-------------------------------------------------------------------------------|
@@ -195,7 +195,7 @@ Decimal('3.1415926535898')
 |math.trunc(x) |Returns the whole part of x as an int ; same as int(x)|
 
 
-*** Complex Numbers
+### Complex Numbers
 ```diff
 ->>> for i in [3.5+2j , 0.5j , 4+0j , -1-3.7j]:
 -	print(i,type(i))
@@ -214,7 +214,7 @@ Decimal('3.1415926535898')
 -0.5j
 
 ```
-*** Decimal Numbers
+### Decimal Numbers
 Higher precision. Imported module, try _dir(decimal)_
 ```diff
 ->>> import decimal as d
@@ -233,7 +233,7 @@ Decimal('21.9047619047619047619047619047619047619047619047619047619047619048')
 Decimal('7.3688738651547538438535411842167377471923828125')
 
 ```
-** Strings
+## Strings
 String is surrounded by **"'** or **"""**
 If "text" is used, you can use ' inside and opposite. If you want to use the same quotas **\** must precede.
 
@@ -263,14 +263,14 @@ so this particular string is actually only two lines long."""
 |\v |ASCII vertical tab (VT)|
 |\xhh |Character with the given 8-bit hexadecimal value|
 
-**Try it**
+## Try it
 ```diff
 ->>> print("\N{colon}")
 :
 ```
 If we need more sophisticated formatting and more escape sequences - use
 
-*** Raw formatting
+### Raw formatting
 ```diff
 ->>> phone2 = re.compile(r"^((?:[(]\d+[)])?\s*\d+(?:-\d+)?)$")
 ->>> print(phone2.pattern)
@@ -319,9 +319,9 @@ You can combine
 >>> "I need some \u26FE"
 'I need some ⛾'
 ```
-*** Comparing Strings
-**** Problems
-*** Various representations in Unicode and UTF-8. 
+### Comparing Strings
+#### Problems
+#### Various representations in Unicode and UTF-8. 
 One of solution is **normalization** 
 (this is a normalization method—three others are also available,** "NFC" , "NFD" , and "NFKD"** )
 ```diff
@@ -330,11 +330,11 @@ One of solution is **normalization**
 '⛾'
 ```
 
-*** Sorting
+###  Sorting
 Different alphabetic order for national alphabets. By default, Python using Unicode code points. Late we will see other options.
 The whole issue of sorting Unicode strings is explained in detail in the Unicode Collation Algorithm document ( unicode.org/reports/tr10 ).
 
-*** Slicing and Striding and Sorting Strings
+###  Slicing and Striding and Sorting Strings
 |||||||||||||||
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
 |s[-14] |s[-13] |s[-12] |s[-11] |s[-10] |s[-9] |s[-8] |s[-7] |s[-6] |s[-5] |s[-4] |s[-3] |s[-2] |s[-1]|
@@ -377,20 +377,20 @@ Try
 'rtia or'
 ```
 
-*** Sorting
+###  Sorting
 [see](https://docs.python.org/3/howto/sorting.html#sortinghowto)
 ```diff
 ->>> "".join(sorted(a,reverse=True))
 'ytsrronniieaTL '
 ```
-*** String Operators and Methods
+###  String Operators and Methods
 try 
 
 1.  join
 1.  \+
 1.  \*
 
-*** ValueError - exception on failure
+###  ValueError - exception on failure
 
 
 |Syntax |Description|
@@ -557,8 +557,8 @@ ValueError: invalid literal for int() with base 10: '②'
 '②'
 ```
 
-*** String Formatting with the str.format() Method
-**** Formats
+### String Formatting with the str.format() Method
+#### Formats
 The replacement field can have any of the following general syntaxes:
 1. {field_name}
 1. {field_name!conversion}
@@ -636,7 +636,7 @@ Biteorder
 [77, 97, 114, 116, 97, 32, 86, 111, 104, 110, 111, 117, 116, 111, 118, 97]
 ->>> 
 ```
-*** Labda example of use
+### Labda example of use
 ```diff
 #attempt
 
@@ -654,7 +654,7 @@ for x in range(len(b)):
 print(" ".join(c))
 ```
 
-*** Table of Contents - formatting
+### Table of Contents - formatting
 
 1. Basic formatting
 1. Value conversion
@@ -670,7 +670,7 @@ print(" ".join(c))
 1. Parametrized formats
 1. Custom objects
 
-*** Basic formatting - new formula
+### Basic formatting - new formula
 ```diff
 ->>> a='{} {}'.format('one', 'two')
 ->>> a
@@ -686,7 +686,7 @@ Old formula also works
 'one two'
 ```
 
-*** Value conversion
+### Value conversion
 data.py
 ```diff
 class Data(object):
@@ -707,7 +707,7 @@ class Data(object):
 ```
 The new-style simple formatter calls by default the `__format__()` method of an object for its representation. If you just want to render the output of str(...) or repr(...) you can use the `!s` or `!r` conversion flags.
 
-*** Padding and aligning strings, truncating
+### Padding and aligning strings, truncating
 ```diff
 ->>> '{:>10}'.format('test')
 '      test'
@@ -742,7 +742,7 @@ The new-style simple formatter calls by default the `__format__()` method of an 
 ->>> "{0} {0!s} {0!r} {0!a}".format(d("93.4"))
 "93.4 93.4 Decimal('93.4') Decimal('93.4')"
 ```
-*** Named placeholders
+### Named placeholders
 ```diff
 ->>> kings = {'king': 'Joffrey Baratheon', 'queen': 'Daenerys Targaryen'}
 ->>> '{queen} and {king}'.format(**kings)
@@ -771,7 +771,7 @@ class GoT(object):
 ->>> '{p.hero} and his sister {p.sister}'.format(p=GoT())
 'Jon Snow and his sister Arya Stark'
 ```
-*** Date and time formats
+### Date and time formats
 ```diff
 ->>> import datetime
 ->>> print (time.strftime("%Y:%M:%D:%H:%M:%S"))
@@ -789,7 +789,7 @@ class GoT(object):
 26
 >>> datetime.datetime.now().second
 32
-*** Parameters
+### Parameters
 ```diff
 >>> '{0:.{prec}} = {1:.{prec}f}'.format('Gibberish', 2.7182, prec=3)
 'Gib = 2.718'
@@ -798,7 +798,7 @@ class GoT(object):
 ' 3.14'
 ```
 
-*** Custom object formatting
+### Custom object formatting
 ```diff
 class cust_object(object):
 
@@ -812,8 +812,8 @@ class cust_object(object):
 ->>> '{:my-own-format}'.format(cust_object())
 'I is a very flexible thing.'
 ```
-*** Volunteer
-*** Unicode table from 9000 to 11111
+### Volunteer
+### Unicode table from 9000 to 11111
 
 |decimal |hexadecimal | character | unicode name |
 |------- |------------| ----------| -------------------------------------------------|
@@ -821,15 +821,15 @@ class cust_object(object):
 |10019|2723|✣ |Four Balloon-Spoked Asterisk|
 |10020|2724|✤ |Heavy Four Balloon-Spoked Asterisk|
 
-*** Volunteer
-*** Transposition cipher with a key, encryption and decryption (duplicities allowed)
+### Volunteer
+### Transposition cipher with a key, encryption and decryption (duplicities allowed)
 A key "python"
 A string "I have a cat her name is Tit and on the mat she loves to sit"
 
 
 
-** Excercise - Vigenere cipher
-*** Principle
+##  Excercise - Vigenere cipher
+### Principle
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere_table.jpg]
 
 [Vigenere table]]
@@ -838,7 +838,7 @@ A string "I have a cat her name is Tit and on the mat she loves to sit"
 
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/Vigenere%20brief%20development%20diagram%20-%20Page%201.png]]
 
-*** Coding
+### Coding
 ```diff
 ->>> a="Příšerně žluťoučký kůň úpěl ďábelské ódy"
 ->>> a.encode("utf8"),a.encode("utf16")
@@ -850,7 +850,7 @@ A string "I have a cat her name is Tit and on the mat she loves to sit"
 ```
 
 
-** Program Vigenere cipher
+## Program Vigenere cipher
 ```diff
 # Module mCipher
 # Vigerere cipher function
@@ -897,7 +897,7 @@ def vigenere(s,k,en):
 ```
 
 
-*** Imports
+## Imports
 We have a programm **mCipher** with one definition **vigenere** and it is saved in **python library**. 
 We can import it as a module and have three ways.
 
@@ -915,7 +915,7 @@ We can import it as a module and have three ways.
 'IHAVEACATHERNAMEISTIT'
 ```
 
-** Excercise - convert any number base to any number base
+## Excercise - convert any number base to any number base
 
 ```diff
 any number base to 10-base
@@ -930,11 +930,12 @@ or
 
 ->>> oct(12456897)
 '0o57411701'
+```
+## Example program
+any base to any base function example
+Function definition is here
 
-** Example program
-# any base to any base function example
-# Function definition is here
-
+```diff
 def base_to_base(s_in,b_in,b_out):
    return str_base(int(str(s_in),b_in),"0123456789abcdefghijklmnopqrstuvwxyz"[:b_out])
    
