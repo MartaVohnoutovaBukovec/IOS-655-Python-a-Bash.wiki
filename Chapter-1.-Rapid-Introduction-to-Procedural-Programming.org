@@ -532,6 +532,47 @@ TypeError: 'int' object is not iterable
 ```
 The arguments are optional and multiple arguments must be comma-separated. Every Python function has a return value; this defaults to None unless we return from the function using the syntax return value , in which case value is returned. The return value can be just one value or a tuple of values. The return value can be ignored by the caller, in which case it is simply thrown away. Note that def is a statement that works in a similar way to the assignment operator. When def is executed a function object is created and an object reference with the specified name is created and set to refer to the function object. Since functions are objects, they can be stored in collection data types and passed as arguments to other functions, as we will see in later chapters.
 
+*** Mighty Python - if two do the same - it is not the same
+[[https://py.checkio.org/en/mission/feed-pigeons/][Task]] 
+
+*** One solution
+```diff
+def checkio(wheat):
+   p = [0]
+   eaten=0
+   for m in range(1,105):
+      p.append(m + p[len(p)-1])
+      
+      if sum(p) >= wheat:
+         print(p,eaten,wheat)
+         break
+      eaten=sum(p)
+      
+   if ((wheat - eaten)-p[len(p)-2]) >= 0:
+      return wheat - eaten
+   else:
+      return p[len(p)-2]
+```
+
+*** Best of the best solution
+```diff
+"""Determine the number of (greedy) pigeons who will be fed."""
+import itertools
+
+def checkio(food):
+    """Given a quantity of food, return the number of pigeons who will eat."""
+    pigeons = 0
+    for t in itertools.count(1):
+        if pigeons + t > food:
+            # The food will be consumed this time step.
+            # All pigeons around last time were fed, and there is enough food
+            # this time step to feed 'food' pigeons, so return the max of each.
+            return max(pigeons, food)
+        # Increase pigeons, decrease food.
+        pigeons += t
+        food -= pigeons
+```
+
 * Examples
 ** Try this 
 
