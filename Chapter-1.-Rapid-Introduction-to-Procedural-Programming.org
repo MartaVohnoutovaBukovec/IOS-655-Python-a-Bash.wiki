@@ -535,6 +535,8 @@ The arguments are optional and multiple arguments must be comma-separated. Every
 *** Mighty Python - if two do the same - it is not the same
 [[https://py.checkio.org/en/mission/feed-pigeons/][Task]] 
 
+[[https://py-static.checkio.org/media/task/media/5b95da44195b4fbf935c35bb33e1bfb5/pigeons.png]]
+
 *** One solution
 ```diff
 def checkio(wheat):
