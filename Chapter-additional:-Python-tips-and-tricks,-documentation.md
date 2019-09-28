@@ -33,7 +33,7 @@
 ->>> sorted(xs.items(), key=operator.itemgetter(1))
 [('d', 1), ('c', 2), ('b', 3), ('a', 4)]
 ```
-### Different ways to test multiple flags at once in Python
+#### Different ways to test multiple flags at once in Python
 ```diff
 x, y, z = 0, 1, 0
 
