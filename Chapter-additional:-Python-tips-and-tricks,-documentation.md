@@ -61,9 +61,9 @@ if any((x, y, z)):
 ->>> z1=dict(zip(x,y))
 ->>> z1
 {'a': 'c', 'b': 'b'}  # WRONG
->>> z2=x.copy()
->>> z2.update(y)
->>> z2
+->>> z2=x.copy()
+->>> z2.update(y)
+->>> z2
 {'a': 1, 'c': 4, 'b': 3}
 
 ->>> z3 = dict(x.items() | y.items())
