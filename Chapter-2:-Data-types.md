@@ -335,9 +335,11 @@ Different alphabetic order for national alphabets. By default, Python using Unic
 The whole issue of sorting Unicode strings is explained in detail in the Unicode Collation Algorithm document ( unicode.org/reports/tr10 ).
 
 ###  Slicing and Striding and Sorting Strings
-|||||||||||||||
-|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
-|s[-14] |s[-13] |s[-12] |s[-11] |s[-10] |s[-9] |s[-8] |s[-7] |s[-6] |s[-5] |s[-4] |s[-3] |s[-2] |s[-1]|
+
+
+| | | | | | | | | | | | | | | |
+|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
+|s[-15]|s[-14] |s[-13] |s[-12] |s[-11] |s[-10] |s[-9] |s[-8] |s[-7] |s[-6] |s[-5] |s[-4] |s[-3] |s[-2] |s[-1]| 
 |T|y|r|i|o|n| |L|a|n|i|s|t|e|r|
 |s[0] |s[1] |s[2] |s[3] |s[4] |s[5] |s[6] |s[7] |s[8] |s[9] |s[10] |s[11] |s[12] |s[13] |s[14] |
 
