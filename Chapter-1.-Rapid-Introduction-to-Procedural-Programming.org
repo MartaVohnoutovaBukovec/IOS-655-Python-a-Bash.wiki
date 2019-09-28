@@ -544,7 +544,6 @@ def checkio(wheat):
       p.append(m + p[len(p)-1])
       
       if sum(p) >= wheat:
-         print(p,eaten,wheat)
          break
       eaten=sum(p)
       
