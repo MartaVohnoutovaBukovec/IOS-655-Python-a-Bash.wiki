@@ -573,6 +573,40 @@ def checkio(food):
         pigeons += t
         food -= pigeons
 ```
+* Practice
+** Try to guess output
+```diff
+->>> print(", ".join(["ha" if i else "Ha" for i in range(3)]) + "!")
+
+->>> ["ha" if i else "Ha" for i in range(3)]
+```
+** Try this task
+*** 1.Integer operation - easy
+1. Take a 4-digit integer from the keyboard denoted as abcd, where a is the first digit, b is the second digit, and so on.
+
+2. Calculate (ab-cd)(ad-bc). In case any of these subtractions is negative, ignore the negative sign and take its positive counterpart
+
+3. Display the final output as The resultant of this operation is ___ with the result filling the blank.
+
+For example, if 1234 is the inputted integer, a = 1, b = 2, c = 3, d = 4. Hence (ab-cd) = 12-34 = -22 (to be considered as 22),  (ad-bc) = 14-23 = -9 (to be considered as 9). Resultant = 229 .
+
+Output: The resultant of this operation is 1207269217792
+
+*** 2.Sum of digits - easy
+Compute the sum of individual digits in a 6-digit user-input integer.
+
+For example, if 123456 is the inputted integer print the following output.
+
+Output: 1+2+3+4+5+6 = 21
+
+*** 3.Generate prime numbers - moderate
+1. List all positive prime numbers between any two user-input integers (inclusive).
+
+For example, if 10 and 31 are the user-input integers, the list should look as below.
+
+Output: 
+
+The list of prime numbers from 10 to 31 are 11, 13, 17, 19, 23, 29, 31
 
 * Examples
 ** Try this 
