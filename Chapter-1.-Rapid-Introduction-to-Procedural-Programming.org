@@ -46,8 +46,9 @@ complete programs. It also describes some of the Python programming
 environments that are available and presents two tiny example programs, both
 built using the eight key pieces of Python covered earlier in the chapter.
 
-## Run Python programs
+** Run Python programs
 Because the directory with programs is too long `/home/marta/IOS\ 655\ Python\ a\ Bash/diveintopython3-master/examples` we will make symbolic link `/home/marta/examples`. Then we will put exaples to the `$PATH`. Because it is the Python we will make it in Python.
+
 ```diff
 -marta@marta-ubuntu:~$ ln -s /home/marta/IOS\ 655\ Python\ a\ Bash/diveintopython3-master/examples/ /home/marta/examples/ 
 
@@ -74,8 +75,8 @@ Hello World!
 Hello World!
 0
 ->>> 
-
 ```
+
 [hello.py]([[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/hello.py][hello.py]])
 
 
@@ -88,7 +89,8 @@ Based on Tkinter, platform independent. We will use it in this course.
 The Python interpreter has a number of functions and types built into it that are always available. They are listed here in alphabetical order.
 
 [[[https://docs.python.org/3/library/functions.html][Built-in functions]]](https://docs.python.org/3/library/functions.html)	
-	
+
+|----------|----------|----------|----------|----------|
 |abs()	|dict()	|help()	|min()	|setattr()|
 |all()	|dir()	|hex()	|next()	|slice()|
 |any()	|divmod()	|id()	|object()	|sorted()|
