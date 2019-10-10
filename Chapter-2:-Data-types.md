@@ -21,10 +21,6 @@
 * If the implementation is easy to explain, it may be a good idea.
 * Namespaces are one honking great idea -- let's do more of those!
 
-## Development drawing for Linux
-Try [yEd Graph Editor](http://www.yworks.com/products/yed/download) 
-or 
-[Lucidchart free version](https://www.lucidchart.com/)
 
 ## Identifiers and Keywords
 ### 1st rule
