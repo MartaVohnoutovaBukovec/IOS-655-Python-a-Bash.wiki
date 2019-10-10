@@ -40,6 +40,44 @@ No identifier can have the same name as one of Python’s keywords.
 |assert |del |finally |import |nonlocal |return |yield|
 |break |elif |for |in |not |True |class| else |from| is |or| try | 
 
+Python has a set of keywords that are reserved words that cannot be used as variable names, function names, or any other identifiers:
+
+Method	Description
+and	A logical operator
+as	To create an alias
+assert	For debugging
+break	To break out of a loop
+class	To define a class
+continue	To continue to the next iteration of a loop
+def	To define a function
+del	To delete an object
+elif	Used in conditional statements, same as else if
+else	Used in conditional statements
+except	Used with exceptions, what to do when an exception occurs
+False	Boolean value, result of comparison operations
+finally	Used with exceptions, a block of code that will be executed no matter if there is an exception or not
+for	To create a for loop
+from	To import specific parts of a module
+global	To declare a global variable
+if	To make a conditional statement
+import	To import a module
+in	To check if a value is present in a list, tuple, etc.
+is	To test if two variables are equal
+lambda	To create an anonymous function
+None	Represents a null value
+nonlocal	To declare a non-local variable
+not	A logical operator
+or	A logical operator
+pass	A null statement, a statement that will do nothing
+raise	To raise an exception
+return	To exit a function and return a value
+True	Boolean value, result of comparison operations
+try	To make a try...except statement
+while	To create a while loop
+with	Used to simplify exception handling
+yield	To end a function, returns a generator
+
+
 Avoid using _NotImplemented_ and _Ellipsis_ , and the name of any of Python’s built-in data types (such as _int_ , _float_ , _list_ , _str_ , _tuple_ )
 
 Built-in function called _dir()_ returns a list of an object’s attributes. Those that begin with a capital letter are _Python’s built-in exceptions_; others are _function_ and _data type_ names. Names that begin with one or two leading underscores __ (and that don’t end with two underscores) are treated specially in some contexts.
