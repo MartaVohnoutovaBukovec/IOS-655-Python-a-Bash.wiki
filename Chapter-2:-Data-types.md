@@ -78,7 +78,21 @@ Python has a set of keywords that are reserved words that cannot be used as vari
 |with|	Used to simplify exception handling|
 |yield|	To end a function, returns a generator|
 
+### Example yield and global
+```diff
+def createGenerator():
+    global g
+    g=5
+    print(g)
+    
+    mylist = range(3)
+    for i in mylist:
+        yield i,i*i
 
+x=dict(createGenerator())
+print(x)
+print(g)
+```
 Avoid using _NotImplemented_ and _Ellipsis_ , and the name of any of Python’s built-in data types (such as _int_ , _float_ , _list_ , _str_ , _tuple_ )
 
 Built-in function called _dir()_ returns a list of an object’s attributes. Those that begin with a capital letter are _Python’s built-in exceptions_; others are _function_ and _data type_ names. Names that begin with one or two leading underscores __ (and that don’t end with two underscores) are treated specially in some contexts.
