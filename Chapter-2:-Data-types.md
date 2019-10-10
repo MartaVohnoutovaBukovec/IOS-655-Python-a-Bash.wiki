@@ -92,6 +92,26 @@ def createGenerator():
 x=dict(createGenerator())
 print(x)
 print(g)
+
+# while
+def createGenerator():
+#   global g
+    g=5
+    print(g)
+    
+    mylist = range(3)
+    for i in mylist:
+        yield i,i*i
+
+x=dict(createGenerator())
+print(x)
+print(g)
+
+Traceback (most recent call last):
+  File "C:/Users/mvohnoutova/AppData/Local/Programs/Python/Python35-32/pokus.py", line 14, in <module>
+    print(g)
+NameError: name 'g' is not defined
+
 ```
 Avoid using _NotImplemented_ and _Ellipsis_ , and the name of any of Python’s built-in data types (such as _int_ , _float_ , _list_ , _str_ , _tuple_ )
 
