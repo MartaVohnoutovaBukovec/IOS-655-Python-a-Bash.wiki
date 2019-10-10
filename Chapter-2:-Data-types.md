@@ -195,6 +195,8 @@ coding
 |i >> j| Shifts i right by j bits; like i // (2<sup>j</sup>) without overflow checking|
 |~i| Inverts i ’s bits|
 
+[Bitwise operations](https://en.wikipedia.org/wiki/Bitwise_operation)
+
 ### Boolean
 _and or not_
 
