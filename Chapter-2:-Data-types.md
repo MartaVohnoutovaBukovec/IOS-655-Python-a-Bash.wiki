@@ -549,7 +549,8 @@ try
           print(filename, "is a JPEG image")
 ```
 example - get rid of metadata from ABBY OCR reading 
-[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/strip_metadata_final.py][strip_metadata_final.py]]strip_metadata_final.py
+[[[Example - get rid of metadata from ABBY OCR reading](https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/IOS%20655%20Python%20a%20Bash/diveintopython3-master/examples/strip_metadata_final.py)]
+
 
 The methods str.count() , str.endswith() , str.find() , str.rfind() , str.index() ,
 str.rindex() , and str.startswith() all accept up to two optional arguments: a
