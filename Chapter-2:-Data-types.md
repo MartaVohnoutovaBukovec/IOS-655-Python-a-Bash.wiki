@@ -837,6 +837,29 @@ The new-style simple formatter calls by default the `__format__()` method of an 
 ->>> from decimal import Decimal as d
 ->>> "{0} {0!s} {0!r} {0!a}".format(d("93.4"))
 "93.4 93.4 Decimal('93.4') Decimal('93.4')"
+
+->>> a='15'
+->>> b='old'
+->>> 'My friend is {a} years {b}'.format(**locals())
+'My friend is 15 years old'
+->>> x='My friend is {a} years {b}'.format(**locals())
+->>> x
+'My friend is 15 years old'
+
+->>> 'My friend is {a} years {b}'.format(a,b) # This cannot
+Traceback (most recent call last):
+  File "<pyshell#6>", line 1, in <module>
+    'My friend is {a} years {b}'.format(a,b)
+KeyError: 'a'
+
+->>> 'My friend is {0} years {1}'.format(a,b)
+'My friend is 15 years old'
+->>> 'My friend is {0} years {1}'.center(40).format(a,b)
+'       My friend is 15 years old       '
+->>> 'My friend is {0} years {1}'.center(40,/N{colon}).format(a,b)
+SyntaxError: invalid syntax
+>>> 'My friend is {0} years {1}'.center(40,'\N{colon}').format(a,b)
+':::::::My friend is 15 years old:::::::'
 ```
 ### Named placeholders
 ```diff
