@@ -1,4 +1,4 @@
-**Sequence Types**
+## Sequence Types
 A sequence type is one that supports the membership operator ( in ), the size
 function ( len() ), slices ( [] ), and is iterable. 
 Python provides five built-in sequence types: 
@@ -9,7 +9,7 @@ Python provides five built-in sequence types:
 1. str
 1. tuple
 
-** Tuples
+## Tuples
 Tuples are immutable, so we cannot replace or delete any of their items. 
 Two methods
 1. count()
@@ -78,7 +78,7 @@ Marta
 'z'
 
 ```
-**Named Tuples**
+## Named Tuples
 ```diff
 ->>> import collections
 ->>> GoT = collections.namedtuple("noble_houses","house_name noble_name noble_surname,no_of_children")
@@ -193,7 +193,7 @@ County Starks has ruler Eddard Stark and has 5 children
 ->>> len(l)
 3
 ```
-**List methods**
+## List methods
 
 |Syntax |Description|
 |----------------------|-------------------------------------------------------------------|
@@ -230,7 +230,7 @@ County Starks has ruler Eddard Stark and has 5 children
 ['Z', 'Y', 'X', 'W', 'V', 'U', 'T', 'S', 'R', 'Q', 'P', 'O', 'N', 'M', 'L', 'K',
 'J', 'I', 'H', 'G', 'F', 'E', 'D', 'C', 'B', 'A']
 ```
-*** List deletion
+### List deletion
 Be aware. For mutable collections such as lists, del can be applied to individual items or slices—in both cases using the slice operator, [] . Deletion always removes only the object reference.
 
 ```diff
@@ -326,7 +326,7 @@ another approach
 Guess the output.
 
 ```
-*** List Comprehensions
+### List Comprehensions
 Look at mighty Python
 ```diff
 ->>> codes = [g + s + c for g in "MF" for s in "SMLX" for c in "BGW" if not (g == "F" and s == "X")]
@@ -336,7 +336,7 @@ Look at mighty Python
 ->>> 
 ```
 
-**Set Types**
+## Set Types
 
 A set type is a collection data type that supports the membership operator /( in )/, the size function /( len() )/, and is iterable. In addition, set types at least provide a /set.isdisjoint()/ method, and support for comparisons, as well as support for the bitwise operators (which in the context of sets are used for union, intersection, etc.). Python provides two built-in set types: the mutable /*set*/ type
 and the immutable /*frozenset*/ .
@@ -366,7 +366,7 @@ TypeError: 'set' object does not support indexing
 ->>> 
 
 ```
-** Sets
+## Sets
 
 ```diff
 
@@ -396,7 +396,7 @@ TypeError: 'set' object does not support indexing
 
 
 ```
-**Set Methods and Operators**
+### Set Methods and Operators
 
 |Syntax | Description |
 |-----------------|------------------------------------------------------------------|
@@ -455,13 +455,13 @@ frozen sets support
 
 If a binary operator is used with a set and a frozen set, the data type of the result is the same as the left-hand operand’s data type. So if f is a frozen set and s is a set, f & s will produce a frozen set and s & f will produce a set.
 
-**Mapping Types**
+## Mapping Types
 A mapping type is one that supports the membership operator ( in ) and the size function ( len() ), and is iterable. Mappings are collections of key–value items and provide methods for accessing items and their keys and values.
 When iterated, unordered mapping types provide their items in an arbitrary order. Python 3.0 provides two unordered mapping types, the built-in dict type and the standard library’s collections.defaultdict type.
 
 Only hashable objects may be used as dictionary keys, so immutable data types such as float , frozenset , int , str , and tuple can be used as dictionary keys, but mutable types such as dict , list , and set cannot. On the other hand, each key’s associated value can be an object reference referring to an object of any type, including numbers, strings, lists, sets, dictionaries, functions, and so on.
 
-**Dictionaries**
+## Dictionaries
 A dict is an unordered collection of zero or more key–value pairs whose keys are object references that refer to hashable objects, and whose values are object references referring to objects of any type. Dictionaries are mutable, so we can easily add or remove items, but since they are unordered they have no notion of index position and so cannot be sliced or strided.
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/dictionary.png]]
 ```diff
@@ -491,7 +491,7 @@ x corresponds to 1
 z corresponds to 3
 y corresponds to 2
 ```
-**Built-in Dictionary Functions and Methods**
+## Built-in Dictionary Functions and Methods
 
 |Syntax| Description|
 |---------------------|--------------------------------------------------------------------------|
@@ -509,7 +509,7 @@ y corresponds to 2
 |d.update(a) |Adds every (key, value) pair from a that isn’t in dict d to d , and for every key that is in both d and a , replaces the corresponding value in d with the one in a — a can be a dictionary, an iterable of (key, value) pairs, or keyword arguments| 
 |d.values() |Returns a view of all the values in dict d|
 
-**Dictionary functions** −
+### Dictionary functions 
 
 |S.No.	|Function  |Description|
 |--------|--------------------|-------------------------------------------------------------------------|
@@ -518,7 +518,7 @@ y corresponds to 2
 |3	|str(dict)|Produces a printable string representation of a dictionary|
 |4	|type(variable)|Returns the type of the passed variable. If passed variable is dictionary, then it would return a dictionary type.|
 
-**Dictionary, lists etc. example**
+### Dictionary, lists etc. example
 ```diff
 # dirwalk - example dirwalk2.py in /home/marta/IOS 655 Python a Bash/pokusy
 
@@ -607,13 +607,13 @@ dict_keys(['AAPL', 'ACME', 'HPQ', 'FB', 'IBM'])
 
 lambda operator or lambda function is used for creating small, one-time and anonymous function objects in Python.
 
-**Basic syntax**
+## Basic syntax
 ```diff
 lambda arguments : expression
 ```
 lambda operator can have any number of arguments, but it can have only one expression. It cannot contain any statements and it returns a function object which can be assigned to any variable.
 
-**Example:**
+### Example:
 ```diff
 # Call the function
 add(2, 3)  # Output: 5
@@ -644,13 +644,13 @@ Mostly lambda functions are passed as parameters to a function which expects a f
 
 ### map
 
-**Basic syntax**
+### Basic syntax
 ```diff
 map(function_object, iterable1, iterable2,...)
 ```
 map functions expects a function object and any number of iterables like list, dictionary, etc. It executes the function_object for each element in the sequence and returns a list of the elements modified by the function object.
 
-**Example:**
+### Example:
 ```diff
 def multiply2(x):
   return x * 2
@@ -665,7 +665,7 @@ map(lambda x : x*2, [1, 2, 3, 4]) #Output [2, 4, 6, 8]
 ```
 Just one line of code and that’s it.
 
-**Iterating over a dictionary using map and lambda**
+### Iterating over a dictionary using map and lambda
 ```diff
 dict_a = [{'name': 'python', 'points': 10}, {'name': 'java', 'points': 8}]
   
@@ -677,7 +677,7 @@ map(lambda x : x['name'] == "python", dict_a) # Output: [True, False]
 ```
 In the above example, each dict of dict_a will be passed as parameter to the lambda function. Result of lambda function expression for each dict will be given as output.
 
-**Multiple iterables to the map function**
+### Multiple iterables to the map function
 
 We can pass multiple sequences to the map functions as shown below:
 ```diff
@@ -703,7 +703,7 @@ print(list_map_output) # Output: [2, 4, 6, 8]
 ```
 ### filter
 
-**Basic syntax**
+### Basic syntax
 ```diff
 filter(function_object, iterable)
 ```
@@ -711,7 +711,7 @@ filter function expects two arguments, function_object and an iterable. function
 
 Like _map _function, _filter _function also returns a list of element. Unlike _map _function _filter _function can only have one iterable as input.
 
-**Example:**
+### Example:
 Even number using _filter _function
 ```diff
 a = [1, 2, 3, 4, 5, 6]
@@ -745,7 +745,7 @@ Alternatively, as you are only interested in the values of the dictionary, carin
 ```diff
 reduce(lambda x, value:x + value * (value - 1), h.values(), 0)
 ```
-**Example**
+### Example
 ```diff
 product = 1
 
@@ -757,7 +757,7 @@ from functools import reduce
 product = reduce((lambda x, y: x * y), [1, 2, 3, 4])
 ```
 
-**Explain the example**
+### Explain the example
 ```diff
 dic={'golden coin': 
               {'price': 100, 'weight': 50, 'amount': 200}, 
@@ -820,7 +820,7 @@ So, for _filter _and _map_, you can wrap them with _list()_ to see the results l
 ```
 
 ## csv2html
-**I made my own simple program csv2html_marta.py**
+### I made my own simple program csv2html_marta.py
 
 **Marta csv2html simple**
 
@@ -940,7 +940,7 @@ items = {'golden coin': {'price': 100, 'weight': 50, 'amount': 200}, 'silver coi
 ```
 Create a list from it.
 
-**Default Dictionaries**
+### Default Dictionaries
 Default dictionaries are dictionaries—they have all the operators and methods that dictionaries provide. What makes default dictionaries different from plain dictionaries is the way they handle missing keys; in all other respects they behave identically to dictionaries. (In object-oriented terms, defaultdict is a subclass of dict).
 
 ```diff
@@ -952,7 +952,7 @@ Default dictionaries are dictionaries—they have all the operators and methods 
 ->>> 
 ```
 
-**program uniquewords2.py**
+** program uniquewords2.py **
 
 ```diff
 import string
@@ -996,7 +996,7 @@ result
 ```
 The words default dictionary will never raise a KeyError . If we were to write x = words["xyz"] and there was no item with key "xyz" , when the access is attempted and the key isn’t found, the default dictionary will immediately create a new item with key "xyz" and value 0 (by calling int() ), and this value is what will be assigned to x.
 
-**Ordered Dictionaries**
+### Ordered Dictionaries
 
 The ordered dictionaries type— collections.OrderedDict —was introduced with Python 3.1 in fulfillment of PEP 372. Ordered dictionaries can be used as drop-in replacements for unordered dict s because they provide the same API. The difference between the two is that ordered dictionaries store their items in
 the order in which they were inserted—a feature that can be very convenient.
@@ -1055,7 +1055,8 @@ False
 ->>> 
 
 ```
-**enumetarate() - very useful**. I used it here
+### enumetarate() 
+very useful. I used it here
 
 ```diff
 def trans_cipher(string,keyword,en):
@@ -1112,7 +1113,7 @@ see
 |sum(i,start)|Returns the sum of the items in iterable **i** plus **start** (which defaults to 0); i may not contain strings|
 |zip(i1,..., iN)|Returns an iterator of tuples using the iterators **i1** to **iN**|
 
-** Copying Collections
+## Copying Collections
 
 ### Examples
 
