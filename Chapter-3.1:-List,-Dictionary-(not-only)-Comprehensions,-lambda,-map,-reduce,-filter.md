@@ -291,6 +291,14 @@ So, for _filter _and map, you can wrap them with list() to see the results like 
 ->>> list(filter(f, range(2, 25)))
 [5, 7, 11, 13, 17, 19, 23]
 ->>> def cube(x): return x*x*x
+# another example
+->>> def f(x): return x % 2 != 0 and x % 3 != 0
+
+->>> x=list(filter((lambda x: f(x)), range(1,200)))
+->>> x
+[1, 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47, 49, 53, 55, 59, 61, 65, 67, 71, 73, 77, 79, 83, 85, 89, 91, 95, 97, 101, 103, 107, 109, 113, 115, 119, 121, 125, 127, 131, 133, 137, 139, 143, 145, 149, 151, 155, 157, 161, 163, 167, 169, 173, 175, 179, 181, 185, 187, 191, 193, 197, 199]
+->>> 
+
  
 ->>> list(map(cube, range(1, 11)))
 [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
@@ -310,4 +318,4 @@ So, for _filter _and map, you can wrap them with list() to see the results like 
 ->>> [cube(i) for i in range(1, 11)]
 [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
 ->>>
-
+```
