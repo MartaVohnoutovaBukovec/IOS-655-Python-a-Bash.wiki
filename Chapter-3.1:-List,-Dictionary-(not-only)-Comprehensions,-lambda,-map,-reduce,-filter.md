@@ -123,6 +123,17 @@ another example - you saw zip, here is map usage
 ->>> list(map(xxx,students,scores))
 [['J', 15], ['T', 16], ['A', 18]]
 ->>> 
+
+# sorting with lambda
+
+->>> lst = [('zero','30','600'), ('nine','10','900'), ('two','10','200')]
+->>> lst.sort(key=lambda x:x[1:2])
+->>> lst
+[('nine', '10', '900'), ('two', '10', '200'), ('zero', '30', '600')]
+# why ???
+>>> lst.sort(key=lambda x:x[1:])
+>>> lst
+[('two', '10', '200'), ('nine', '10', '900'), ('zero', '30', '600')]
 ```
 ### map
 **Basic syntax**
