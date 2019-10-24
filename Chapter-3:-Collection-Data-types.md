@@ -472,6 +472,9 @@ Valid also for list...
 ### Frozen Sets
 A frozen set is a set that, once created, cannot be changed.
 frozen sets support 
+
+|Operation |
+|-------------------------------------------------------------|
 |frozenset.copy() |
 |frozenset.difference() ( - )|
 |frozenset.intersection() ( & )|
