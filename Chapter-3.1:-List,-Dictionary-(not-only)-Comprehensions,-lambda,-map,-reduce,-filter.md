@@ -223,6 +223,7 @@ Similar to map, _filter _function in Python3 returns a _filter _object or the it
 
 ### reduce
  Reduce is a really useful function for performing some computation on a list and returning the result. It applies a rolling computation to sequential pairs of values in a list. For example, if you wanted to compute the product of a list of integers. You need to iterate over the dictionary while reducing it with an initial value of zero. Note, iterating over a dictionary, actually iterates over the keys so you need to index the dictionary to get the value
+![reduce](https://www.python-course.eu/images/reduce_diagram.png)
 ```diff
 ->>> from functools import reduce # in Python 3 the import must be
 ->>> reduce(lambda x, key:x + h[key] * (h[key] - 1), h, 0)
