@@ -19,7 +19,7 @@ Lambda example
 ['MM', 'yy', 'NN', 'aa', 'mm', 'ee', 'II', 'ss', 'MM', 'aa', 'rr', 'tt', 'aa']
 ->>> ''.join(map(lambda i: i*2,'MyNameIsMarta'))
 'MMyyNNaammeeIIssMMaarrttaa'
-```
+
 ->>>file_sizes = {name: os.path.getsize(name) for name in os.listdir(".")}
 ->>> file_sizes
 {'METS_Archivematica.py': 7777, '327_zmena_pixelu3.py': 920, 'GC5JDGNo.txt': 4072, 'GC5TB1W_imaginarni_sendmail_ssl465_pokus2.py': 2301, 'image_change_format_and_resolution_pokus2_and_make_watermark.py': 1519
