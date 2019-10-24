@@ -236,8 +236,8 @@ Alternatively, as you are only interested in the values of the dictionary, carin
 ```diff
 ->>> product = 1
  
-->>> list = [1, 2, 3, 4]
-->>> for num in list:
+->>> l = [1, 2, 3, 4]
+->>> for num in l:
 ...      product = product * num
  
 ->>> from functools import reduce
