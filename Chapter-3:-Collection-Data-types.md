@@ -1083,6 +1083,9 @@ True
 ->>> x.append(0)
 ->>> all(x)
 False
+
+# another example
+->>> import re
 ->>> lit = {'B', 'C', 'a', 'c', 'd', 'f', 'g'}
 ->>> broken = {'A', 'D', 'G', 'e'}
 ->>> all(re.match('[A-Ga-g]', s) for s in lit | broken)
