@@ -577,7 +577,7 @@ Examples
 The logic of reduce
 [[https://www.python-course.eu/images/reduce_diagram.png]]
 
-** Rcursion
+** Recursion
 Function call itself. Must be defined when to stop.
 ```diff
 def ciph(n):
