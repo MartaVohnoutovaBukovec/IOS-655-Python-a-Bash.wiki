@@ -577,4 +577,14 @@ Examples
 The logic of reduce
 [[https://www.python-course.eu/images/reduce_diagram.png]]
 
+** Rcursion
+Function call itself. Must be defined when to stop.
+```diff
+def ciph(n):
+    x=sum([int(i) for i in str(n)])
+    if x in range(1,10):
+        return x
+    else:
+        return ciph(x)
 
+```
