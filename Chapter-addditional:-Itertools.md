@@ -1,1 +1,1 @@
-[Itertools documentatio and examples](https://kanoki.org/2019/02/08/python-itertools/)
+[Itertools documentation and examples](https://kanoki.org/2019/02/08/python-itertools/)
