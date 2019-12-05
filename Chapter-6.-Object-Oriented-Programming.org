@@ -159,6 +159,52 @@ If we have an object of class martaDict (a class that inherits dict ) and we cal
 
 *Duck typing*
 duck typing—“if it walks like a duck and quacks like a duck, it is a duck”. In other words, if we want to call certain methods on an object, it doesn’t matter what class the object is, only that it has the methods we want to call. But we can encounter also surprises we do not expect....
+'''diff
+# duck typing
+class Duck:
+    def quack(self):
+        print("Quacked")
+
+class AnotherDuck:
+    def quack(self):
+        print("Louder Quack")
+
+class Eagle:
+    def fly(self):
+        print("Dude i just fly")
+
+class MakeItQuack:
+    def __init__(self, bird):
+        bird.quack()
+MakeItQuack(Duck())
+MakeItQuack(AnotherDuck())
+MakeItQuack(Eagle())
+
+Quacked
+Louder Quack
+
+---------------------------------------------------------------------------
+AttributeError                            Traceback (most recent call last)
+<ipython-input-707-6133822dfa04> in <module>
+      1 MakeItQuack(Duck())
+      2 MakeItQuack(AnotherDuck())
+----> 3 MakeItQuack(Eagle())
+
+<ipython-input-706-da7b5b969087> in __init__(self, bird)
+     13 class MakeItQuack:
+     14     def __init__(self, bird):
+---> 15         bird.quack()
+     16 
+
+AttributeError: 'Eagle' object has no attribute 'quack'
+
+'''
+
+Observe here we are passing an object bird to MakeItQuack class constructor and invoking quack() on the passed object.
+
+Thus classes which have an implementation of quack method will be able to call (Duck, AnotherDuck objects) whereas we get a AttributeError if we try to pass an object which does not provide an implementation of quack() ,herethe Eagle class.
+
+This is the essence of duck typing. Having the ability to do this without writing an Interface is really awesome.
 
 *Polymorphism* (in the context of object-oriented programming) means a subclass can override a method of the base class. This means a method of a class can do different things in subclasses. For example: a class Animal can have a method talk() and the subclasses Dog and Cat of Animal can let the method talk() make different sounds.
 
