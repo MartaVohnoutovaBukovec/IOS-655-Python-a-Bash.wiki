@@ -159,7 +159,7 @@ If we have an object of class martaDict (a class that inherits dict ) and we cal
 
 *Duck typing*
 duck typing—“if it walks like a duck and quacks like a duck, it is a duck”. In other words, if we want to call certain methods on an object, it doesn’t matter what class the object is, only that it has the methods we want to call. But we can encounter also surprises we do not expect....
-'''diff
+```diff
 # duck typing
 class Duck:
     def quack(self):
@@ -198,7 +198,7 @@ AttributeError                            Traceback (most recent call last)
 
 AttributeError: 'Eagle' object has no attribute 'quack'
 
-'''
+```
 
 Observe here we are passing an object bird to MakeItQuack class constructor and invoking quack() on the passed object.
 
