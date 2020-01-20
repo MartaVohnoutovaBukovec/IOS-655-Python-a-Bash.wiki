@@ -748,6 +748,17 @@ for x in range(len(b)):
     c.append((lambda x: if_else(x % 2 == 0, b[x]))(x))
 
 print(" ".join(c))
+
+''' rekurzivni lambda
+
+def interest(amount, rate, period):
+    if period == 0: 
+        return amount
+    else:
+        return interest(amount * rate, rate, period - 1)
+can be replaced by:
+
+lambda_interest = lambda a,r,p: a if p == 0 else lambda_interest(a * r, r, p - 1)
 ```
 
 ### Table of Contents - formatting
