@@ -1,7 +1,6 @@
 * Chapter 1. Rapid Introduction to Procedural Programming
 
-Python is probably the easiest-to-learn and nicest-to-use programming lan-
-guage in widespread use. Python code is clear to read and write, and it is con-
+Python is probably the easiest-to-learn and nicest-to-use programming language in widespread use. Python code is clear to read and write, and it is con-
 cise without being cryptic.
 
 Python is a cross-platform language: In general, the same Python program can
