@@ -1,17 +1,7 @@
 
- Profile picture of Landshut - Python courses.
-General
+* Excercises and optional homeworks
 
-
-
-
-
-Meet 
-
-
-Excercises and optional homeworks
-Last edited: 44m ago
-Optional HW1: HTML table - easy
+** Optional HW1: HTML table - easy
 Create Python program, which generates simple html table, which in Internet browser displays thje table with boundaries. Headlines and table content are listed bellow. The structure is namedtuple - easily take the structure to a clipboard (copy and paste) and put it into your program. 
 
 Here you can see how HTML structure is created, if you do not know.
@@ -35,7 +25,8 @@ houses.append(GoT("House Greyjoy", "Euron", "Greyjoy", "We Do Not Sow"))
 houses.append(GoT("House Arryn", "Robin", "Arryn", "As High as Honor"))
 houses.append(GoT("House Stokeworth", "Tanda", "Stokeworth", "Proud to Be Faithful"))
 Help: For output in html structure, I recommend you to use format.
-Optional HW2: Cycle - easy
+
+** Optional HW2: Cycle - easy
  
 For 10 random numbers from 19 to 999 and for number 27 create the function cycle with the following rules:
 
@@ -58,8 +49,9 @@ For solution use keyword any
 Output: 
 
 The list of prime numbers from 10 to 31 are 11, 13, 17, 19, 23, 29, 31
-Optional HW4: Affine cipher - moderate
-Task
+
+** Optional HW4: Affine cipher - moderate
+**Task
 Create Python program, which enables to encrypt and decrypt text according to the Affine cipher. Do not keep small and capital letter, other letters (spaces, question marks etc. ) must be kept.
 
 The program will be called affine_cipher(text,en), where text is ascii text and en is boolean (True means ciphering, False means defiphering).
@@ -86,7 +78,7 @@ Clear text	a	f	f	i	n	e	 	c	i	p	h	e	r
 
 
  
-Optional HW5: Sum of digits - elementary
+** Optional HW5: Sum of digits - elementary
 Compute the sum of individual digits in a 6-digit user-input integer.
 
 For example, if 123456 is the inputted integer print the following output.
@@ -95,7 +87,7 @@ Output: 1+2+3+4+5+6 = 21
 
  
 
-Optional HW6: Integer splitting - moderate
+** Optional HW6: Integer splitting - moderate
 Write a Python program to accept a user-input integer which is at least 15 digits long. Subsequently, follow the below steps.
 
 1. Scan the user-input integer 3-digits at a time in a non-overlapping manner from left to right. Split the user-input integer into multiple integers at 3-digit prime numbers, and accumulate each integer in a list. If there are no 3-digit prime numbers in the user-input integer, then go to next step. Otherwise, print the list and terminate the program.
@@ -136,7 +128,7 @@ Output:
 
 The resultant list is [902, 7, 163, 3, 45, 7, 2, 4]
 
-Optional HW7: List sorting - elementary
+** Optional HW7: List sorting - elementary
 Given the following list with IP addresses of clients and their corresponding number of connection attempts to a particular server.
 
 ip_attempts = [("180.237.210.112", 9),
@@ -166,7 +158,7 @@ Output for (ii):
 
 Note: remeber that IP is set of four numbers not a string....
 
-Optional HW8: Python random password generator - advanced
+** Optional HW8: Python random password generator - advanced
 Write the Python program, which will generate a random password according to the following password policy:
 
 
@@ -190,7 +182,7 @@ Generate the random password acc.to the password policy
 
 Check that it applies the password policy
 
-Optional HW9: Big digits - elementary
+** Optional HW9: Big digits - elementary
 Task: From input or from random function print the big digits. Help is the shape of bigdigits.
 
 `Zero = ["  ***  ",`
@@ -212,7 +204,8 @@ Task: From input or from random function print the big digits. Help is the shape
 `Nine = [" ****", "*   *", "*   *", " ****", "    *", "    *", "    *"]`
 
 `Digits = [Zero, One, Two, Three, Four, Five, Six, Seven, Eight, Nine]`
-Optional HW10: Read bits
+
+** Optional HW10: Read bits
 Try this  *”0100100100100000011000010110110100100000011010000110111101101110011011110111001001100101011001000010000001110100011011110010000001110111011001010110110001100011011011110110110101100101001000000111100101101111011101010010000001100001011011000110110000100000011010010110111000100000011101000110100001100101001000000101000001111001011101000110100001101111011011100010000001100011011011110111010101110010011100110110010100111010”
 
 or *”010101100110000101101100011000010111001000100000010011010110111101110010011001110110100001110101011011000110100101110011001000000101011001100001011011000110000101110010001000000100010001101111011010000110000101100101011100100110100101110011”
@@ -221,7 +214,7 @@ Every letter has 8 digits and represents one letter in binary.
 
 Print the text (sentence) on the screen.
 
-Optional HW11: Lightning tubes - challenging
+** Optional HW11: Lightning tubes - challenging
 You have a device that uses a Seven-segment display to display 2 digit numbers. However, some of the segments aren't working and can't be displayed.
 
 You will be given information on the lit and broken segments. You won't know whether the broken segment is lit or not. You have to count and return the total number that the device may be displaying.
@@ -235,7 +228,7 @@ topmost: 'A(a)', top right: 'B(b)', bottom right: 'C(c)', bottommost: 'D(d)', bo
 
 
  
-Example:
+** Example:
 
 seven_segment({'B', 'C', 'b', 'c'}, {'A'}) == 2    #11, 71
 
@@ -257,8 +250,10 @@ Precondition:
 
 all(re.match('[A-Ga-g]', s) for s in lit | broken)
 len(lit & broken) == 0
-Challenge - Maze - difficult optional
-Challenge HW: optional, difficult
+
+
+* Challenge - Maze - difficult optional
+** Challenge HW: optional, difficult
  
 
  
@@ -273,9 +268,9 @@ Create the Python 3 program,which find and convert into Ordered Dictionary and g
 
 The program will be tested in different maze shapes.
 
-HW1: Integer operation - elementary
+* HW1: Integer operation - elementary
  
-HW1: Integer operation - elementary
+** HW1: Integer operation - elementary
 homework
 
 Due October 30, 2020 11:59 PM
@@ -290,8 +285,8 @@ For example, if 1234 is the inputted integer, a = 1, b = 2, c = 3, d = 4. Hence 
 
 Output: The resultant of this operation is 1207269217792
 
-HW4: find words with the pattern - easy
-HW4: find words with the pattern - easy
+* HW4: find words with the pattern - easy
+** HW4: find words with the pattern - easy
 homework
 
 Due September 29, 2020 11:59 PM
@@ -303,8 +298,8 @@ From The dictionary txt file is here.  Find and print on the screen all the word
 012324567    
 Pattern are done like these e.g. ‘0.0.1.2.3’ [‘AARON’, ‘LLOYD’, ‘OOZED’] 
 
-HW3 easier: Modulo 11 - easy
-HW3 easier: Modulo 11 - easy
+* HW3 easier: Modulo 11 - easy
+** HW3 easier: Modulo 11 - easy
 Due September 29, 2020 11:59 PM
 Instructions
 Modulo 11 is the check of e.g. bank accounts to avoid mistyping. The principle is:
@@ -550,3 +545,4 @@ XX000
 
  
 
+ 
