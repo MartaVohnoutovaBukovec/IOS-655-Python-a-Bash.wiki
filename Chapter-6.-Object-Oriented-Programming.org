@@ -1431,7 +1431,7 @@ Please note that I have also instantiated two instances with exactly the same va
 
 When we output the instance, we can only get the name of the class. Also, the two instances with exactly the same values of their attributes will not be considered as equal because they are not pointing to the same memory address.
 
-Then, what attrs can do for us? Let’s do the same thing here.
+Then, what /attrs /can do for us? Let’s do the same thing here.
 
 ```diff
 from attr import attrs, attrib@attrs
@@ -1443,7 +1443,7 @@ p1 = Person('Chris', 32)
 p2 = Person('Chris', 32)
 ```
 
-Something needs to have a simple explanation I guess. Firstly, the @attrs is the annotation that tells this class is going to be declared with the attrs library. Then, for each attribute, we only need to define them as attrib() and it is not necessary to have a __init__() method. After that, we can simply instantiate the class just like there was an __init__ method.
+Something needs to have a simple explanation I guess. Firstly, the @attrs is the annotation that tells this class is going to be declared with the attrs library. Then, for each attribute, we only need to define them as /attrib()/ and it is not necessary to have a /__init__()/ method. After that, we can simply instantiate the class just like there was an /__init__/ method.
 
 Let’s also try output and equal testing.
 
@@ -1451,7 +1451,7 @@ Let’s also try output and equal testing.
 Obviously, we have a very meaningful output of the object, as well as we can test the equality between objects.
 
 ** Non-init Attributes
-You may have a question now. What if there is such an attribute that we don’t want to initialise it during instantiation but probably assign value to it later? Of course, if you still use attrib() as follows, it will not work.
+You may have a question now. What if there is such an attribute that we don’t want to initialise it during instantiation but probably assign value to it later? Of course, if you still use /attrib()/ as follows, it will not work.
 
 
 With attrs, you can achieve this by passing the init argument with False.
@@ -1471,7 +1471,7 @@ As shown, we don’t have to give the value of skills initially, but we can as
 
 You may also ask how about I want to give default values to the attributes? Yes, with attrs you can do that easily.
 
-
+```diff
 @attrs
 class Person(object):
     name = attrib(default='Chris')
@@ -1479,6 +1479,7 @@ class Person(object):
     
 p1 = Person()
 p2 = Person('Chris', 32)
+```
 
 As shown, we give both the attributes default values. Then, the instance without any arguments passed in is exactly the same as the other one that is explicitly initialised with arguments.
 
