@@ -9,6 +9,39 @@ Python provides five built-in sequence types:
 1. str
 1. tuple
 
+## Python bytearray()
+The bytearray() method returns a bytearray object which is an array of the given bytes.
+Method returns an array of bytes of the given size and initialization values
+
+_bytearray([source[, encoding[, errors]]])_
+
+**bytearray() Parameters**
+bytearray() takes three optional parameters:
+
+**source (Optional) **- source to initialize the array of bytes.
+**encoding (Optional)** - if the source is a string, the encoding of the string.
+**errors (Optional) **- if the source is a string, the action to take when the encoding
+
+```diff
+string = "Python is interesting."
+
+# string with encoding 'utf-8'
+arr = bytearray(string, 'utf-8')
+print(arr)
+
+# integer 
+size = 5
+
+arr = bytearray(size)
+print(arr)
+
+# bytes from iterable list 
+rList = [1, 2, 3, 4, 5]
+
+arr = bytearray(rList)
+print(arr)
+```
+
 ## Tuples
 Tuples are immutable, so we cannot replace or delete any of their items. 
 Two methods
