@@ -103,7 +103,7 @@ If we create a directory called /marta/, which marks the package name, we can th
 ------------------
 ** Deep copy and Shallow copy
 *** Shallow Copy
-
+https://www.google.cz/imgres?imgurl=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2Fshallow-copy.jpg&imgrefurl=https%3A%2F%2Fwww.geeksforgeeks.org%2Fcopy-python-deep-copy-shallow-copy%2F&tbnid=FLmiIm-lCsrS9M&vet=12ahUKEwjN38iqjMrsAhWOk6QKHY0SBLcQMygBegUIARCLAQ..i&docid=Tz9s3cz8wmAsfM&w=1423&h=937&q=deep%20copy%20and%20shallow%20copy&ved=2ahUKEwjN38iqjMrsAhWOk6QKHY0SBLcQMygBegUIARCLAQ
 A shallow copy creates a new object which stores the reference of the original elements.
 
 So, a shallow copy doesn't create a copy of nested objects, instead it just copies the reference of nested objects. This means, a copy process does not recurse or create copies of nested objects itself.
@@ -141,6 +141,7 @@ New list: [[1, 1, 1], [2, 2, 2], [3, 3, 3]]
 ->>> print("New list:", new_list)
 ```
 *** Deep copy
+[[https://www.google.cz/imgres?imgurl=https%3A%2F%2Fmedia.geeksforgeeks.org%2Fwp-content%2Fuploads%2Fdeep-copy.jpg&imgrefurl=https%3A%2F%2Fwww.geeksforgeeks.org%2Fcopy-python-deep-copy-shallow-copy%2F&tbnid=Kb6Kt76yB30bxM&vet=12ahUKEwjN38iqjMrsAhWOk6QKHY0SBLcQMygAegUIARCJAQ..i&docid=Tz9s3cz8wmAsfM&w=1920&h=1080&q=deep%20copy%20and%20shallow%20copy&ved=2ahUKEwjN38iqjMrsAhWOk6QKHY0SBLcQMygAegUIARCJAQ]]
 A deep copy creates a new object and recursively adds the copies of nested objects present in the original elements.
 ```diff
 ->>> import copy
