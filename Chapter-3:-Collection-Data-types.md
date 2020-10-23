@@ -1304,6 +1304,23 @@ def largest(lang):
 ```
 
 ### Programming Practice:
+### HW6: Dictionary from file - moderate
+The file tables.csv consists of multiplication tables corresponding to 1, 5, 10, and 15 with a separation of 3 tab-spaces between each column. Write a Python program to convert the file contents into a dictionary, where each dictionary element consists of a pair of multiplicands separated by a comma as the key and their product as the corresponding value as shown below.
+
+
+
+{'1,1':1, '1,2':2, '1,3':3, '1,4':4, ..., '5,1':5, '5,2':10, ..., '15,8':120, '15,9':135, '15,10':150}
+
+ 	
+[tables.csv](https://raw.githubusercontent.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/master/tables.csv)
+
+### HW4: find words with the pattern - easy
+Make the Python program which will:
+
+From The dictionary txt file is here.  Find and print on the screen all the words from the file with the following pattern:
+
+012324567    
+Pattern are done like these e.g. ‘0.0.1.2.3’ [‘AARON’, ‘LLOYD’, ‘OOZED’]  
 
 **7. The below dictionary ip_access consists of a list of IP addresses along with their number of access to a particular website. ip_access = {"48.21.210.112": 9, "110.48.210.54": 5, "180.237.190.30": 5}**
 
