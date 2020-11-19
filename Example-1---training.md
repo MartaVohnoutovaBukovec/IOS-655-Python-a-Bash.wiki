@@ -17,7 +17,7 @@ I expect error handling e.g. check end of file
 weight is [ 6,3,7,9,10,5,8,4,2,1]
 e.g.
 acc. no.  111333/2700. 
-'0*6 + 0*3 + 0*7 +0*9 + 1*10 + 1*5 + 1*8 + 3*4 + 3*2 + 3*1 = 44'
+'0x6 + 0x3 + 0x7 +0x9 + 1x10 + 1x5 + 1x8 + 3x4 + 3x2 + 3x1 = 44'
 44 divided by 11 has no remainder, so the account is right.
 
 ## K-mer
