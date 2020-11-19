@@ -22,7 +22,7 @@ acc. no.  111333/2700.
 
 ## K-mer
 take file hepatitis_b_genome.fasta
-get rid of headers and count occurrences of 4 nucleotides. 
+get rid of headers and count occurrences of 3 nucleotides. 
 Help - use import itertools as it
 and from it combinations
 the combinations and occurrence print on screen
