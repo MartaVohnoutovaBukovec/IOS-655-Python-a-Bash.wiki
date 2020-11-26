@@ -1434,7 +1434,8 @@ When we output the instance, we can only get the name of the class. Also, the tw
 Then, what /attrs /can do for us? Let’s do the same thing here.
 
 ```diff
-from attr import attrs, attrib@attrs
+from attr import attrs, attrib
+@attrs
 class Person(object):
     name = attrib()
     age = attrib()
