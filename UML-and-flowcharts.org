@@ -18,10 +18,13 @@ Very well the UML diagram types are described [[http://creately.com/blog/diagram
 
 *** Relations between UML diagram types
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/uml-25-diagrams.png]]
+
 *** Structural UML diagrams
 
 **** Class Diagram
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/ClassDiagram1.jpg]]
+
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/raw/master/composition%20and%20association.jpg]]
 
 The most commonly used UML diagram, and the principal foundation of any object-oriented solution. Classes within a system, attributes and operations and the relationship between each class. Classes are grouped together to create class diagrams when diagramming large systems.
 UML Class relations
@@ -30,6 +33,7 @@ UML Class relations
 Examples of UML Class relations
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Class-Diagram-Relationships.png]]
 
+https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/raw/master/composition%20and%20association.jpg
 **** Component Diagram
 [[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/Component-Diagram-Example-UML.png]]
 Displays the structural relationship of software system elements, most often employed when working with complex systems with multiple components. Components communicate using interfaces.
