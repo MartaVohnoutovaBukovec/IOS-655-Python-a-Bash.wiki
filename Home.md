@@ -1,10 +1,5 @@
-data = [{'name': 'Alan', 'age': 34},
-     {'name': 'Catherine', 'age': 34},
-    {'name': 'Betsy', 'age': 29},
-    {'name': 'David', 'age': 33}]
 
-
-## Welcome to the IOS-655-Python-a-Bash wiki year winter 2020!
+## Welcome to the IOS-655-Python-a-Bash wiki year winter 2022!
 
 ## The deadline for credits is 5th January 2021. I will be in my office all day. The condition for credits is 80% attendance (or appologized) and 80% of homeworks (We will create a credit system of 100 points max - it means that you must have 80 points from homeworks minimum to be. [The situation you can check in moodle.]
 
