@@ -1,0 +1,1 @@
+Link to Python documentation and basics tutorial - https://docs.python.org/3.10/tutorial/index.html
