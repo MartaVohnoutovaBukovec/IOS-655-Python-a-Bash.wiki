@@ -634,3 +634,112 @@ def ciph(n):
         return ciph(x)
 
 ```
+
+** mypy - hints in moder Python
+```
+def bring(item: str) -> None:
+    pass
+```
+why is here -> None 
+reason ?
+ -> None - has reason and it is good porogramming practice. 
+
+What is  -> None?
+It is type hint (expected type) for return value of the function
+
+None means that no value is returned (similar to void in other languages)
+
+** Practical meanings: **
+1. Documentation
+python
+
+def bring(item: str) -> None:
+    print(f"I bring {item}")
+→ Okamžitě je jasné, že funkce jen provádí akci, ale nic nevrací
+
+2. Rozdíl oproti funkci, která něco vrací
+python
+def bring(item: str) -> None:
+    print(f"Přináším {item}")
+    # Žádný return, nebo explicitně: return None
+
+def create_item(name: str) -> str:
+    return f"Vytvořeno: {name}"
+3. Pomáhá nástrojům pro kontrolu kódu
+Nástroje jako mypy mohou odhalit chyby:
+
+python
+def bring(item: str) -> None:
+    return item  # CHYBA: Mělo by být -> str!
+Kdy se používá?
+Když funkce pouze něco provádí (tisk, ukládání, změna stavu)
+
+Když vracíte explicitně None: return None
+
+Když není žádný return statement
+
+Je to součást moderního Pythonu a pomáhá psát čitelnější a bezpečnější kód! 🐍
+
+def bring(item:str):
+a
+def bring(item):
+
+je nejaky rozdil
+Ano, je mezi nimi rozdíl, a to poměrně zásadní! 🎯
+
+1. def bring(item: str):
+python
+def bring(item: str):
+    print(f"Přináším {item}")
+S type hint (typová nápověda)
+
+item: str říká, že parametr item by měl být řetězec
+
+Moderní Python, profesionální praxe
+
+Nástroje jako mypy mohou kontrolovat správnost typů
+
+2. def bring(item):
+python
+def bring(item):
+    print(f"Přináším {item}")
+Bez type hint
+
+item může být cokoliv - str, int, list, dict...
+
+Starší styl zápisu
+
+Méně informativní pro čtenáře i nástroje
+
+Praktický rozdíl:
+S type hint:
+python
+def bring(item: str):
+    print(f"Přináším {item}")
+
+bring("káva")  # ✅ OK
+bring(42)      # ⚠️ Mypy: Argument 1 to "bring" has incompatible type "int"; expected "str"
+Bez type hint:
+python
+def bring(item):
+    print(f"Přináším {item}")
+
+bring("káva")  # ✅ OK
+bring(42)      # ✅ OK (ale může způsobit chybu později!)
+bring([1,2,3]) # ✅ OK
+Doporučení:
+Vždy používej type hints (první variantu)! Proč?
+
+Lepší čitelnost - hned víš, co funkce očekává
+
+Pomoc editoru - autocomplete, detekce chyb
+
+Detekce chyb před během - nástroje jako mypy
+
+Profesionální vzhled kódu 🚀
+
+python
+# Ideální zápis:
+def bring(item: str) -> None:
+    print(f"Přináším {item}")
+Type hints jsou dnes standardem v moderním Pythonu! 🐍
