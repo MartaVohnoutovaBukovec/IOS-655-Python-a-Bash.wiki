@@ -545,6 +545,7 @@ The arguments are optional and multiple arguments must be comma-separated. Every
 *** GIL - Python Global Interpreter Lock
 [[https://miro.medium.com/v2/resize:fit:645/1*06zZ0SRdTqoQ4QAYaCaYSg.png]]
 The Python Global Interpreter Lock or GIL, in simple words, is a mutex (or a lock) that allows only one thread to hold the control of the Python interpreter.
+Alternative Python interpreters: Python has multiple interpreter implementations. CPython, Jython, IronPython and PyPy, written in C, Java, C# and Python respectively, are the most popular ones. GIL exists only in the original Python implementation that is CPython. If your program, with its libraries, is available for one of the other implementations then you can try them out as well.
 [[https://realpython.com/python-gil/][See more about GIL]]
 *** Mighty Python - if two do the same - it is not the same
 [[https://py.checkio.org/en/mission/feed-pigeons/][Task]] 
