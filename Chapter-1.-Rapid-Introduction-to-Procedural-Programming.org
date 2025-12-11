@@ -540,6 +540,12 @@ TypeError: 'int' object is not iterable
 ```
 The arguments are optional and multiple arguments must be comma-separated. Every Python function has a return value; this defaults to None unless we return from the function using the syntax return value , in which case value is returned. The return value can be just one value or a tuple of values. The return value can be ignored by the caller, in which case it is simply thrown away. Note that def is a statement that works in a similar way to the assignment operator. When def is executed a function object is created and an object reference with the specified name is created and set to refer to the function object. Since functions are objects, they can be stored in collection data types and passed as arguments to other functions, as we will see in later chapters.
 
+
+*** 
+*** GIL - Python Global Interpreter Lock
+[[https://miro.medium.com/v2/resize:fit:645/1*06zZ0SRdTqoQ4QAYaCaYSg.png]]
+The Python Global Interpreter Lock or GIL, in simple words, is a mutex (or a lock) that allows only one thread to hold the control of the Python interpreter.
+[[https://realpython.com/python-gil/][See more about GIL]]
 *** Mighty Python - if two do the same - it is not the same
 [[https://py.checkio.org/en/mission/feed-pigeons/][Task]] 
 
