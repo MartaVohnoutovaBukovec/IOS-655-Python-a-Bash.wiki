@@ -183,3 +183,25 @@ The *quotechar optional parameter* tells the writer which character to use to qu
     If quoting is set to *csv.QUOTE_NONNUMERIC*, then .writerow() will quote all fields containing text data and convert all numeric fields to the float data type.
     If quoting is set to *csv.QUOTE_NONE*, then .writerow() will escape delimiters instead of quoting them. In this case, you also must provide a value for the escapechar optional parameter.
 
+# pickle
+'''python
+import pickle
+
+# Sample data (works with dicts, lists, custom objects, etc.)
+user_data = {
+    "username": "alice",
+    "scores": [95, 88, 92],
+    "is_active": True,
+}
+
+# 1. Save (serialize) the object to a file
+with open("data.pkl", "wb") as file:
+  pickle.dump(user_data, file)
+
+# 2. Load (deserialize) the object back from the file
+with open("data.pkl", "rb") as file:
+  loaded_data = pickle.load(file)
+
+print(loaded_data)
+# Output: {'username': 'alice', 'scores': [95, 88, 92], 'is_active': True}
+'''
