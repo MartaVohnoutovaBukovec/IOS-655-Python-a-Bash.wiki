@@ -257,6 +257,60 @@ If we give an index position that is out of range, an exception will be raised�
 briefly introduce **exception-handling** in Piece #5, and fully cover exceptions in
 Chapter 4.
 
+** Mutable vs immutable data types
+
+[[https://images.codingblocks.com/data-science/Mutable_Immutable.png]]
+
+In programming—especially in Python—the difference between mutable and immutable comes down to whether an object's state or value can be changed after it is created.
+• Mutable objects can be changed in place. When you modify them, their memory address stays the same.
+• Immutable objects cannot be changed after creation. If you try to modify them, Python actually creates a brand-new object in memory.
+
+Quick Comparison
+
+
+Feature	Mutable	Immutable
+Can be modified in place?	Yes	No
+Memory address on change	Stays the same	Changes (creates a new object)
+Performance for changes	Faster for frequent updates	Slower if modified repeatedly in loops
+Thread safety	Harder (can cause side effects)	Safer (cannot be accidentally altered)
+Can be used as dictionary keys?	No	Yes (they are hashable)
+Common Python Types	list, dict, set, custom classes	int, float, str, tuple, bool
+
+
+Python Code Examples
+
+
+1. Mutable Example (list)
+
+When you append an item to a list, you are modifying the exact same object in memory.
+python
+my_list = [1, 2, 3]
+print(id(my_list))  # e.g., 140234829104
+
+my_list.append(4)
+print(my_list)      # Output: [1, 2, 3, 4]
+print(id(my_list))  # Same ID: 140234829104
+Use code with caution.
+
+2. Immutable Example (str or int)
+
+When you "change" a string, Python creates a new string and points the variable name to the new memory location.
+python
+my_text = "Hello"
+print(id(my_text))  # e.g., 140234829552
+
+my_text += " World"
+print(my_text)      # Output: "Hello World"
+print(id(my_text))  # Different ID: 140234830128
+Use code with caution.
+
+Why Does This Matter?
+
+• Accidental Side Effects: If you pass a mutable list into a function and modify it inside that function, the original list outside the function also changes. With immutable types, the original variable is safe from accidental changes.
+• Dictionary Keys & Sets: Python dictionaries and sets require keys to be immutable (specifically, hashable) so their lookup location doesn't unexpectedly break while stored. That is why you can use a tuple as a dictionary key, but not a list.
+Would you like to see how this affects passing variables into functions (pass-by-object-reference), or explore the edge case of mutable items inside immutable tuples?
+
+
 * Types of Operators
 [https://www.tutorialspoint.com/python/python_basic_operators.htm](https://www.tutorialspoint.com/python/python_basic_operators.htm)
 
