@@ -341,6 +341,33 @@ False
 ```
 ** Control Flow Statements
 
+[[https://github.com/MartaVohnoutovaBukovec/IOS-655-Python-a-Bash/blob/master/flowchart_example.png]]
+
+```diff
+def login_process():
+    # Start
+    email, password = user_enters_credentials()
+    submit_login_form(email, password)
+
+    # First decision block
+    if are_fields_filled_correctly(email, password):
+        user_record = verify_credentials_in_database(email)
+
+        # Second nested decision block
+        if does_password_match(user_record, password):
+            create_user_session(user_record)
+            redirect_to_dashboard()
+            return  # Stop (early exit upon success)
+        else:
+            display_error("Invalid password")
+    else:
+        display_error("Please fill in all fields")
+
+    # Shared path for both failure branches
+    return_to_login_screen()
+    # Stop
+```
+
 `if `statement and its `while` and `for` loops. We will also look at the very basics of exception-handling.
 ** Terminology
 A Boolean expression is anything that can be evaluated to produce a Boolean value ( True or False ). In Python, such an expression evaluates to False if it is the predefined constant False , the special object None , an empty sequence or collection (e.g., an empty string, list, or tuple), or a numeric data item of value 0; anything else is considered to be True . When we create our own custom data types, we can decide for ourselves what they should return in a Boolean context.
